@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T15:35:45.513Z",
+  "generated_at": "2026-11-30T19:16:08.485Z",
   "source": "InfoGripe (Fiocruz/FGV) — SRAG surveillance",
   "disease": "Severe Acute Respiratory Syndrome (SRAG)",
-  "epidemiological_week": 46,
+  "epidemiological_week": 47,
   "epidemiological_year": 2026,
   "history_weeks": 12,
   "states": [
@@ -10,82 +10,163 @@
       "id": "35",
       "abbr": "SP",
       "name": "São Paulo",
-      "intensity": "Baixo risco",
+      "intensity": "Segurança",
       "series": [
         {
           "year": 2026,
-          "week": 35,
-          "value": 545
-        },
-        {
-          "year": 2026,
           "week": 36,
-          "value": 529
+          "value": 539
         },
         {
           "year": 2026,
           "week": 37,
-          "value": 602
+          "value": 607
         },
         {
           "year": 2026,
           "week": 38,
-          "value": 674
+          "value": 678
         },
         {
           "year": 2026,
           "week": 39,
-          "value": 635
+          "value": 638
         },
         {
           "year": 2026,
           "week": 40,
-          "value": 587
+          "value": 591
         },
         {
           "year": 2026,
           "week": 41,
-          "value": 589
+          "value": 593
         },
         {
           "year": 2026,
           "week": 42,
-          "value": 599
+          "value": 626
         },
         {
           "year": 2026,
           "week": 43,
-          "value": 589
+          "value": 612
         },
         {
           "year": 2026,
           "week": 44,
-          "value": 556
+          "value": 614
         },
         {
           "year": 2026,
           "week": 45,
-          "value": 507
+          "value": 645
         },
         {
           "year": 2026,
           "week": 46,
-          "value": 125
+          "value": 537
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 196
         }
       ],
       "trend": {
-        "latest_value": 125,
-        "previous_value": 507,
-        "absolute_change": -382,
-        "percent_change": -75.3,
+        "latest_value": 196,
+        "previous_value": 537,
+        "absolute_change": -341,
+        "percent_change": -63.5,
         "trend": "falling",
         "window_size": 4
       },
-      "cases_reported": 125,
-      "cases_estimated": 676,
+      "cases_reported": 196,
+      "cases_estimated": 886,
       "population": 46179008,
-      "trend_long": "Possibly increasing",
-      "trend_short": "Stable"
+      "trend_long": "Increasing",
+      "trend_short": "Possibly increasing"
+    },
+    {
+      "id": "31",
+      "abbr": "MG",
+      "name": "Minas Gerais",
+      "intensity": "Alerta",
+      "series": [
+        {
+          "year": 2026,
+          "week": 36,
+          "value": 337
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "value": 306
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "value": 334
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "value": 323
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "value": 329
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 312
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 290
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 258
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 250
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 311
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 266
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 70
+        }
+      ],
+      "trend": {
+        "latest_value": 70,
+        "previous_value": 266,
+        "absolute_change": -196,
+        "percent_change": -73.7,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "cases_reported": 70,
+      "cases_estimated": 479,
+      "population": 21460311,
+      "trend_long": "Increasing",
+      "trend_short": "Increasing"
     },
     {
       "id": "41",
@@ -93,11 +174,6 @@
       "name": "Paraná",
       "intensity": "Segurança",
       "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 293
-        },
         {
           "year": 2026,
           "week": 36,
@@ -111,7 +187,7 @@
         {
           "year": 2026,
           "week": 38,
-          "value": 277
+          "value": 278
         },
         {
           "year": 2026,
@@ -136,118 +212,42 @@
         {
           "year": 2026,
           "week": 43,
-          "value": 255
+          "value": 258
         },
         {
           "year": 2026,
           "week": 44,
-          "value": 223
+          "value": 231
         },
         {
           "year": 2026,
           "week": 45,
-          "value": 208
+          "value": 241
         },
         {
           "year": 2026,
           "week": 46,
-          "value": 62
+          "value": 194
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 57
         }
       ],
       "trend": {
-        "latest_value": 62,
-        "previous_value": 208,
-        "absolute_change": -146,
-        "percent_change": -70.2,
+        "latest_value": 57,
+        "previous_value": 194,
+        "absolute_change": -137,
+        "percent_change": -70.6,
         "trend": "falling",
         "window_size": 4
       },
-      "cases_reported": 62,
-      "cases_estimated": 230,
+      "cases_reported": 57,
+      "cases_estimated": 216,
       "population": 11952524,
       "trend_long": "Decreasing",
-      "trend_short": "Possibly decreasing"
-    },
-    {
-      "id": "31",
-      "abbr": "MG",
-      "name": "Minas Gerais",
-      "intensity": "Segurança",
-      "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 375
-        },
-        {
-          "year": 2026,
-          "week": 36,
-          "value": 337
-        },
-        {
-          "year": 2026,
-          "week": 37,
-          "value": 305
-        },
-        {
-          "year": 2026,
-          "week": 38,
-          "value": 332
-        },
-        {
-          "year": 2026,
-          "week": 39,
-          "value": 321
-        },
-        {
-          "year": 2026,
-          "week": 40,
-          "value": 329
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 310
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 285
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 246
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 227
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 198
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 45
-        }
-      ],
-      "trend": {
-        "latest_value": 45,
-        "previous_value": 198,
-        "absolute_change": -153,
-        "percent_change": -77.3,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "cases_reported": 45,
-      "cases_estimated": 325,
-      "population": 21460311,
-      "trend_long": "Stable",
-      "trend_short": "Stable"
+      "trend_short": "Decreasing"
     },
     {
       "id": "43",
@@ -257,43 +257,38 @@
       "series": [
         {
           "year": 2026,
-          "week": 35,
-          "value": 319
-        },
-        {
-          "year": 2026,
           "week": 36,
-          "value": 332
+          "value": 330
         },
         {
           "year": 2026,
           "week": 37,
-          "value": 291
+          "value": 292
         },
         {
           "year": 2026,
           "week": 38,
-          "value": 276
+          "value": 277
         },
         {
           "year": 2026,
           "week": 39,
-          "value": 252
+          "value": 251
         },
         {
           "year": 2026,
           "week": 40,
-          "value": 180
+          "value": 182
         },
         {
           "year": 2026,
           "week": 41,
-          "value": 159
+          "value": 160
         },
         {
           "year": 2026,
           "week": 42,
-          "value": 179
+          "value": 181
         },
         {
           "year": 2026,
@@ -303,32 +298,37 @@
         {
           "year": 2026,
           "week": 44,
-          "value": 186
+          "value": 185
         },
         {
           "year": 2026,
           "week": 45,
-          "value": 119
+          "value": 141
         },
         {
           "year": 2026,
           "week": 46,
-          "value": 35
+          "value": 118
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 42
         }
       ],
       "trend": {
-        "latest_value": 35,
-        "previous_value": 119,
-        "absolute_change": -84,
-        "percent_change": -70.6,
+        "latest_value": 42,
+        "previous_value": 118,
+        "absolute_change": -76,
+        "percent_change": -64.4,
         "trend": "falling",
         "window_size": 4
       },
-      "cases_reported": 35,
-      "cases_estimated": 142,
+      "cases_reported": 42,
+      "cases_estimated": 147,
       "population": 11233317,
       "trend_long": "Decreasing",
-      "trend_short": "Decreasing"
+      "trend_short": "Stable"
     },
     {
       "id": "33",
@@ -336,11 +336,6 @@
       "name": "Rio de Janeiro",
       "intensity": "Alerta",
       "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 194
-        },
         {
           "year": 2026,
           "week": 36,
@@ -354,7 +349,7 @@
         {
           "year": 2026,
           "week": 38,
-          "value": 187
+          "value": 188
         },
         {
           "year": 2026,
@@ -364,52 +359,57 @@
         {
           "year": 2026,
           "week": 40,
-          "value": 198
+          "value": 200
         },
         {
           "year": 2026,
           "week": 41,
-          "value": 182
+          "value": 183
         },
         {
           "year": 2026,
           "week": 42,
-          "value": 168
+          "value": 172
         },
         {
           "year": 2026,
           "week": 43,
-          "value": 196
+          "value": 204
         },
         {
           "year": 2026,
           "week": 44,
-          "value": 173
+          "value": 186
         },
         {
           "year": 2026,
           "week": 45,
-          "value": 144
+          "value": 193
         },
         {
           "year": 2026,
           "week": 46,
-          "value": 24
+          "value": 146
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 40
         }
       ],
       "trend": {
-        "latest_value": 24,
-        "previous_value": 144,
-        "absolute_change": -120,
-        "percent_change": -83.3,
+        "latest_value": 40,
+        "previous_value": 146,
+        "absolute_change": -106,
+        "percent_change": -72.6,
         "trend": "falling",
         "window_size": 4
       },
-      "cases_reported": 24,
-      "cases_estimated": 222,
+      "cases_reported": 40,
+      "cases_estimated": 268,
       "population": 17225410,
       "trend_long": "Increasing",
-      "trend_short": "Stable"
+      "trend_short": "Possibly increasing"
     },
     {
       "id": "42",
@@ -419,13 +419,8 @@
       "series": [
         {
           "year": 2026,
-          "week": 35,
-          "value": 173
-        },
-        {
-          "year": 2026,
           "week": 36,
-          "value": 189
+          "value": 190
         },
         {
           "year": 2026,
@@ -440,7 +435,7 @@
         {
           "year": 2026,
           "week": 39,
-          "value": 151
+          "value": 152
         },
         {
           "year": 2026,
@@ -455,216 +450,135 @@
         {
           "year": 2026,
           "week": 42,
-          "value": 140
+          "value": 145
         },
         {
           "year": 2026,
           "week": 43,
-          "value": 129
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 97
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 70
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 24
-        }
-      ],
-      "trend": {
-        "latest_value": 24,
-        "previous_value": 70,
-        "absolute_change": -46,
-        "percent_change": -65.7,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "cases_reported": 24,
-      "cases_estimated": 99,
-      "population": 8312691,
-      "trend_long": "Decreasing",
-      "trend_short": "Possibly decreasing"
-    },
-    {
-      "id": "29",
-      "abbr": "BA",
-      "name": "Bahia",
-      "intensity": "Segurança",
-      "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 144
-        },
-        {
-          "year": 2026,
-          "week": 36,
-          "value": 115
-        },
-        {
-          "year": 2026,
-          "week": 37,
           "value": 132
         },
         {
           "year": 2026,
-          "week": 38,
-          "value": 120
-        },
-        {
-          "year": 2026,
-          "week": 39,
-          "value": 107
-        },
-        {
-          "year": 2026,
-          "week": 40,
-          "value": 105
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 110
-        },
-        {
-          "year": 2026,
-          "week": 42,
+          "week": 44,
           "value": 99
         },
         {
           "year": 2026,
-          "week": 43,
-          "value": 71
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 92
-        },
-        {
-          "year": 2026,
           "week": 45,
-          "value": 76
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 23
-        }
-      ],
-      "trend": {
-        "latest_value": 23,
-        "previous_value": 76,
-        "absolute_change": -53,
-        "percent_change": -69.7,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "cases_reported": 23,
-      "cases_estimated": 108,
-      "population": 14889472,
-      "trend_long": "Stable",
-      "trend_short": "Stable"
-    },
-    {
-      "id": "52",
-      "abbr": "GO",
-      "name": "Goiás",
-      "intensity": "Segurança",
-      "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 85
-        },
-        {
-          "year": 2026,
-          "week": 36,
-          "value": 75
-        },
-        {
-          "year": 2026,
-          "week": 37,
-          "value": 73
-        },
-        {
-          "year": 2026,
-          "week": 38,
-          "value": 70
-        },
-        {
-          "year": 2026,
-          "week": 39,
-          "value": 82
-        },
-        {
-          "year": 2026,
-          "week": 40,
-          "value": 88
-        },
-        {
-          "year": 2026,
-          "week": 41,
           "value": 84
         },
         {
           "year": 2026,
-          "week": 42,
-          "value": 65
+          "week": 46,
+          "value": 89
         },
         {
           "year": 2026,
-          "week": 43,
-          "value": 79
+          "week": 47,
+          "value": 38
+        }
+      ],
+      "trend": {
+        "latest_value": 38,
+        "previous_value": 89,
+        "absolute_change": -51,
+        "percent_change": -57.3,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "cases_reported": 38,
+      "cases_estimated": 120,
+      "population": 8312691,
+      "trend_long": "Decreasing",
+      "trend_short": "Possibly increasing"
+    },
+    {
+      "id": "53",
+      "abbr": "DF",
+      "name": "Distrito Federal",
+      "intensity": "Segurança",
+      "series": [
+        {
+          "year": 2026,
+          "week": 36,
+          "value": 76
         },
         {
           "year": 2026,
-          "week": 44,
-          "value": 72
+          "week": 37,
+          "value": 87
         },
         {
           "year": 2026,
-          "week": 45,
+          "week": 38,
+          "value": 85
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "value": 71
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "value": 77
+        },
+        {
+          "year": 2026,
+          "week": 41,
           "value": 73
         },
         {
           "year": 2026,
+          "week": 42,
+          "value": 68
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 56
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 67
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 85
+        },
+        {
+          "year": 2026,
           "week": 46,
-          "value": 23
+          "value": 59
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 25
         }
       ],
       "trend": {
-        "latest_value": 23,
-        "previous_value": 73,
-        "absolute_change": -50,
-        "percent_change": -68.5,
+        "latest_value": 25,
+        "previous_value": 59,
+        "absolute_change": -34,
+        "percent_change": -57.6,
         "trend": "falling",
         "window_size": 4
       },
-      "cases_reported": 23,
-      "cases_estimated": 74,
-      "population": 7495033,
-      "trend_long": "Stable",
+      "cases_reported": 25,
+      "cases_estimated": 102,
+      "population": 3009996,
+      "trend_long": "Increasing",
       "trend_short": "Stable"
     },
     {
       "id": "23",
       "abbr": "CE",
       "name": "Ceará",
-      "intensity": "Baixo risco",
+      "intensity": "Segurança",
       "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 120
-        },
         {
           "year": 2026,
           "week": 36,
@@ -703,73 +617,154 @@
         {
           "year": 2026,
           "week": 43,
-          "value": 80
+          "value": 81
         },
         {
           "year": 2026,
           "week": 44,
-          "value": 76
+          "value": 81
         },
         {
           "year": 2026,
           "week": 45,
-          "value": 49
+          "value": 65
         },
         {
           "year": 2026,
           "week": 46,
-          "value": 18
+          "value": 71
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 23
         }
       ],
       "trend": {
-        "latest_value": 18,
-        "previous_value": 49,
-        "absolute_change": -31,
-        "percent_change": -63.3,
+        "latest_value": 23,
+        "previous_value": 71,
+        "absolute_change": -48,
+        "percent_change": -67.6,
         "trend": "falling",
         "window_size": 4
       },
-      "cases_reported": 18,
-      "cases_estimated": 90,
+      "cases_reported": 23,
+      "cases_estimated": 100,
       "population": 9302211,
       "trend_long": "Stable",
-      "trend_short": "Stable"
+      "trend_short": "Possibly increasing"
     },
     {
-      "id": "28",
-      "abbr": "SE",
-      "name": "Sergipe",
+      "id": "29",
+      "abbr": "BA",
+      "name": "Bahia",
       "intensity": "Segurança",
       "series": [
         {
           "year": 2026,
-          "week": 35,
-          "value": 52
-        },
-        {
-          "year": 2026,
           "week": 36,
-          "value": 49
+          "value": 118
         },
         {
           "year": 2026,
           "week": 37,
-          "value": 60
+          "value": 134
         },
         {
           "year": 2026,
           "week": 38,
-          "value": 69
+          "value": 124
         },
         {
           "year": 2026,
           "week": 39,
-          "value": 55
+          "value": 113
         },
         {
           "year": 2026,
           "week": 40,
-          "value": 51
+          "value": 109
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 122
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 105
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 76
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 99
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 105
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 78
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 23
+        }
+      ],
+      "trend": {
+        "latest_value": 23,
+        "previous_value": 78,
+        "absolute_change": -55,
+        "percent_change": -70.5,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "cases_reported": 23,
+      "cases_estimated": 124,
+      "population": 14889472,
+      "trend_long": "Possibly increasing",
+      "trend_short": "Stable"
+    },
+    {
+      "id": "52",
+      "abbr": "GO",
+      "name": "Goiás",
+      "intensity": "Segurança",
+      "series": [
+        {
+          "year": 2026,
+          "week": 36,
+          "value": 75
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "value": 74
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "value": 70
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "value": 82
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "value": 90
         },
         {
           "year": 2026,
@@ -779,42 +774,47 @@
         {
           "year": 2026,
           "week": 42,
-          "value": 51
+          "value": 66
         },
         {
           "year": 2026,
           "week": 43,
-          "value": 43
+          "value": 79
         },
         {
           "year": 2026,
           "week": 44,
-          "value": 48
+          "value": 75
         },
         {
           "year": 2026,
           "week": 45,
-          "value": 29
+          "value": 81
         },
         {
           "year": 2026,
           "week": 46,
-          "value": 17
+          "value": 57
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 23
         }
       ],
       "trend": {
-        "latest_value": 17,
-        "previous_value": 29,
-        "absolute_change": -12,
-        "percent_change": -41.4,
+        "latest_value": 23,
+        "previous_value": 57,
+        "absolute_change": -34,
+        "percent_change": -59.6,
         "trend": "falling",
         "window_size": 4
       },
-      "cases_reported": 17,
-      "cases_estimated": 48,
-      "population": 2307255,
-      "trend_long": "Decreasing",
-      "trend_short": "Stable"
+      "cases_reported": 23,
+      "cases_estimated": 71,
+      "population": 7495033,
+      "trend_long": "Stable",
+      "trend_short": "Decreasing"
     },
     {
       "id": "25",
@@ -824,13 +824,8 @@
       "series": [
         {
           "year": 2026,
-          "week": 35,
-          "value": 70
-        },
-        {
-          "year": 2026,
           "week": 36,
-          "value": 72
+          "value": 71
         },
         {
           "year": 2026,
@@ -840,7 +835,7 @@
         {
           "year": 2026,
           "week": 38,
-          "value": 57
+          "value": 56
         },
         {
           "year": 2026,
@@ -860,7 +855,7 @@
         {
           "year": 2026,
           "week": 42,
-          "value": 62
+          "value": 61
         },
         {
           "year": 2026,
@@ -870,44 +865,44 @@
         {
           "year": 2026,
           "week": 44,
-          "value": 63
+          "value": 62
         },
         {
           "year": 2026,
           "week": 45,
-          "value": 50
+          "value": 51
         },
         {
           "year": 2026,
           "week": 46,
-          "value": 15
+          "value": 54
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 21
         }
       ],
       "trend": {
-        "latest_value": 15,
-        "previous_value": 50,
-        "absolute_change": -35,
-        "percent_change": -70,
+        "latest_value": 21,
+        "previous_value": 54,
+        "absolute_change": -33,
+        "percent_change": -61.1,
         "trend": "falling",
         "window_size": 4
       },
-      "cases_reported": 15,
-      "cases_estimated": 51,
+      "cases_reported": 21,
+      "cases_estimated": 58,
       "population": 4182828,
-      "trend_long": "Possibly decreasing",
-      "trend_short": "Decreasing"
+      "trend_long": "Possibly increasing",
+      "trend_short": "Stable"
     },
     {
       "id": "50",
       "abbr": "MS",
       "name": "Mato Grosso do Sul",
-      "intensity": "Segurança",
+      "intensity": "Alerta",
       "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 108
-        },
         {
           "year": 2026,
           "week": 36,
@@ -926,7 +921,7 @@
         {
           "year": 2026,
           "week": 39,
-          "value": 104
+          "value": 103
         },
         {
           "year": 2026,
@@ -936,46 +931,213 @@
         {
           "year": 2026,
           "week": 41,
-          "value": 98
+          "value": 101
         },
         {
           "year": 2026,
           "week": 42,
-          "value": 105
+          "value": 107
         },
         {
           "year": 2026,
           "week": 43,
-          "value": 75
+          "value": 81
         },
         {
           "year": 2026,
           "week": 44,
-          "value": 76
+          "value": 86
         },
         {
           "year": 2026,
           "week": 45,
-          "value": 52
+          "value": 69
         },
         {
           "year": 2026,
           "week": 46,
-          "value": 15
+          "value": 76
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 20
         }
       ],
       "trend": {
-        "latest_value": 15,
-        "previous_value": 52,
-        "absolute_change": -37,
-        "percent_change": -71.2,
+        "latest_value": 20,
+        "previous_value": 76,
+        "absolute_change": -56,
+        "percent_change": -73.7,
         "trend": "falling",
         "window_size": 4
       },
-      "cases_reported": 15,
-      "cases_estimated": 84,
+      "cases_reported": 20,
+      "cases_estimated": 104,
       "population": 2946317,
-      "trend_long": "Decreasing",
+      "trend_long": "Stable",
+      "trend_short": "Possibly increasing"
+    },
+    {
+      "id": "15",
+      "abbr": "PA",
+      "name": "Pará",
+      "intensity": "Alerta",
+      "series": [
+        {
+          "year": 2026,
+          "week": 36,
+          "value": 56
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "value": 49
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "value": 36
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "value": 51
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "value": 57
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 56
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 48
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 55
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 63
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 56
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 35
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 17
+        }
+      ],
+      "trend": {
+        "latest_value": 17,
+        "previous_value": 35,
+        "absolute_change": -18,
+        "percent_change": -51.4,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "cases_reported": 17,
+      "cases_estimated": 82,
+      "population": 8756324,
+      "trend_long": "Increasing",
+      "trend_short": "Possibly increasing"
+    },
+    {
+      "id": "28",
+      "abbr": "SE",
+      "name": "Sergipe",
+      "intensity": "Segurança",
+      "series": [
+        {
+          "year": 2026,
+          "week": 36,
+          "value": 48
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "value": 57
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "value": 68
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "value": 55
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "value": 51
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 83
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 51
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 43
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 50
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 38
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 35
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 16
+        }
+      ],
+      "trend": {
+        "latest_value": 16,
+        "previous_value": 35,
+        "absolute_change": -19,
+        "percent_change": -54.3,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "cases_reported": 16,
+      "cases_estimated": 46,
+      "population": 2307255,
+      "trend_long": "Stable",
       "trend_short": "Stable"
     },
     {
@@ -984,11 +1146,6 @@
       "name": "Pernambuco",
       "intensity": "Baixo risco",
       "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 65
-        },
         {
           "year": 2026,
           "week": 36,
@@ -1012,307 +1169,145 @@
         {
           "year": 2026,
           "week": 40,
-          "value": 75
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 80
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 72
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 65
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 52
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 43
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 14
-        }
-      ],
-      "trend": {
-        "latest_value": 14,
-        "previous_value": 43,
-        "absolute_change": -29,
-        "percent_change": -67.4,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "cases_reported": 14,
-      "cases_estimated": 58,
-      "population": 9583176,
-      "trend_long": "Decreasing",
-      "trend_short": "Stable"
-    },
-    {
-      "id": "53",
-      "abbr": "DF",
-      "name": "Distrito Federal",
-      "intensity": "Baixo risco",
-      "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 77
-        },
-        {
-          "year": 2026,
-          "week": 36,
-          "value": 76
-        },
-        {
-          "year": 2026,
-          "week": 37,
-          "value": 87
-        },
-        {
-          "year": 2026,
-          "week": 38,
-          "value": 85
-        },
-        {
-          "year": 2026,
-          "week": 39,
-          "value": 71
-        },
-        {
-          "year": 2026,
-          "week": 40,
           "value": 77
         },
         {
           "year": 2026,
           "week": 41,
-          "value": 73
+          "value": 81
         },
         {
           "year": 2026,
           "week": 42,
-          "value": 67
+          "value": 74
         },
         {
           "year": 2026,
           "week": 43,
-          "value": 54
+          "value": 68
         },
         {
           "year": 2026,
           "week": 44,
-          "value": 64
+          "value": 60
         },
         {
           "year": 2026,
           "week": 45,
-          "value": 61
+          "value": 56
         },
         {
           "year": 2026,
           "week": 46,
-          "value": 14
-        }
-      ],
-      "trend": {
-        "latest_value": 14,
-        "previous_value": 61,
-        "absolute_change": -47,
-        "percent_change": -77,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "cases_reported": 14,
-      "cases_estimated": 76,
-      "population": 3009996,
-      "trend_long": "Possibly increasing",
-      "trend_short": "Stable"
-    },
-    {
-      "id": "15",
-      "abbr": "PA",
-      "name": "Pará",
-      "intensity": "Alerta",
-      "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 71
+          "value": 47
         },
         {
           "year": 2026,
-          "week": 36,
-          "value": 55
-        },
-        {
-          "year": 2026,
-          "week": 37,
-          "value": 49
-        },
-        {
-          "year": 2026,
-          "week": 38,
-          "value": 36
-        },
-        {
-          "year": 2026,
-          "week": 39,
-          "value": 51
-        },
-        {
-          "year": 2026,
-          "week": 40,
-          "value": 58
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 53
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 46
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 50
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 54
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 42
-        },
-        {
-          "year": 2026,
-          "week": 46,
+          "week": 47,
           "value": 13
         }
       ],
       "trend": {
         "latest_value": 13,
-        "previous_value": 42,
-        "absolute_change": -29,
-        "percent_change": -69,
+        "previous_value": 47,
+        "absolute_change": -34,
+        "percent_change": -72.3,
         "trend": "falling",
         "window_size": 4
       },
       "cases_reported": 13,
-      "cases_estimated": 75,
-      "population": 8756324,
-      "trend_long": "Increasing",
+      "cases_estimated": 60,
+      "population": 9583176,
+      "trend_long": "Decreasing",
       "trend_short": "Stable"
     },
     {
-      "id": "12",
-      "abbr": "AC",
-      "name": "Acre",
+      "id": "27",
+      "abbr": "AL",
+      "name": "Alagoas",
       "intensity": "Segurança",
       "series": [
         {
           "year": 2026,
-          "week": 35,
-          "value": 26
-        },
-        {
-          "year": 2026,
           "week": 36,
-          "value": 31
-        },
-        {
-          "year": 2026,
-          "week": 37,
-          "value": 24
-        },
-        {
-          "year": 2026,
-          "week": 38,
-          "value": 25
-        },
-        {
-          "year": 2026,
-          "week": 39,
-          "value": 20
-        },
-        {
-          "year": 2026,
-          "week": 40,
-          "value": 24
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 22
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 30
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 29
-        },
-        {
-          "year": 2026,
-          "week": 44,
           "value": 18
         },
         {
           "year": 2026,
+          "week": 37,
+          "value": 23
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "value": 28
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "value": 16
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "value": 20
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 27
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 25
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 16
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 20
+        },
+        {
+          "year": 2026,
           "week": 45,
-          "value": 22
+          "value": 13
         },
         {
           "year": 2026,
           "week": 46,
-          "value": 9
+          "value": 19
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 13
         }
       ],
       "trend": {
-        "latest_value": 9,
-        "previous_value": 22,
-        "absolute_change": -13,
-        "percent_change": -59.1,
-        "trend": "falling",
+        "latest_value": 13,
+        "previous_value": 19,
+        "absolute_change": -6,
+        "percent_change": -31.6,
+        "trend": "stable",
         "window_size": 4
       },
-      "cases_reported": 9,
-      "cases_estimated": 27,
-      "population": 887794,
-      "trend_long": "Stable",
-      "trend_short": "Possibly increasing"
+      "cases_reported": 13,
+      "cases_estimated": 30,
+      "population": 3221128,
+      "trend_long": "Possibly increasing",
+      "trend_short": "Increasing"
     },
     {
       "id": "32",
       "abbr": "ES",
       "name": "Espírito Santo",
-      "intensity": "Baixo risco",
+      "intensity": "Segurança",
       "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 36
-        },
         {
           "year": 2026,
           "week": 36,
@@ -1346,297 +1341,54 @@
         {
           "year": 2026,
           "week": 42,
-          "value": 24
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 25
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 27
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 20
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 8
-        }
-      ],
-      "trend": {
-        "latest_value": 8,
-        "previous_value": 20,
-        "absolute_change": -12,
-        "percent_change": -60,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "cases_reported": 8,
-      "cases_estimated": 30,
-      "population": 4150692,
-      "trend_long": "Increasing",
-      "trend_short": "Stable"
-    },
-    {
-      "id": "13",
-      "abbr": "AM",
-      "name": "Amazonas",
-      "intensity": "Baixo risco",
-      "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 56
-        },
-        {
-          "year": 2026,
-          "week": 36,
-          "value": 48
-        },
-        {
-          "year": 2026,
-          "week": 37,
-          "value": 40
-        },
-        {
-          "year": 2026,
-          "week": 38,
-          "value": 41
-        },
-        {
-          "year": 2026,
-          "week": 39,
-          "value": 42
-        },
-        {
-          "year": 2026,
-          "week": 40,
-          "value": 38
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 25
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 41
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 21
-        },
-        {
-          "year": 2026,
-          "week": 44,
           "value": 26
         },
         {
           "year": 2026,
-          "week": 45,
-          "value": 28
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 7
-        }
-      ],
-      "trend": {
-        "latest_value": 7,
-        "previous_value": 28,
-        "absolute_change": -21,
-        "percent_change": -75,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "cases_reported": 7,
-      "cases_estimated": 27,
-      "population": 4360926,
-      "trend_long": "Stable",
-      "trend_short": "Stable"
-    },
-    {
-      "id": "14",
-      "abbr": "RR",
-      "name": "Roraima",
-      "intensity": "Alerta",
-      "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 28
-        },
-        {
-          "year": 2026,
-          "week": 36,
-          "value": 25
-        },
-        {
-          "year": 2026,
-          "week": 37,
-          "value": 25
-        },
-        {
-          "year": 2026,
-          "week": 38,
-          "value": 28
-        },
-        {
-          "year": 2026,
-          "week": 39,
-          "value": 25
-        },
-        {
-          "year": 2026,
-          "week": 40,
-          "value": 19
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 15
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 14
-        },
-        {
-          "year": 2026,
           "week": 43,
-          "value": 11
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 21
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 12
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 6
-        }
-      ],
-      "trend": {
-        "latest_value": 6,
-        "previous_value": 12,
-        "absolute_change": -6,
-        "percent_change": -50,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "cases_reported": 6,
-      "cases_estimated": 15,
-      "population": 761012,
-      "trend_long": "Stable",
-      "trend_short": "Possibly decreasing"
-    },
-    {
-      "id": "27",
-      "abbr": "AL",
-      "name": "Alagoas",
-      "intensity": "Segurança",
-      "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 17
-        },
-        {
-          "year": 2026,
-          "week": 36,
-          "value": 18
-        },
-        {
-          "year": 2026,
-          "week": 37,
-          "value": 23
-        },
-        {
-          "year": 2026,
-          "week": 38,
-          "value": 28
-        },
-        {
-          "year": 2026,
-          "week": 39,
-          "value": 16
-        },
-        {
-          "year": 2026,
-          "week": 40,
-          "value": 20
-        },
-        {
-          "year": 2026,
-          "week": 41,
           "value": 27
         },
         {
           "year": 2026,
-          "week": 42,
-          "value": 25
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 15
-        },
-        {
-          "year": 2026,
           "week": 44,
-          "value": 19
+          "value": 31
         },
         {
           "year": 2026,
           "week": 45,
-          "value": 11
+          "value": 26
         },
         {
           "year": 2026,
           "week": 46,
-          "value": 5
+          "value": 32
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 11
         }
       ],
       "trend": {
-        "latest_value": 5,
-        "previous_value": 11,
-        "absolute_change": -6,
-        "percent_change": -54.5,
+        "latest_value": 11,
+        "previous_value": 32,
+        "absolute_change": -21,
+        "percent_change": -65.6,
         "trend": "falling",
         "window_size": 4
       },
-      "cases_reported": 5,
-      "cases_estimated": 17,
-      "population": 3221128,
-      "trend_long": "Decreasing",
-      "trend_short": "Stable"
+      "cases_reported": 11,
+      "cases_estimated": 42,
+      "population": 4150692,
+      "trend_long": "Increasing",
+      "trend_short": "Possibly increasing"
     },
     {
       "id": "51",
       "abbr": "MT",
       "name": "Mato Grosso",
-      "intensity": "Alerta",
+      "intensity": "Risco",
       "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 36
-        },
         {
           "year": 2026,
           "week": 36,
@@ -1665,209 +1417,214 @@
         {
           "year": 2026,
           "week": 41,
-          "value": 34
+          "value": 37
         },
         {
           "year": 2026,
           "week": 42,
-          "value": 31
+          "value": 33
         },
         {
           "year": 2026,
           "week": 43,
-          "value": 27
+          "value": 30
         },
         {
           "year": 2026,
           "week": 44,
+          "value": 21
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 23
+        },
+        {
+          "year": 2026,
+          "week": 46,
           "value": 19
         },
         {
           "year": 2026,
-          "week": 45,
-          "value": 11
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 4
+          "week": 47,
+          "value": 8
         }
       ],
       "trend": {
-        "latest_value": 4,
-        "previous_value": 11,
-        "absolute_change": -7,
-        "percent_change": -63.6,
+        "latest_value": 8,
+        "previous_value": 19,
+        "absolute_change": -11,
+        "percent_change": -57.9,
         "trend": "falling",
         "window_size": 4
       },
-      "cases_reported": 4,
-      "cases_estimated": 28,
+      "cases_reported": 8,
+      "cases_estimated": 37,
       "population": 3950330,
-      "trend_long": "Decreasing",
-      "trend_short": "Stable"
+      "trend_long": "Stable",
+      "trend_short": "Possibly increasing"
     },
     {
-      "id": "22",
-      "abbr": "PI",
-      "name": "Piauí",
-      "intensity": "Baixo risco",
-      "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 18
-        },
-        {
-          "year": 2026,
-          "week": 36,
-          "value": 6
-        },
-        {
-          "year": 2026,
-          "week": 37,
-          "value": 8
-        },
-        {
-          "year": 2026,
-          "week": 38,
-          "value": 13
-        },
-        {
-          "year": 2026,
-          "week": 39,
-          "value": 7
-        },
-        {
-          "year": 2026,
-          "week": 40,
-          "value": 6
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 2
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 8
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 4
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 4
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 6
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 3
-        }
-      ],
-      "trend": {
-        "latest_value": 3,
-        "previous_value": 6,
-        "absolute_change": -3,
-        "percent_change": -50,
-        "trend": "stable",
-        "window_size": 4
-      },
-      "cases_reported": 3,
-      "cases_estimated": 11,
-      "population": 3392617,
-      "trend_long": "Increasing",
-      "trend_short": "Stable"
-    },
-    {
-      "id": "11",
-      "abbr": "RO",
-      "name": "Rondônia",
+      "id": "13",
+      "abbr": "AM",
+      "name": "Amazonas",
       "intensity": "Segurança",
       "series": [
         {
           "year": 2026,
-          "week": 35,
-          "value": 7
-        },
-        {
-          "year": 2026,
           "week": 36,
-          "value": 7
+          "value": 48
         },
         {
           "year": 2026,
           "week": 37,
-          "value": 9
+          "value": 40
         },
         {
           "year": 2026,
           "week": 38,
-          "value": 8
+          "value": 41
         },
         {
           "year": 2026,
           "week": 39,
-          "value": 11
+          "value": 42
         },
         {
           "year": 2026,
           "week": 40,
-          "value": 8
+          "value": 39
         },
         {
           "year": 2026,
           "week": 41,
-          "value": 9
+          "value": 25
         },
         {
           "year": 2026,
           "week": 42,
-          "value": 10
+          "value": 41
         },
         {
           "year": 2026,
           "week": 43,
-          "value": 12
+          "value": 22
         },
         {
           "year": 2026,
           "week": 44,
-          "value": 14
+          "value": 27
         },
         {
           "year": 2026,
           "week": 45,
-          "value": 14
+          "value": 32
         },
         {
           "year": 2026,
           "week": 46,
-          "value": 2
+          "value": 33
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 7
         }
       ],
       "trend": {
-        "latest_value": 2,
-        "previous_value": 14,
-        "absolute_change": -12,
-        "percent_change": -85.7,
+        "latest_value": 7,
+        "previous_value": 33,
+        "absolute_change": -26,
+        "percent_change": -78.8,
         "trend": "falling",
         "window_size": 4
       },
-      "cases_reported": 2,
-      "cases_estimated": 14,
-      "population": 1757338,
-      "trend_long": "Increasing",
-      "trend_short": "Stable"
+      "cases_reported": 7,
+      "cases_estimated": 27,
+      "population": 4360926,
+      "trend_long": "Stable",
+      "trend_short": "Possibly decreasing"
+    },
+    {
+      "id": "16",
+      "abbr": "AP",
+      "name": "Amapá",
+      "intensity": "Baixo risco",
+      "series": [
+        {
+          "year": 2026,
+          "week": 36,
+          "value": 21
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "value": 27
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "value": 16
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "value": 22
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "value": 15
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 25
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 28
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 11
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 11
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 12
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 19
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 5
+        }
+      ],
+      "trend": {
+        "latest_value": 5,
+        "previous_value": 19,
+        "absolute_change": -14,
+        "percent_change": -73.7,
+        "trend": "stable",
+        "window_size": 4
+      },
+      "cases_reported": 5,
+      "cases_estimated": 18,
+      "population": 809953,
+      "trend_long": "Possibly decreasing",
+      "trend_short": "Possibly increasing"
     },
     {
       "id": "21",
@@ -1877,13 +1634,8 @@
       "series": [
         {
           "year": 2026,
-          "week": 35,
-          "value": 52
-        },
-        {
-          "year": 2026,
           "week": 36,
-          "value": 26
+          "value": 27
         },
         {
           "year": 2026,
@@ -1893,7 +1645,7 @@
         {
           "year": 2026,
           "week": 38,
-          "value": 25
+          "value": 27
         },
         {
           "year": 2026,
@@ -1903,12 +1655,12 @@
         {
           "year": 2026,
           "week": 40,
-          "value": 30
+          "value": 31
         },
         {
           "year": 2026,
           "week": 41,
-          "value": 27
+          "value": 28
         },
         {
           "year": 2026,
@@ -1923,7 +1675,169 @@
         {
           "year": 2026,
           "week": 44,
+          "value": 31
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 21
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 11
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 5
+        }
+      ],
+      "trend": {
+        "latest_value": 5,
+        "previous_value": 11,
+        "absolute_change": -6,
+        "percent_change": -54.5,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "cases_reported": 5,
+      "cases_estimated": 32,
+      "population": 7024557,
+      "trend_long": "Stable",
+      "trend_short": "Stable"
+    },
+    {
+      "id": "12",
+      "abbr": "AC",
+      "name": "Acre",
+      "intensity": "Segurança",
+      "series": [
+        {
+          "year": 2026,
+          "week": 36,
+          "value": 31
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "value": 24
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "value": 25
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "value": 19
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "value": 24
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 22
+        },
+        {
+          "year": 2026,
+          "week": 42,
           "value": 30
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 27
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 18
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 25
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 22
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 4
+        }
+      ],
+      "trend": {
+        "latest_value": 4,
+        "previous_value": 22,
+        "absolute_change": -18,
+        "percent_change": -81.8,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "cases_reported": 4,
+      "cases_estimated": 20,
+      "population": 887794,
+      "trend_long": "Possibly decreasing",
+      "trend_short": "Possibly decreasing"
+    },
+    {
+      "id": "14",
+      "abbr": "RR",
+      "name": "Roraima",
+      "intensity": "Alerta",
+      "series": [
+        {
+          "year": 2026,
+          "week": 36,
+          "value": 25
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "value": 25
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "value": 28
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "value": 25
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "value": 19
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 15
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 14
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 11
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 21
         },
         {
           "year": 2026,
@@ -1933,34 +1847,34 @@
         {
           "year": 2026,
           "week": 46,
-          "value": 2
+          "value": 12
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 3
         }
       ],
       "trend": {
-        "latest_value": 2,
-        "previous_value": 13,
-        "absolute_change": -11,
-        "percent_change": -84.6,
+        "latest_value": 3,
+        "previous_value": 12,
+        "absolute_change": -9,
+        "percent_change": -75,
         "trend": "falling",
         "window_size": 4
       },
-      "cases_reported": 2,
-      "cases_estimated": 30,
-      "population": 7024557,
-      "trend_long": "Stable",
+      "cases_reported": 3,
+      "cases_estimated": 11,
+      "population": 761012,
+      "trend_long": "Possibly decreasing",
       "trend_short": "Possibly decreasing"
     },
     {
       "id": "24",
       "abbr": "RN",
       "name": "Rio Grande do Norte",
-      "intensity": "Baixo risco",
+      "intensity": null,
       "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 34
-        },
         {
           "year": 2026,
           "week": 36,
@@ -1989,140 +1903,140 @@
         {
           "year": 2026,
           "week": 41,
-          "value": 19
+          "value": 20
         },
         {
           "year": 2026,
           "week": 42,
-          "value": 22
+          "value": 21
         },
         {
           "year": 2026,
           "week": 43,
-          "value": 18
+          "value": 20
         },
         {
           "year": 2026,
           "week": 44,
-          "value": 19
+          "value": 20
         },
         {
           "year": 2026,
           "week": 45,
-          "value": 16
+          "value": 20
         },
         {
           "year": 2026,
           "week": 46,
+          "value": 8
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 3
+        }
+      ],
+      "trend": {
+        "latest_value": 3,
+        "previous_value": 8,
+        "absolute_change": -5,
+        "percent_change": -62.5,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "cases_reported": 3,
+      "cases_estimated": 17,
+      "population": 3463737,
+      "trend_long": "Possibly decreasing",
+      "trend_short": "Possibly decreasing"
+    },
+    {
+      "id": "11",
+      "abbr": "RO",
+      "name": "Rondônia",
+      "intensity": "Baixo risco",
+      "series": [
+        {
+          "year": 2026,
+          "week": 36,
+          "value": 7
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "value": 9
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "value": 8
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "value": 11
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "value": 8
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 10
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 10
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 12
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 14
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 15
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 5
+        },
+        {
+          "year": 2026,
+          "week": 47,
           "value": 2
         }
       ],
       "trend": {
         "latest_value": 2,
-        "previous_value": 16,
-        "absolute_change": -14,
-        "percent_change": -87.5,
+        "previous_value": 5,
+        "absolute_change": -3,
+        "percent_change": -60,
         "trend": "falling",
         "window_size": 4
       },
       "cases_reported": 2,
-      "cases_estimated": 17,
-      "population": 3463737,
+      "cases_estimated": 12,
+      "population": 1757338,
       "trend_long": "Stable",
       "trend_short": "Possibly decreasing"
-    },
-    {
-      "id": "16",
-      "abbr": "AP",
-      "name": "Amapá",
-      "intensity": "Baixo risco",
-      "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 28
-        },
-        {
-          "year": 2026,
-          "week": 36,
-          "value": 21
-        },
-        {
-          "year": 2026,
-          "week": 37,
-          "value": 27
-        },
-        {
-          "year": 2026,
-          "week": 38,
-          "value": 16
-        },
-        {
-          "year": 2026,
-          "week": 39,
-          "value": 21
-        },
-        {
-          "year": 2026,
-          "week": 40,
-          "value": 15
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 26
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 28
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 11
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 12
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 9
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 1
-        }
-      ],
-      "trend": {
-        "latest_value": 1,
-        "previous_value": 9,
-        "absolute_change": -8,
-        "percent_change": -88.9,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "cases_reported": 1,
-      "cases_estimated": 10,
-      "population": 809953,
-      "trend_long": "Decreasing",
-      "trend_short": "Stable"
     },
     {
       "id": "17",
       "abbr": "TO",
       "name": "Tocantins",
-      "intensity": "Segurança",
+      "intensity": "Baixo risco",
       "series": [
-        {
-          "year": 2026,
-          "week": 35,
-          "value": 3
-        },
         {
           "year": 2026,
           "week": 36,
@@ -2171,11 +2085,97 @@
         {
           "year": 2026,
           "week": 45,
-          "value": 4
+          "value": 5
         },
         {
           "year": 2026,
           "week": 46,
+          "value": 1
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 2
+        }
+      ],
+      "trend": {
+        "latest_value": 2,
+        "previous_value": 1,
+        "absolute_change": 1,
+        "percent_change": 100,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "cases_reported": 2,
+      "cases_estimated": 6,
+      "population": 1595994,
+      "trend_long": "Increasing",
+      "trend_short": "Stable"
+    },
+    {
+      "id": "22",
+      "abbr": "PI",
+      "name": "Piauí",
+      "intensity": "Baixo risco",
+      "series": [
+        {
+          "year": 2026,
+          "week": 36,
+          "value": 6
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "value": 8
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "value": 13
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "value": 7
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "value": 6
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 2
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 8
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 4
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 6
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 8
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 4
+        },
+        {
+          "year": 2026,
+          "week": 47,
           "value": 0
         }
       ],
@@ -2188,10 +2188,10 @@
         "window_size": 4
       },
       "cases_reported": 0,
-      "cases_estimated": 4,
-      "population": 1595994,
+      "cases_estimated": 8,
+      "population": 3392617,
       "trend_long": "Stable",
-      "trend_short": "Stable"
+      "trend_short": "Possibly decreasing"
     }
   ]
 }
