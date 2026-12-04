@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T07:30:08Z",
+  "checked_at": "2026-12-04T14:54:58Z",
   "sources": [
     {"id": "who", "label": "World (WHO)", "outcome": "success"},
     {"id": "cdc", "label": "United States (CDC)", "outcome": "success"},

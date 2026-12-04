@@ -1,11 +1,40 @@
 {
-  "generated_at": "2026-12-03T07:24:35.076Z",
+  "generated_at": "2026-12-04T14:53:03.342Z",
   "sources": [
     "WHO"
   ],
   "outbreak_count": 266,
   "update_count": 500,
   "outbreaks": [
+    {
+      "id": "standalone:d41f190a-76aa-42d0-8f2e-36db9106ebe3",
+      "disease": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+      "first_seen": "2026-12-03T16:27:07Z",
+      "latest_update": "2026-12-03T16:27:07Z",
+      "update_count": 1,
+      "countries": [],
+      "is_global": true,
+      "latest_counts": {
+        "cases": 185,
+        "deaths": null,
+        "as_of": "1 December 2026"
+      },
+      "trend": null,
+      "updates": [
+        {
+          "id": "d41f190a-76aa-42d0-8f2e-36db9106ebe3",
+          "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+          "date": "2026-12-03T16:27:07Z",
+          "summary": "Arboviral diseases, particularly dengue, chikungunya and Zika virus disease, pose a growing and evolving public health threat worldwide. While the epidemiology and burden of these diseases vary by location, recent increases in their transmission have been reported in several WHO Regions, including in previously…",
+          "counts": {
+            "cases": 185,
+            "deaths": null,
+            "as_of": "1 December 2026"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-E000400",
       "disease": "Influenza A(H5N1) - United States of America",
@@ -8143,32 +8172,6 @@
           "url": "https://www.who.int/emergencies/disease-outbreak-news/item/human-infection-with-avian-influenza-a(h10n3)-china",
           "date": "2021-06-10T15:30:43Z",
           "summary": "On 31 May 2021, the National Health Commission of the People&rsquo;s Republic of China notified WHO of one confirmed case of human infection with avian influenza A(H10N3) virus. This is the first case of human infection with avian influenza A(H10N3) virus reported globally. The case is a 41-year-old male from…",
-          "counts": null
-        }
-      ]
-    },
-    {
-      "id": "2018",
-      "disease": "2018",
-      "first_seen": "2021-06-03T09:07:11Z",
-      "latest_update": "2021-06-03T09:07:11Z",
-      "update_count": 1,
-      "countries": [
-        {
-          "id": "682",
-          "name": "Saudi Arabia"
-        }
-      ],
-      "is_global": false,
-      "latest_counts": null,
-      "trend": null,
-      "updates": [
-        {
-          "id": "82e9b433-a8b4-415d-a9b2-175ceaf63193",
-          "title": "Middle east respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/28-december-2018-mers-saudi-arabia-en",
-          "date": "2021-06-03T09:07:11Z",
-          "summary": "From 31 October through 30 November 2018, the International Health Regulations (IHR 2005) National Focal Point of Saudi Arabia reported eight additional cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including two deaths. Details of these cases can be found in a separate document (see link…",
           "counts": null
         }
       ]

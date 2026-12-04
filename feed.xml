@@ -6,8 +6,16 @@
     <atom:link href="https://hiyata.github.io/outbreak-watch/feed.xml" rel="self" type="application/rss+xml" />
     <description>New and updated WHO Disease Outbreak News reports, aggregated by Outbreak Watch. Updated daily.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:30:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:54:58 GMT</lastBuildDate>
     <generator>outbreak-watch scripts/build-rss.mjs</generator>
+    <item>
+      <title>Arboviral diseases (chikungunya, dengue, Zika) - Global</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631</link>
+      <guid isPermaLink="false">d41f190a-76aa-42d0-8f2e-36db9106ebe3</guid>
+      <pubDate>Thu, 03 Dec 2026 16:27:07 GMT</pubDate>
+      <category>Arboviral diseases (chikungunya, dengue, Zika) - Global</category>
+      <description>Multi-country / global — Arboviral diseases, particularly dengue, chikungunya and Zika virus disease, pose a growing and evolving public health threat worldwide. While the epidemiology and burden of these diseases vary by location, recent increases in their transmission have been reported in several WHO Regions, including in previously… (185 cases reported as of this update)</description>
+    </item>
     <item>
       <title>Influenza A(H5N1) - United States of America</title>
       <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629</link>
@@ -479,14 +487,6 @@
       <pubDate>Fri, 16 May 2025 13:03:06 GMT</pubDate>
       <category>Yellow fever - Region of the Americas</category>
       <description> — From 29 December 2024 and as of 26 April 2025 (with data for Ecuador updated as of 2 May 2025), a total of 212 confirmed human cases of yellow fever, including 85 deaths, have been reported to WHO by five countries in the Region of the Americas (case fatality rate (CFR) 40%). The cases have been reported in the… (110 cases, 44 deaths reported as of this update)</description>
-    </item>
-    <item>
-      <title>Measles - Morocco</title>
-      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON568</link>
-      <guid isPermaLink="false">8e2169d0-8a98-45fd-85d9-40cee91b178f</guid>
-      <pubDate>Tue, 13 May 2025 13:55:16 GMT</pubDate>
-      <category>Measles - Morocco</category>
-      <description>Morocco — Since late 2023, Morocco has been experiencing a widespread measles outbreak. Cases have been recorded across all regions of the country, particularly among children and people who are unvaccinated. In response, the Ministry of Health and Social Protection (MOHSP), in collaboration with relevant sectors, activated the…</description>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,119 @@
+{
+  "pathogen": "zika",
+  "label": "Zika virus disease",
+  "genomeLength": 10808,
+  "genes": [
+    {
+      "name": "ancC",
+      "start": 108,
+      "end": 473,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "C",
+      "start": 108,
+      "end": 419,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "prM",
+      "start": 474,
+      "end": 977,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "pr",
+      "start": 474,
+      "end": 752,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "M",
+      "start": 753,
+      "end": 977,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "E",
+      "start": 978,
+      "end": 2489,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS1",
+      "start": 2490,
+      "end": 3545,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS2A",
+      "start": 3546,
+      "end": 4223,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS2B",
+      "start": 4224,
+      "end": 4613,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS3",
+      "start": 4614,
+      "end": 6464,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS4A",
+      "start": 6465,
+      "end": 6845,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "2K",
+      "start": 6846,
+      "end": 6914,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS4B",
+      "start": 6915,
+      "end": 7667,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS5",
+      "start": 7668,
+      "end": 10376,
+      "strand": "+",
+      "product": null,
+      "note": null
+    }
+  ]
+}

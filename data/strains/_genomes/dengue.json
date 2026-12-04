@@ -1,0 +1,103 @@
+{
+  "pathogen": "dengue",
+  "label": "Dengue",
+  "genomeLength": 10649,
+  "genes": [
+    {
+      "name": "C",
+      "start": 102,
+      "end": 440,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "pr",
+      "start": 441,
+      "end": 713,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "M",
+      "start": 441,
+      "end": 938,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "E",
+      "start": 939,
+      "end": 2423,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS1",
+      "start": 2424,
+      "end": 3479,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS2A",
+      "start": 3480,
+      "end": 4133,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS2B",
+      "start": 4134,
+      "end": 4523,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS3",
+      "start": 4524,
+      "end": 6377,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS4A",
+      "start": 6378,
+      "end": 6758,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "2K",
+      "start": 6759,
+      "end": 6827,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS4B",
+      "start": 6828,
+      "end": 7562,
+      "strand": "+",
+      "product": null,
+      "note": null
+    },
+    {
+      "name": "NS5",
+      "start": 7563,
+      "end": 10262,
+      "strand": "+",
+      "product": null,
+      "note": null
+    }
+  ]
+}
