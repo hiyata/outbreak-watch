@@ -1,10 +1,602 @@
 {
-  "generated_at": "2026-12-04T14:54:19.060Z",
+  "generated_at": "2026-12-05T15:44:11.646Z",
   "source": "UKHSA data dashboard (England regions)",
   "recency_window_days": 90,
   "history_points": 12,
-  "disease_count": 10,
+  "disease_count": 11,
   "diseases": [
+    {
+      "topic": "COVID-19",
+      "metric": "COVID-19_cases_casesByDay",
+      "latest_date": "2026-12-02",
+      "regions": [
+        {
+          "id": "east_midlands",
+          "name": "East Midlands",
+          "latest_value": 1,
+          "latest_date": "2026-12-02",
+          "value_4_weeks_ago": null,
+          "series": [
+            {
+              "date": "2026-11-21",
+              "value": 26
+            },
+            {
+              "date": "2026-11-22",
+              "value": 38
+            },
+            {
+              "date": "2026-11-23",
+              "value": 36
+            },
+            {
+              "date": "2026-11-24",
+              "value": 46
+            },
+            {
+              "date": "2026-11-25",
+              "value": 42
+            },
+            {
+              "date": "2026-11-26",
+              "value": 31
+            },
+            {
+              "date": "2026-11-27",
+              "value": 47
+            },
+            {
+              "date": "2026-11-28",
+              "value": 30
+            },
+            {
+              "date": "2026-11-29",
+              "value": 31
+            },
+            {
+              "date": "2026-11-30",
+              "value": 40
+            },
+            {
+              "date": "2026-12-01",
+              "value": 22
+            },
+            {
+              "date": "2026-12-02",
+              "value": 1
+            }
+          ],
+          "trend": {
+            "latest_value": 1,
+            "previous_value": 22,
+            "absolute_change": -21,
+            "percent_change": -95.5,
+            "trend": "falling",
+            "window_size": 4
+          }
+        },
+        {
+          "id": "east_of_england",
+          "name": "East of England",
+          "latest_value": 0,
+          "latest_date": "2026-12-02",
+          "value_4_weeks_ago": null,
+          "series": [
+            {
+              "date": "2026-11-21",
+              "value": 31
+            },
+            {
+              "date": "2026-11-22",
+              "value": 24
+            },
+            {
+              "date": "2026-11-23",
+              "value": 36
+            },
+            {
+              "date": "2026-11-24",
+              "value": 47
+            },
+            {
+              "date": "2026-11-25",
+              "value": 33
+            },
+            {
+              "date": "2026-11-26",
+              "value": 56
+            },
+            {
+              "date": "2026-11-27",
+              "value": 37
+            },
+            {
+              "date": "2026-11-28",
+              "value": 27
+            },
+            {
+              "date": "2026-11-29",
+              "value": 44
+            },
+            {
+              "date": "2026-11-30",
+              "value": 39
+            },
+            {
+              "date": "2026-12-01",
+              "value": 29
+            },
+            {
+              "date": "2026-12-02",
+              "value": 0
+            }
+          ],
+          "trend": {
+            "latest_value": 0,
+            "previous_value": 29,
+            "absolute_change": -29,
+            "percent_change": -100,
+            "trend": "falling",
+            "window_size": 4
+          }
+        },
+        {
+          "id": "london",
+          "name": "London",
+          "latest_value": 2,
+          "latest_date": "2026-12-02",
+          "value_4_weeks_ago": null,
+          "series": [
+            {
+              "date": "2026-11-21",
+              "value": 10
+            },
+            {
+              "date": "2026-11-22",
+              "value": 22
+            },
+            {
+              "date": "2026-11-23",
+              "value": 28
+            },
+            {
+              "date": "2026-11-24",
+              "value": 24
+            },
+            {
+              "date": "2026-11-25",
+              "value": 30
+            },
+            {
+              "date": "2026-11-26",
+              "value": 25
+            },
+            {
+              "date": "2026-11-27",
+              "value": 40
+            },
+            {
+              "date": "2026-11-28",
+              "value": 22
+            },
+            {
+              "date": "2026-11-29",
+              "value": 21
+            },
+            {
+              "date": "2026-11-30",
+              "value": 27
+            },
+            {
+              "date": "2026-12-01",
+              "value": 19
+            },
+            {
+              "date": "2026-12-02",
+              "value": 2
+            }
+          ],
+          "trend": {
+            "latest_value": 2,
+            "previous_value": 19,
+            "absolute_change": -17,
+            "percent_change": -89.5,
+            "trend": "falling",
+            "window_size": 4
+          }
+        },
+        {
+          "id": "north_east",
+          "name": "North East",
+          "latest_value": 3,
+          "latest_date": "2026-12-02",
+          "value_4_weeks_ago": null,
+          "series": [
+            {
+              "date": "2026-11-21",
+              "value": 8
+            },
+            {
+              "date": "2026-11-22",
+              "value": 18
+            },
+            {
+              "date": "2026-11-23",
+              "value": 23
+            },
+            {
+              "date": "2026-11-24",
+              "value": 27
+            },
+            {
+              "date": "2026-11-25",
+              "value": 36
+            },
+            {
+              "date": "2026-11-26",
+              "value": 26
+            },
+            {
+              "date": "2026-11-27",
+              "value": 38
+            },
+            {
+              "date": "2026-11-28",
+              "value": 23
+            },
+            {
+              "date": "2026-11-29",
+              "value": 18
+            },
+            {
+              "date": "2026-11-30",
+              "value": 34
+            },
+            {
+              "date": "2026-12-01",
+              "value": 10
+            },
+            {
+              "date": "2026-12-02",
+              "value": 3
+            }
+          ],
+          "trend": {
+            "latest_value": 3,
+            "previous_value": 10,
+            "absolute_change": -7,
+            "percent_change": -70,
+            "trend": "falling",
+            "window_size": 4
+          }
+        },
+        {
+          "id": "north_west",
+          "name": "North West",
+          "latest_value": 18,
+          "latest_date": "2026-12-02",
+          "value_4_weeks_ago": null,
+          "series": [
+            {
+              "date": "2026-11-21",
+              "value": 54
+            },
+            {
+              "date": "2026-11-22",
+              "value": 60
+            },
+            {
+              "date": "2026-11-23",
+              "value": 63
+            },
+            {
+              "date": "2026-11-24",
+              "value": 81
+            },
+            {
+              "date": "2026-11-25",
+              "value": 103
+            },
+            {
+              "date": "2026-11-26",
+              "value": 85
+            },
+            {
+              "date": "2026-11-27",
+              "value": 94
+            },
+            {
+              "date": "2026-11-28",
+              "value": 51
+            },
+            {
+              "date": "2026-11-29",
+              "value": 68
+            },
+            {
+              "date": "2026-11-30",
+              "value": 91
+            },
+            {
+              "date": "2026-12-01",
+              "value": 70
+            },
+            {
+              "date": "2026-12-02",
+              "value": 18
+            }
+          ],
+          "trend": {
+            "latest_value": 18,
+            "previous_value": 70,
+            "absolute_change": -52,
+            "percent_change": -74.3,
+            "trend": "falling",
+            "window_size": 4
+          }
+        },
+        {
+          "id": "south_east",
+          "name": "South East",
+          "latest_value": 1,
+          "latest_date": "2026-12-02",
+          "value_4_weeks_ago": null,
+          "series": [
+            {
+              "date": "2026-11-21",
+              "value": 28
+            },
+            {
+              "date": "2026-11-22",
+              "value": 36
+            },
+            {
+              "date": "2026-11-23",
+              "value": 48
+            },
+            {
+              "date": "2026-11-24",
+              "value": 40
+            },
+            {
+              "date": "2026-11-25",
+              "value": 41
+            },
+            {
+              "date": "2026-11-26",
+              "value": 41
+            },
+            {
+              "date": "2026-11-27",
+              "value": 60
+            },
+            {
+              "date": "2026-11-28",
+              "value": 29
+            },
+            {
+              "date": "2026-11-29",
+              "value": 36
+            },
+            {
+              "date": "2026-11-30",
+              "value": 40
+            },
+            {
+              "date": "2026-12-01",
+              "value": 17
+            },
+            {
+              "date": "2026-12-02",
+              "value": 1
+            }
+          ],
+          "trend": {
+            "latest_value": 1,
+            "previous_value": 17,
+            "absolute_change": -16,
+            "percent_change": -94.1,
+            "trend": "falling",
+            "window_size": 4
+          }
+        },
+        {
+          "id": "south_west",
+          "name": "South West",
+          "latest_value": 8,
+          "latest_date": "2026-12-02",
+          "value_4_weeks_ago": null,
+          "series": [
+            {
+              "date": "2026-11-21",
+              "value": 38
+            },
+            {
+              "date": "2026-11-22",
+              "value": 28
+            },
+            {
+              "date": "2026-11-23",
+              "value": 42
+            },
+            {
+              "date": "2026-11-24",
+              "value": 55
+            },
+            {
+              "date": "2026-11-25",
+              "value": 53
+            },
+            {
+              "date": "2026-11-26",
+              "value": 51
+            },
+            {
+              "date": "2026-11-27",
+              "value": 58
+            },
+            {
+              "date": "2026-11-28",
+              "value": 36
+            },
+            {
+              "date": "2026-11-29",
+              "value": 41
+            },
+            {
+              "date": "2026-11-30",
+              "value": 56
+            },
+            {
+              "date": "2026-12-01",
+              "value": 41
+            },
+            {
+              "date": "2026-12-02",
+              "value": 8
+            }
+          ],
+          "trend": {
+            "latest_value": 8,
+            "previous_value": 41,
+            "absolute_change": -33,
+            "percent_change": -80.5,
+            "trend": "falling",
+            "window_size": 4
+          }
+        },
+        {
+          "id": "west_midlands",
+          "name": "West Midlands",
+          "latest_value": 6,
+          "latest_date": "2026-12-02",
+          "value_4_weeks_ago": null,
+          "series": [
+            {
+              "date": "2026-11-21",
+              "value": 30
+            },
+            {
+              "date": "2026-11-22",
+              "value": 39
+            },
+            {
+              "date": "2026-11-23",
+              "value": 52
+            },
+            {
+              "date": "2026-11-24",
+              "value": 55
+            },
+            {
+              "date": "2026-11-25",
+              "value": 51
+            },
+            {
+              "date": "2026-11-26",
+              "value": 53
+            },
+            {
+              "date": "2026-11-27",
+              "value": 51
+            },
+            {
+              "date": "2026-11-28",
+              "value": 53
+            },
+            {
+              "date": "2026-11-29",
+              "value": 54
+            },
+            {
+              "date": "2026-11-30",
+              "value": 55
+            },
+            {
+              "date": "2026-12-01",
+              "value": 36
+            },
+            {
+              "date": "2026-12-02",
+              "value": 6
+            }
+          ],
+          "trend": {
+            "latest_value": 6,
+            "previous_value": 36,
+            "absolute_change": -30,
+            "percent_change": -83.3,
+            "trend": "falling",
+            "window_size": 4
+          }
+        },
+        {
+          "id": "yorkshire_and_humber",
+          "name": "Yorkshire and Humber",
+          "latest_value": 5,
+          "latest_date": "2026-12-02",
+          "value_4_weeks_ago": null,
+          "series": [
+            {
+              "date": "2026-11-21",
+              "value": 30
+            },
+            {
+              "date": "2026-11-22",
+              "value": 24
+            },
+            {
+              "date": "2026-11-23",
+              "value": 46
+            },
+            {
+              "date": "2026-11-24",
+              "value": 51
+            },
+            {
+              "date": "2026-11-25",
+              "value": 44
+            },
+            {
+              "date": "2026-11-26",
+              "value": 43
+            },
+            {
+              "date": "2026-11-27",
+              "value": 47
+            },
+            {
+              "date": "2026-11-28",
+              "value": 29
+            },
+            {
+              "date": "2026-11-29",
+              "value": 35
+            },
+            {
+              "date": "2026-11-30",
+              "value": 46
+            },
+            {
+              "date": "2026-12-01",
+              "value": 33
+            },
+            {
+              "date": "2026-12-02",
+              "value": 5
+            }
+          ],
+          "trend": {
+            "latest_value": 5,
+            "previous_value": 33,
+            "absolute_change": -28,
+            "percent_change": -84.8,
+            "trend": "falling",
+            "window_size": 4
+          }
+        }
+      ]
+    },
     {
       "topic": "Influenza",
       "metric": "influenza_healthcare_hospitalAdmissionRateByWeek",
