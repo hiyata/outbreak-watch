@@ -6,8 +6,16 @@
     <atom:link href="https://hiyata.github.io/outbreak-watch/feed.xml" rel="self" type="application/rss+xml" />
     <description>New and updated WHO Disease Outbreak News reports, aggregated by Outbreak Watch. Updated daily.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:52:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:26:39 GMT</lastBuildDate>
     <generator>outbreak-watch scripts/build-rss.mjs</generator>
+    <item>
+      <title>WHO’s Global Public Health Intelligence Activities – 2025</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635</link>
+      <guid isPermaLink="false">d09d561e-98be-4a3e-8ccf-83f4c75e4235</guid>
+      <pubDate>Tue, 15 Dec 2026 09:41:35 GMT</pubDate>
+      <category>WHO’s Global Public Health Intelligence Activities – 2025</category>
+      <description>Multi-country / global — In 2025, 401 acute public health events were reported to WHO under the International Health Regulations (IHR, 2005). Infectious diseases remained the predominant hazard type, accounting for nearly 80% of events reported globally. Some of the infectious diseases reported to WHO include avian influenza A(H5N1) and…</description>
+    </item>
     <item>
       <title>Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo</title>
       <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632</link>
@@ -479,14 +487,6 @@
       <pubDate>Wed, 28 May 2025 10:36:17 GMT</pubDate>
       <category>COVID-19 - Global Situation</category>
       <description>Multi-country / global — Since mid-February 2025, according to data available from sentinel sites, global SARS-CoV-2 activity has been increasing, with the test positivity rate reaching 11%, levels that have not been observed since July 2024. This rise is primarily observed in countries in the Eastern Mediterranean, South-East Asia, and…</description>
-    </item>
-    <item>
-      <title>Circulating vaccine-derived poliovirus type 2 (cVDPV2) - Papua New Guinea</title>
-      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON571</link>
-      <guid isPermaLink="false">346f0b12-f522-45fe-b839-fd5e6e08414c</guid>
-      <pubDate>Tue, 20 May 2025 13:42:18 GMT</pubDate>
-      <category>Circulating vaccine-derived poliovirus type 2 (cVDPV2)</category>
-      <description>Papua New Guinea — On 9 May 2025, the International Health Regulations (IHR) National Focal Point (NFP) for Papua New Guinea (PNG) notified WHO of the detection of circulating vaccine-derived poliovirus type 2 (cVDPV2) from stool specimens of two healthy children from Morobe province, Papua New Guinea (PNG). The detection of wild…</description>
     </item>
   </channel>
 </rss>

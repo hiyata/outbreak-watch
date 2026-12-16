@@ -1,11 +1,32 @@
 {
-  "generated_at": "2026-12-15T01:47:35.536Z",
+  "generated_at": "2026-12-16T02:21:11.788Z",
   "sources": [
     "WHO"
   ],
-  "outbreak_count": 265,
+  "outbreak_count": 266,
   "update_count": 500,
   "outbreaks": [
+    {
+      "id": "standalone:d09d561e-98be-4a3e-8ccf-83f4c75e4235",
+      "disease": "WHO’s Global Public Health Intelligence Activities – 2025",
+      "first_seen": "2026-12-15T09:41:35Z",
+      "latest_update": "2026-12-15T09:41:35Z",
+      "update_count": 1,
+      "countries": [],
+      "is_global": true,
+      "latest_counts": null,
+      "trend": null,
+      "updates": [
+        {
+          "id": "d09d561e-98be-4a3e-8ccf-83f4c75e4235",
+          "title": "WHO’s Global Public Health Intelligence Activities – 2025",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+          "date": "2026-12-15T09:41:35Z",
+          "summary": "In 2025, 401 acute public health events were reported to WHO under the International Health Regulations (IHR, 2005). Infectious diseases remained the predominant hazard type, accounting for nearly 80% of events reported globally. Some of the infectious diseases reported to WHO include avian influenza A(H5N1) and…",
+          "counts": null
+        }
+      ]
+    },
     {
       "id": "2026-E000253",
       "disease": "Ebola disease caused by Bundibugyo virus",
@@ -5033,7 +5054,7 @@
       "disease": "Ebola virus disease",
       "first_seen": "2018-01-30T23:00:00Z",
       "latest_update": "2022-07-28T09:17:10Z",
-      "update_count": 84,
+      "update_count": 83,
       "countries": [
         {
           "id": "324",
@@ -5789,14 +5810,6 @@
           "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON114",
           "date": "2019-01-10T00:00:00Z",
           "summary": "WHO and partners continue to respond to the ongoing Ebola virus disease (EVD) outbreak in one of the most complex settings possible. A decline in case incidence has been seen in Beni, the former epicentre. This is a strong positive indication of how effective the response can be despite multiple challenges. However,…",
-          "counts": null
-        },
-        {
-          "id": "4a654f92-93d8-433f-8275-416bef38cb16",
-          "title": "Ebola virus disease – Democratic Republic of the Congo",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON113",
-          "date": "2019-01-04T00:00:00Z",
-          "summary": "The response by WHO and partners to the ongoing Ebola virus disease (EVD) outbreak continues despite disruptions to key services due to security incidents taking place in Beni and Butembo during the recent election on 30 December 2018. In order to ensure the safety of all staff deployed, as a precautionary measure,…",
           "counts": null
         }
       ]
