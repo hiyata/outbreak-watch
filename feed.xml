@@ -6,7 +6,7 @@
     <atom:link href="https://hiyata.github.io/outbreak-watch/feed.xml" rel="self" type="application/rss+xml" />
     <description>New and updated WHO Disease Outbreak News reports, aggregated by Outbreak Watch. Updated daily.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:18:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:13:36 GMT</lastBuildDate>
     <generator>outbreak-watch scripts/build-rss.mjs</generator>
     <item>
       <title>WHO’s Global Public Health Intelligence Activities – 2025</title>
