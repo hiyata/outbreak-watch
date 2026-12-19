@@ -6,8 +6,40 @@
     <atom:link href="https://hiyata.github.io/outbreak-watch/feed.xml" rel="self" type="application/rss+xml" />
     <description>New and updated WHO Disease Outbreak News reports, aggregated by Outbreak Watch. Updated daily.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:54:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:13:40 GMT</lastBuildDate>
     <generator>outbreak-watch scripts/build-rss.mjs</generator>
+    <item>
+      <title>Nipah virus infection-India</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634</link>
+      <guid isPermaLink="false">f67b5301-138e-4413-a1cd-d2aa455e2b4f</guid>
+      <pubDate>Sat, 19 Dec 2026 11:09:43 GMT</pubDate>
+      <category>Nipah virus infection</category>
+      <description>India — Cases and deaths of Nipah virus (NiV) infection have been reported for the first time in the Telangana State of India. Between 7 and 17 December 2026, the National International Health Regulations (IHR) Focal Point of India notified WHO of seven laboratory-confirmed cases of NiV infection, including five deaths, in…</description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636</link>
+      <guid isPermaLink="false">8ca30944-35f5-45ef-92dc-612353a3d9d3</guid>
+      <pubDate>Fri, 18 Dec 2026 18:11:45 GMT</pubDate>
+      <category>Ebola disease caused by Bundibugyo virus</category>
+      <description>Dem. Rep. Congo, Nigeria, Kenya, Uganda — Since the publication of the previous Disease Outbreak News on 4 December 2026, additional confirmed cases and deaths due to Ebola disease caused by Bundibugyo virus (BVD) have continued to be reported in the Democratic Republic of the Congo. Transmission remains sustained across several affected provinces, while…</description>
+    </item>
+    <item>
+      <title>Mpox clade Ia, Germany</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633</link>
+      <guid isPermaLink="false">034a0719-0226-4cf5-bf89-533ee31c4ac8</guid>
+      <pubDate>Fri, 18 Dec 2026 16:14:24 GMT</pubDate>
+      <category>Mpox clade Ia, Germany</category>
+      <description>Germany — On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the States of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany. Symptom onset dates in the five individuals ranged from 18 to…</description>
+    </item>
+    <item>
+      <title>Yellow fever - WHO African Region</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637</link>
+      <guid isPermaLink="false">b35cb64e-e730-4174-82e6-786b76da4c19</guid>
+      <pubDate>Fri, 18 Dec 2026 13:58:42 GMT</pubDate>
+      <category>Yellow fever, WHO African Region</category>
+      <description> — Yellow fever transmission continues in the WHO African Region with recent or ongoing outbreaks affecting Burkina Faso, Côte d’Ivoire, Ghana and South Sudan. Based on the latest available country reports, 164 confirmed cases, including at least 43 deaths, had been recorded since 1 January 2026 across 10 countries:… (164 cases, 11 deaths reported as of this update)</description>
+    </item>
     <item>
       <title>WHO’s Global Public Health Intelligence Activities – 2025</title>
       <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635</link>
@@ -455,38 +487,6 @@
       <pubDate>Wed, 06 Aug 2025 11:33:56 GMT</pubDate>
       <category>Nipah virus infection</category>
       <description>India — Between 17 May and 12 July 2025, the Information and Public Relations Department, Government of Kerala informed through a series of official press releases about four confirmed cases, including two deaths, due to Nipah virus (NiV) infection in two districts of Kerala State. NiV infection is a bat-borne disease…</description>
-    </item>
-    <item>
-      <title>Rabies - Timor-Leste</title>
-      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON576</link>
-      <guid isPermaLink="false">06b298d7-ddd4-4a98-a8ff-91a377c4bda1</guid>
-      <pubDate>Thu, 24 Jul 2025 15:43:44 GMT</pubDate>
-      <category>Rabies</category>
-      <description>Timor-Leste — On 17 May 2025, the Timor-Leste government reported to the World Health Organization (WHO) a fatal human case of rabies from Ermera Municipality. Between May and mid-June 2025, Timor-Leste confirmed four human rabies deaths in the municipalities of Bobonaro (n=2), Ermera (n=1) and Oecusse (n=1). All cases involved…</description>
-    </item>
-    <item>
-      <title>Avian Influenza A(H5N1) - Cambodia</title>
-      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON575</link>
-      <guid isPermaLink="false">89f9e700-3014-4d99-8b27-209ac074a48e</guid>
-      <pubDate>Sat, 05 Jul 2025 05:49:39 GMT</pubDate>
-      <category>Avian Influenza A(H5N1)</category>
-      <description>Cambodia — Between 1 January and 1 July 2025, the World Health Organization (WHO) was notified by Cambodia’s International Health Regulations (IHR) National Focal Point (NFP) of 11 laboratory-confirmed cases of human infection with avian influenza A(H5N1) virus. Seven of the 11 cases were reported in June, an unusual monthly…</description>
-    </item>
-    <item>
-      <title>Anthrax – Thailand</title>
-      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON573</link>
-      <guid isPermaLink="false">5085bedf-99a3-4ac7-94b2-27af1d2995e7</guid>
-      <pubDate>Thu, 29 May 2025 16:34:32 GMT</pubDate>
-      <category>Anthrax</category>
-      <description>Thailand — In early May 2025, the International Health Regulations National Focal Point (IHR NFP) for Thailand notified WHO of four cases of cutaneous anthrax. One of the affected individuals died as a result of disease complications, while the remaining three cases were hospitalized and received appropriate medical care. All…</description>
-    </item>
-    <item>
-      <title>COVID-19 - Global Situation</title>
-      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON572</link>
-      <guid isPermaLink="false">5292d2f8-1c50-4a58-94d4-2aa270f87a05</guid>
-      <pubDate>Wed, 28 May 2025 10:36:17 GMT</pubDate>
-      <category>COVID-19 - Global Situation</category>
-      <description>Multi-country / global — Since mid-February 2025, according to data available from sentinel sites, global SARS-CoV-2 activity has been increasing, with the test positivity rate reaching 11%, levels that have not been observed since July 2024. This rise is primarily observed in countries in the Eastern Mediterranean, South-East Asia, and…</description>
     </item>
   </channel>
 </rss>

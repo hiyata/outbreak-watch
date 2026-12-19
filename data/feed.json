@@ -1,28 +1,33 @@
 {
-  "generated_at": "2026-12-18T12:48:44.127Z",
+  "generated_at": "2026-12-19T12:12:12.911Z",
   "sources": [
     "WHO"
   ],
-  "outbreak_count": 266,
+  "outbreak_count": 267,
   "update_count": 500,
   "outbreaks": [
     {
-      "id": "standalone:d09d561e-98be-4a3e-8ccf-83f4c75e4235",
-      "disease": "WHO’s Global Public Health Intelligence Activities – 2025",
-      "first_seen": "2026-12-15T09:41:35Z",
-      "latest_update": "2026-12-15T09:41:35Z",
+      "id": "2026-E000457",
+      "disease": "Nipah virus infection",
+      "first_seen": "2026-12-19T19:00:00Z",
+      "latest_update": "2026-12-19T11:09:43Z",
       "update_count": 1,
-      "countries": [],
-      "is_global": true,
+      "countries": [
+        {
+          "id": "356",
+          "name": "India"
+        }
+      ],
+      "is_global": false,
       "latest_counts": null,
       "trend": null,
       "updates": [
         {
-          "id": "d09d561e-98be-4a3e-8ccf-83f4c75e4235",
-          "title": "WHO’s Global Public Health Intelligence Activities – 2025",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-          "date": "2026-12-15T09:41:35Z",
-          "summary": "In 2025, 401 acute public health events were reported to WHO under the International Health Regulations (IHR, 2005). Infectious diseases remained the predominant hazard type, accounting for nearly 80% of events reported globally. Some of the infectious diseases reported to WHO include avian influenza A(H5N1) and…",
+          "id": "f67b5301-138e-4413-a1cd-d2aa455e2b4f",
+          "title": "Nipah virus infection-India",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+          "date": "2026-12-19T11:09:43Z",
+          "summary": "Cases and deaths of Nipah virus (NiV) infection have been reported for the first time in the Telangana State of India. Between 7 and 17 December 2026, the National International Health Regulations (IHR) Focal Point of India notified WHO of seven laboratory-confirmed cases of NiV infection, including five deaths, in…",
           "counts": null
         }
       ]
@@ -31,8 +36,8 @@
       "id": "2026-E000253",
       "disease": "Ebola disease caused by Bundibugyo virus",
       "first_seen": "2026-05-14T06:00:00Z",
-      "latest_update": "2026-12-04T20:27:07Z",
-      "update_count": 18,
+      "latest_update": "2026-12-18T18:11:45Z",
+      "update_count": 19,
       "countries": [
         {
           "id": "180",
@@ -66,6 +71,14 @@
         "window_size": 4
       },
       "updates": [
+        {
+          "id": "8ca30944-35f5-45ef-92dc-612353a3d9d3",
+          "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+          "date": "2026-12-18T18:11:45Z",
+          "summary": "Since the publication of the previous Disease Outbreak News on 4 December 2026, additional confirmed cases and deaths due to Ebola disease caused by Bundibugyo virus (BVD) have continued to be reported in the Democratic Republic of the Congo. Transmission remains sustained across several affected provinces, while…",
+          "counts": null
+        },
         {
           "id": "36c729d3-fe29-4773-9037-af5904075332",
           "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
@@ -265,6 +278,90 @@
       ]
     },
     {
+      "id": "2026-E000429",
+      "disease": "Mpox clade Ia, Germany",
+      "first_seen": "2026-12-18T19:00:00Z",
+      "latest_update": "2026-12-18T16:14:24Z",
+      "update_count": 1,
+      "countries": [
+        {
+          "id": "276",
+          "name": "Germany"
+        }
+      ],
+      "is_global": false,
+      "latest_counts": null,
+      "trend": null,
+      "updates": [
+        {
+          "id": "034a0719-0226-4cf5-bf89-533ee31c4ac8",
+          "title": "Mpox clade Ia, Germany",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+          "date": "2026-12-18T16:14:24Z",
+          "summary": "On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the States of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany. Symptom onset dates in the five individuals ranged from 18 to…",
+          "counts": null
+        }
+      ]
+    },
+    {
+      "id": "2026-E000194",
+      "disease": "Yellow fever, WHO African Region",
+      "first_seen": "2026-01-01T09:11:59Z",
+      "latest_update": "2026-12-18T13:58:42Z",
+      "update_count": 2,
+      "countries": [],
+      "is_global": false,
+      "latest_counts": {
+        "cases": 164,
+        "deaths": 11,
+        "as_of": "14 December 2026"
+      },
+      "trend": null,
+      "updates": [
+        {
+          "id": "b35cb64e-e730-4174-82e6-786b76da4c19",
+          "title": "Yellow fever - WHO African Region",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+          "date": "2026-12-18T13:58:42Z",
+          "summary": "Yellow fever transmission continues in the WHO African Region with recent or ongoing outbreaks affecting Burkina Faso, Côte d’Ivoire, Ghana and South Sudan. Based on the latest available country reports, 164 confirmed cases, including at least 43 deaths, had been recorded since 1 January 2026 across 10 countries:…",
+          "counts": {
+            "cases": 164,
+            "deaths": 11,
+            "as_of": "14 December 2026"
+          }
+        },
+        {
+          "id": "ed87efed-9b8e-492e-ad7d-1e1e22e9f77b",
+          "title": "Yellow fever - WHO African Region",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624",
+          "date": "2026-11-06T09:01:14Z",
+          "summary": "Yellow fever transmission continues in the WHO African Region, with recent outbreak activity concentrated in parts of West Africa. Between 1 January and 12 October 2026, 67 confirmed cases, including 18 deaths, were recorded in nine countries in the Region: Burkina Faso, Cameroon, the Central African Republic, Côte…",
+          "counts": null
+        }
+      ]
+    },
+    {
+      "id": "standalone:d09d561e-98be-4a3e-8ccf-83f4c75e4235",
+      "disease": "WHO’s Global Public Health Intelligence Activities – 2025",
+      "first_seen": "2026-12-15T09:41:35Z",
+      "latest_update": "2026-12-15T09:41:35Z",
+      "update_count": 1,
+      "countries": [],
+      "is_global": true,
+      "latest_counts": null,
+      "trend": null,
+      "updates": [
+        {
+          "id": "d09d561e-98be-4a3e-8ccf-83f4c75e4235",
+          "title": "WHO’s Global Public Health Intelligence Activities – 2025",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+          "date": "2026-12-15T09:41:35Z",
+          "summary": "In 2025, 401 acute public health events were reported to WHO under the International Health Regulations (IHR, 2005). Infectious diseases remained the predominant hazard type, accounting for nearly 80% of events reported globally. Some of the infectious diseases reported to WHO include avian influenza A(H5N1) and…",
+          "counts": null
+        }
+      ]
+    },
+    {
       "id": "standalone:d41f190a-76aa-42d0-8f2e-36db9106ebe3",
       "disease": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
       "first_seen": "2026-12-03T16:27:07Z",
@@ -410,32 +507,11 @@
       ]
     },
     {
-      "id": "2026-E000194",
-      "disease": "Yellow fever, WHO African Region",
-      "first_seen": "2026-01-01T09:11:59Z",
-      "latest_update": "2026-11-06T09:01:14Z",
-      "update_count": 1,
-      "countries": [],
-      "is_global": false,
-      "latest_counts": null,
-      "trend": null,
-      "updates": [
-        {
-          "id": "ed87efed-9b8e-492e-ad7d-1e1e22e9f77b",
-          "title": "Yellow fever - WHO African Region",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624",
-          "date": "2026-11-06T09:01:14Z",
-          "summary": "Yellow fever transmission continues in the WHO African Region, with recent outbreak activity concentrated in parts of West Africa. Between 1 January and 12 October 2026, 67 confirmed cases, including 18 deaths, were recorded in nine countries in the Region: Burkina Faso, Cameroon, the Central African Republic, Côte…",
-          "counts": null
-        }
-      ]
-    },
-    {
       "id": "2012-E000288",
       "disease": "Middle East respiratory syndrome coronavirus (MERS-CoV)",
       "first_seen": "2021-04-14T18:00:00Z",
       "latest_update": "2026-10-15T16:22:00Z",
-      "update_count": 26,
+      "update_count": 25,
       "countries": [
         {
           "id": "682",
@@ -644,14 +720,6 @@
           "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON170",
           "date": "2019-02-15T00:00:00Z",
           "summary": "From 1 January through 31 January 2019, the International Health Regulations (IHR) National Focal Point of Saudi Arabia reported fourteen additional cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including three deaths.",
-          "counts": null
-        },
-        {
-          "id": "2707ee4a-076b-4f79-8c90-0c174fd598ee",
-          "title": "Middle East respiratory syndrome coronavirus – Saudi Arabia",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON999",
-          "date": "2019-01-16T00:00:00Z",
-          "summary": "From 1 December 2018 through 31 December 2018, the International Health Regulations (IHR) National Focal Point of Saudi Arabia reported five additional cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection. Details of these cases can be found in a separate document (see link below). MERS-CoV cases…",
           "counts": null
         }
       ]
@@ -5054,7 +5122,7 @@
       "disease": "Ebola virus disease",
       "first_seen": "2018-01-30T23:00:00Z",
       "latest_update": "2022-07-28T09:17:10Z",
-      "update_count": 83,
+      "update_count": 82,
       "countries": [
         {
           "id": "324",
@@ -5802,14 +5870,6 @@
           "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON119",
           "date": "2019-01-17T00:00:00Z",
           "summary": "The Ministry of Health (MoH), WHO and partners continue to respond to the ongoing Ebola virus disease (EVD) outbreak in one of the most complex settings possible. A high number of cases are still being reported, most notably from the metropolitan areas of Katwa Health Zone during the past week. The decline in case…",
-          "counts": null
-        },
-        {
-          "id": "c6196f9a-471d-43e7-819d-a486f2ef13b5",
-          "title": "Ebola virus disease – Democratic Republic of the Congo",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON114",
-          "date": "2019-01-10T00:00:00Z",
-          "summary": "WHO and partners continue to respond to the ongoing Ebola virus disease (EVD) outbreak in one of the most complex settings possible. A decline in case incidence has been seen in Beni, the former epicentre. This is a strong positive indication of how effective the response can be despite multiple challenges. However,…",
           "counts": null
         }
       ]
@@ -9037,15 +9097,11 @@
       "disease": "Yellow fever",
       "first_seen": "2019-01-01T19:00:00Z",
       "latest_update": "2019-04-18T00:00:00Z",
-      "update_count": 3,
+      "update_count": 2,
       "countries": [
         {
           "id": "076",
           "name": "Brazil"
-        },
-        {
-          "id": "566",
-          "name": "Nigeria"
         }
       ],
       "is_global": false,
@@ -9066,14 +9122,6 @@
           "url": "https://www.who.int/emergencies/disease-outbreak-news/item/11-february-2019-yellow-fever-brazil-en",
           "date": "2019-02-11T00:00:00Z",
           "summary": "11 February 2019 Brazil is currently in the seasonal period for yellow fever, which occurs from December through May. The expansion of the historical area of yellow fever transmission to areas in the south-east of the country in areas along the Atlantic coast previously considered risk-free led to two waves of…",
-          "counts": null
-        },
-        {
-          "id": "cf3a36dd-5bd4-4bcf-b5c3-789004b76f4b",
-          "title": "Yellow fever – Nigeria",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/09-january-2019-yellow-fever-nigeria-en",
-          "date": "2019-01-09T00:00:00Z",
-          "summary": "On 22 November 2018, the World Health Organization was informed of a cluster of suspected Yellow fever (YF) cases and deaths in Edo State, Nigeria. Edo State is located less than 400km from Lagos on a dense population movement axis between Lagos and South-Eastern Nigeria. Edo State is also a known endemic area for…",
           "counts": null
         }
       ]
@@ -9265,32 +9313,6 @@
             "deaths": 11,
             "as_of": "17 January 2019"
           }
-        }
-      ]
-    },
-    {
-      "id": "2018-E000068",
-      "disease": "Poliomyelitis",
-      "first_seen": "2019-01-01T19:00:00Z",
-      "latest_update": "2019-01-08T00:00:00Z",
-      "update_count": 1,
-      "countries": [
-        {
-          "id": "180",
-          "name": "Dem. Rep. Congo"
-        }
-      ],
-      "is_global": false,
-      "latest_counts": null,
-      "trend": null,
-      "updates": [
-        {
-          "id": "e142394c-d83b-4d55-a263-a2948615d454",
-          "title": "Circulating vaccine-derived poliovirus type 2 - Democratic Republic of the Congo",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/08-january-2019-poliovirus-drc-en",
-          "date": "2019-01-08T00:00:00Z",
-          "summary": "As of October 2018, genetically-linked circulating vaccine-derived poliovirus type 2 (cVDPV2) isolates were detected in two cases from Haut-Katanga province (Mufunga-Sampwe district) in the Democratic Republic of the Congo. The first case was a 11-year old child who experienced onset of acute flaccid paralysis (AFP)…",
-          "counts": null
         }
       ]
     }
