@@ -6,8 +6,16 @@
     <atom:link href="https://hiyata.github.io/outbreak-watch/feed.xml" rel="self" type="application/rss+xml" />
     <description>New and updated WHO Disease Outbreak News reports, aggregated by Outbreak Watch. Updated daily.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:22:22 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:27:57 GMT</lastBuildDate>
     <generator>outbreak-watch scripts/build-rss.mjs</generator>
+    <item>
+      <title>Middle East respiratory syndrome (MERS) - China</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638</link>
+      <guid isPermaLink="false">ca01e5f1-d398-4d6a-b72f-980920df36b4</guid>
+      <pubDate>Sun, 20 Dec 2026 16:32:44 GMT</pubDate>
+      <category>Middle East respiratory syndrome coronavirus</category>
+      <description>China — On 18 December 2026, the National Disease Control and Prevention Administration of China notified the World Health Organization (WHO) of three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, in Urumqi, Xinjiang, China. All three cases were over 50…</description>
+    </item>
     <item>
       <title>Nipah virus infection-India</title>
       <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634</link>
@@ -479,14 +487,6 @@
       <pubDate>Wed, 20 Aug 2025 16:36:57 GMT</pubDate>
       <category>Circulating vaccine-derived poliovirus type 1</category>
       <description>Israel — On 4 August 2025, Israel notified WHO of a circulating vaccine-derived poliovirus type 1 (cVDPV1) outbreak. Between February and July 2025, nine genetically linked virus isolates were found in environmental samples from seven sites, mainly in Jerusalem and the Central Region. No human cases of paralytic polio have…</description>
-    </item>
-    <item>
-      <title>Nipah Virus Infection - India</title>
-      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON577</link>
-      <guid isPermaLink="false">62f952d7-6521-43c9-af05-e2467b1b1423</guid>
-      <pubDate>Wed, 06 Aug 2025 11:33:56 GMT</pubDate>
-      <category>Nipah virus infection</category>
-      <description>India — Between 17 May and 12 July 2025, the Information and Public Relations Department, Government of Kerala informed through a series of official press releases about four confirmed cases, including two deaths, due to Nipah virus (NiV) infection in two districts of Kerala State. NiV infection is a bat-borne disease…</description>
     </item>
   </channel>
 </rss>

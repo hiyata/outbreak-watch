@@ -1,11 +1,37 @@
 {
-  "generated_at": "2026-12-20T12:20:01.195Z",
+  "generated_at": "2026-12-21T15:26:40.537Z",
   "sources": [
     "WHO"
   ],
-  "outbreak_count": 267,
+  "outbreak_count": 268,
   "update_count": 500,
   "outbreaks": [
+    {
+      "id": "2026-E000483",
+      "disease": "Middle East respiratory syndrome coronavirus",
+      "first_seen": "2026-12-19T16:24:00Z",
+      "latest_update": "2026-12-20T16:32:44Z",
+      "update_count": 1,
+      "countries": [
+        {
+          "id": "156",
+          "name": "China"
+        }
+      ],
+      "is_global": false,
+      "latest_counts": null,
+      "trend": null,
+      "updates": [
+        {
+          "id": "ca01e5f1-d398-4d6a-b72f-980920df36b4",
+          "title": "Middle East respiratory syndrome (MERS) - China",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+          "date": "2026-12-20T16:32:44Z",
+          "summary": "On 18 December 2026, the National Disease Control and Prevention Administration of China notified the World Health Organization (WHO) of three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, in Urumqi, Xinjiang, China. All three cases were over 50…",
+          "counts": null
+        }
+      ]
+    },
     {
       "id": "2026-E000457",
       "disease": "Nipah virus infection",
@@ -5122,7 +5148,7 @@
       "disease": "Ebola virus disease",
       "first_seen": "2018-01-30T23:00:00Z",
       "latest_update": "2022-07-28T09:17:10Z",
-      "update_count": 82,
+      "update_count": 81,
       "countries": [
         {
           "id": "324",
@@ -5862,14 +5888,6 @@
           "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON121",
           "date": "2019-01-24T00:00:00Z",
           "summary": "The Ministry of Health (MoH), WHO and partners have continued to face challenges in the containment and control of the Ebola virus disease (EVD) outbreak in the Democratic Republic of the Congo. The number of reported cases increased during recent weeks, most notably from the Katwa health zone where response teams…",
-          "counts": null
-        },
-        {
-          "id": "09caae3d-bc8d-4597-9885-ecbf08cbe618",
-          "title": "Ebola virus disease – Democratic Republic of the Congo",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON119",
-          "date": "2019-01-17T00:00:00Z",
-          "summary": "The Ministry of Health (MoH), WHO and partners continue to respond to the ongoing Ebola virus disease (EVD) outbreak in one of the most complex settings possible. A high number of cases are still being reported, most notably from the metropolitan areas of Katwa Health Zone during the past week. The decline in case…",
           "counts": null
         }
       ]
