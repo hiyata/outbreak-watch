@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:44:52.556Z",
+  "generated_at": "2026-12-29T15:04:20.480Z",
   "source": "RKI SurvStat (Robert Koch Institute)",
   "year": 2026,
   "week": 52,
@@ -8,8 +8,8 @@
   "diseases": [
     {
       "disease": "Influenza, saisonal",
-      "total_current_week": 7501,
-      "total_ytd": 253961,
+      "total_current_week": 8761,
+      "total_ytd": 255319,
       "states_reporting": 16,
       "national_series": [
         {
@@ -50,7 +50,7 @@
         {
           "year": 2026,
           "week": 48,
-          "value": 2265
+          "value": 2266
         },
         {
           "year": 2026,
@@ -60,24 +60,24 @@
         {
           "year": 2026,
           "week": 50,
-          "value": 8126
+          "value": 8162
         },
         {
           "year": 2026,
           "week": 51,
-          "value": 12706
+          "value": 12767
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 7501
+          "value": 8761
         }
       ],
       "national_trend": {
-        "latest_value": 7501,
-        "previous_value": 12706,
-        "absolute_change": -5205,
-        "percent_change": -41,
+        "latest_value": 8761,
+        "previous_value": 12767,
+        "absolute_change": -4006,
+        "percent_change": -31.4,
         "trend": "rising",
         "window_size": 4
       },
@@ -85,121 +85,121 @@
         {
           "id": "09",
           "name": "Bavaria",
-          "current_week": 1950,
-          "ytd": 40783,
+          "current_week": 2285,
+          "ytd": 41122,
           "population": 13176426
         },
         {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 1423,
-          "ytd": 43262,
+          "current_week": 1704,
+          "ytd": 43544,
           "population": 18017520
         },
         {
           "id": "08",
           "name": "Baden-Württemberg",
-          "current_week": 783,
-          "ytd": 25127,
+          "current_week": 912,
+          "ytd": 25257,
           "population": 11230740
-        },
-        {
-          "id": "06",
-          "name": "Hesse",
-          "current_week": 600,
-          "ytd": 13871,
-          "population": 6267546
         },
         {
           "id": "14",
           "name": "Saxony",
-          "current_week": 501,
-          "ytd": 25462,
+          "current_week": 670,
+          "ytd": 25719,
           "population": 4054689
+        },
+        {
+          "id": "06",
+          "name": "Hesse",
+          "current_week": 640,
+          "ytd": 13911,
+          "population": 6267546
         },
         {
           "id": "07",
           "name": "Rhineland-Palatinate",
-          "current_week": 341,
-          "ytd": 11270,
+          "current_week": 448,
+          "ytd": 11377,
           "population": 4125163
-        },
-        {
-          "id": "11",
-          "name": "Berlin",
-          "current_week": 334,
-          "ytd": 9910,
-          "population": 3662381
         },
         {
           "id": "03",
           "name": "Lower Saxony",
-          "current_week": 318,
-          "ytd": 16904,
+          "current_week": 409,
+          "ytd": 16995,
           "population": 8008135
+        },
+        {
+          "id": "11",
+          "name": "Berlin",
+          "current_week": 342,
+          "ytd": 9919,
+          "population": 3662381
         },
         {
           "id": "12",
           "name": "Brandenburg",
-          "current_week": 265,
-          "ytd": 12659,
+          "current_week": 272,
+          "ytd": 12666,
           "population": 2554464
         },
         {
           "id": "01",
           "name": "Schleswig-Holstein",
-          "current_week": 225,
-          "ytd": 7882,
+          "current_week": 239,
+          "ytd": 7898,
           "population": 2953202
         },
         {
           "id": "15",
           "name": "Saxony-Anhalt",
-          "current_week": 206,
-          "ytd": 13019,
+          "current_week": 220,
+          "ytd": 13033,
           "population": 2144570
         },
         {
           "id": "16",
           "name": "Thuringia",
-          "current_week": 191,
-          "ytd": 12189,
+          "current_week": 208,
+          "ytd": 12207,
           "population": 2114870
         },
         {
           "id": "02",
           "name": "Hamburg",
-          "current_week": 129,
-          "ytd": 5565,
+          "current_week": 132,
+          "ytd": 5568,
           "population": 1851596
-        },
-        {
-          "id": "10",
-          "name": "Saarland",
-          "current_week": 101,
-          "ytd": 2331,
-          "population": 1014047
         },
         {
           "id": "13",
           "name": "Mecklenburg-Western Pomerania",
-          "current_week": 93,
-          "ytd": 12560,
+          "current_week": 130,
+          "ytd": 12597,
           "population": 1578041
+        },
+        {
+          "id": "10",
+          "name": "Saarland",
+          "current_week": 108,
+          "ytd": 2338,
+          "population": 1014047
         },
         {
           "id": "04",
           "name": "Bremen",
-          "current_week": 41,
-          "ytd": 1167,
+          "current_week": 42,
+          "ytd": 1168,
           "population": 702655
         }
       ]
     },
     {
       "disease": "(e) COVID-19",
-      "total_current_week": 6603,
-      "total_ytd": 81792,
+      "total_current_week": 7585,
+      "total_ytd": 82834,
       "states_reporting": 16,
       "national_series": [
         {
@@ -225,12 +225,12 @@
         {
           "year": 2026,
           "week": 45,
-          "value": 1692
+          "value": 1693
         },
         {
           "year": 2026,
           "week": 46,
-          "value": 2421
+          "value": 2422
         },
         {
           "year": 2026,
@@ -240,34 +240,34 @@
         {
           "year": 2026,
           "week": 48,
-          "value": 3999
+          "value": 4003
         },
         {
           "year": 2026,
           "week": 49,
-          "value": 5892
+          "value": 5920
         },
         {
           "year": 2026,
           "week": 50,
-          "value": 9423
+          "value": 9434
         },
         {
           "year": 2026,
           "week": 51,
-          "value": 11864
+          "value": 11879
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 6603
+          "value": 7585
         }
       ],
       "national_trend": {
-        "latest_value": 6603,
-        "previous_value": 11864,
-        "absolute_change": -5261,
-        "percent_change": -44.3,
+        "latest_value": 7585,
+        "previous_value": 11879,
+        "absolute_change": -4294,
+        "percent_change": -36.1,
         "trend": "stable",
         "window_size": 4
       },
@@ -275,121 +275,121 @@
         {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 1326,
-          "ytd": 16990,
+          "current_week": 1593,
+          "ytd": 17260,
           "population": 18017520
         },
         {
           "id": "09",
           "name": "Bavaria",
-          "current_week": 1142,
-          "ytd": 13210,
+          "current_week": 1324,
+          "ytd": 13398,
           "population": 13176426
         },
         {
           "id": "08",
           "name": "Baden-Württemberg",
-          "current_week": 749,
-          "ytd": 7767,
+          "current_week": 842,
+          "ytd": 7860,
           "population": 11230740
-        },
-        {
-          "id": "06",
-          "name": "Hesse",
-          "current_week": 468,
-          "ytd": 5512,
-          "population": 6267546
         },
         {
           "id": "03",
           "name": "Lower Saxony",
-          "current_week": 450,
-          "ytd": 5344,
+          "current_week": 558,
+          "ytd": 5453,
           "population": 8008135
+        },
+        {
+          "id": "06",
+          "name": "Hesse",
+          "current_week": 495,
+          "ytd": 5539,
+          "population": 6267546
         },
         {
           "id": "14",
           "name": "Saxony",
-          "current_week": 410,
-          "ytd": 6123,
+          "current_week": 490,
+          "ytd": 6253,
           "population": 4054689
         },
         {
           "id": "07",
           "name": "Rhineland-Palatinate",
-          "current_week": 362,
-          "ytd": 4587,
+          "current_week": 463,
+          "ytd": 4687,
           "population": 4125163
         },
         {
           "id": "11",
           "name": "Berlin",
-          "current_week": 328,
-          "ytd": 4210,
+          "current_week": 340,
+          "ytd": 4222,
           "population": 3662381
         },
         {
           "id": "12",
           "name": "Brandenburg",
-          "current_week": 326,
-          "ytd": 3772,
+          "current_week": 329,
+          "ytd": 3776,
           "population": 2554464
         },
         {
           "id": "01",
           "name": "Schleswig-Holstein",
-          "current_week": 236,
-          "ytd": 2782,
+          "current_week": 246,
+          "ytd": 2792,
           "population": 2953202
-        },
-        {
-          "id": "15",
-          "name": "Saxony-Anhalt",
-          "current_week": 213,
-          "ytd": 3150,
-          "population": 2144570
         },
         {
           "id": "16",
           "name": "Thuringia",
-          "current_week": 207,
-          "ytd": 2823,
+          "current_week": 230,
+          "ytd": 2846,
           "population": 2114870
         },
         {
-          "id": "02",
-          "name": "Hamburg",
-          "current_week": 123,
-          "ytd": 1642,
-          "population": 1851596
+          "id": "15",
+          "name": "Saxony-Anhalt",
+          "current_week": 226,
+          "ytd": 3163,
+          "population": 2144570
         },
         {
           "id": "13",
           "name": "Mecklenburg-Western Pomerania",
-          "current_week": 122,
-          "ytd": 2341,
+          "current_week": 165,
+          "ytd": 2384,
           "population": 1578041
+        },
+        {
+          "id": "02",
+          "name": "Hamburg",
+          "current_week": 131,
+          "ytd": 1650,
+          "population": 1851596
         },
         {
           "id": "10",
           "name": "Saarland",
-          "current_week": 90,
-          "ytd": 1072,
+          "current_week": 94,
+          "ytd": 1076,
           "population": 1014047
         },
         {
           "id": "04",
           "name": "Bremen",
-          "current_week": 51,
-          "ytd": 467,
+          "current_week": 59,
+          "ytd": 475,
           "population": 702655
         }
       ]
     },
     {
       "disease": "Noroviral gastroenteritis",
-      "total_current_week": 1393,
-      "total_ytd": 117506,
+      "total_current_week": 1645,
+      "total_ytd": 117763,
       "states_reporting": 16,
       "national_series": [
         {
@@ -430,7 +430,7 @@
         {
           "year": 2026,
           "week": 48,
-          "value": 2016
+          "value": 2017
         },
         {
           "year": 2026,
@@ -440,103 +440,103 @@
         {
           "year": 2026,
           "week": 50,
-          "value": 2483
+          "value": 2484
         },
         {
           "year": 2026,
           "week": 51,
-          "value": 2430
+          "value": 2432
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 1393
+          "value": 1645
         }
       ],
       "national_trend": {
-        "latest_value": 1393,
-        "previous_value": 2430,
-        "absolute_change": -1037,
-        "percent_change": -42.7,
-        "trend": "falling",
+        "latest_value": 1645,
+        "previous_value": 2432,
+        "absolute_change": -787,
+        "percent_change": -32.4,
+        "trend": "stable",
         "window_size": 4
       },
       "states": [
         {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 232,
-          "ytd": 19923,
+          "current_week": 290,
+          "ytd": 19982,
           "population": 18017520
         },
         {
           "id": "09",
           "name": "Bavaria",
-          "current_week": 214,
-          "ytd": 14564,
+          "current_week": 239,
+          "ytd": 14591,
           "population": 13176426
         },
         {
           "id": "03",
           "name": "Lower Saxony",
-          "current_week": 163,
-          "ytd": 10727,
+          "current_week": 192,
+          "ytd": 10756,
           "population": 8008135
         },
         {
           "id": "08",
           "name": "Baden-Württemberg",
-          "current_week": 160,
-          "ytd": 9892,
+          "current_week": 169,
+          "ytd": 9901,
           "population": 11230740
         },
         {
           "id": "06",
           "name": "Hesse",
-          "current_week": 125,
-          "ytd": 7784,
+          "current_week": 141,
+          "ytd": 7801,
           "population": 6267546
-        },
-        {
-          "id": "15",
-          "name": "Saxony-Anhalt",
-          "current_week": 99,
-          "ytd": 6020,
-          "population": 2144570
         },
         {
           "id": "16",
           "name": "Thuringia",
-          "current_week": 73,
-          "ytd": 6798,
+          "current_week": 113,
+          "ytd": 6838,
           "population": 2114870
+        },
+        {
+          "id": "15",
+          "name": "Saxony-Anhalt",
+          "current_week": 107,
+          "ytd": 6028,
+          "population": 2144570
         },
         {
           "id": "14",
           "name": "Saxony",
-          "current_week": 68,
-          "ytd": 7592,
+          "current_week": 87,
+          "ytd": 7612,
           "population": 4054689
         },
         {
           "id": "07",
           "name": "Rhineland-Palatinate",
-          "current_week": 52,
-          "ytd": 5283,
+          "current_week": 81,
+          "ytd": 5312,
           "population": 4125163
         },
         {
           "id": "01",
           "name": "Schleswig-Holstein",
-          "current_week": 48,
-          "ytd": 5363,
+          "current_week": 53,
+          "ytd": 5368,
           "population": 2953202
         },
         {
           "id": "12",
           "name": "Brandenburg",
-          "current_week": 47,
-          "ytd": 6234,
+          "current_week": 51,
+          "ytd": 6238,
           "population": 2554464
         },
         {
@@ -556,8 +556,8 @@
         {
           "id": "13",
           "name": "Mecklenburg-Western Pomerania",
-          "current_week": 22,
-          "ytd": 5333,
+          "current_week": 32,
+          "ytd": 5343,
           "population": 1578041
         },
         {
@@ -578,8 +578,8 @@
     },
     {
       "disease": "Campylobacteriosis",
-      "total_current_week": 554,
-      "total_ytd": 76896,
+      "total_current_week": 647,
+      "total_ytd": 76992,
       "states_reporting": 16,
       "national_series": [
         {
@@ -620,7 +620,7 @@
         {
           "year": 2026,
           "week": 48,
-          "value": 1338
+          "value": 1339
         },
         {
           "year": 2026,
@@ -635,19 +635,19 @@
         {
           "year": 2026,
           "week": 51,
-          "value": 1155
+          "value": 1158
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 554
+          "value": 647
         }
       ],
       "national_trend": {
-        "latest_value": 554,
-        "previous_value": 1155,
-        "absolute_change": -601,
-        "percent_change": -52,
+        "latest_value": 647,
+        "previous_value": 1158,
+        "absolute_change": -511,
+        "percent_change": -44.1,
         "trend": "falling",
         "window_size": 4
       },
@@ -655,64 +655,64 @@
         {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 113,
-          "ytd": 17420,
+          "current_week": 139,
+          "ytd": 17446,
           "population": 18017520
         },
         {
           "id": "09",
           "name": "Bavaria",
-          "current_week": 80,
-          "ytd": 11120,
+          "current_week": 88,
+          "ytd": 11129,
           "population": 13176426
         },
         {
           "id": "08",
           "name": "Baden-Württemberg",
-          "current_week": 63,
-          "ytd": 8515,
+          "current_week": 70,
+          "ytd": 8522,
           "population": 11230740
         },
         {
           "id": "06",
           "name": "Hesse",
-          "current_week": 47,
-          "ytd": 5074,
+          "current_week": 50,
+          "ytd": 5077,
           "population": 6267546
         },
         {
-          "id": "11",
-          "name": "Berlin",
-          "current_week": 37,
-          "ytd": 3059,
-          "population": 3662381
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 46,
+          "ytd": 4796,
+          "population": 4054689
         },
         {
           "id": "03",
           "name": "Lower Saxony",
-          "current_week": 36,
-          "ytd": 7467,
+          "current_week": 46,
+          "ytd": 7477,
           "population": 8008135
         },
         {
           "id": "07",
           "name": "Rhineland-Palatinate",
-          "current_week": 32,
-          "ytd": 4417,
+          "current_week": 39,
+          "ytd": 4424,
           "population": 4125163
         },
         {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 29,
-          "ytd": 4776,
-          "population": 4054689
+          "id": "11",
+          "name": "Berlin",
+          "current_week": 38,
+          "ytd": 3060,
+          "population": 3662381
         },
         {
           "id": "01",
           "name": "Schleswig-Holstein",
-          "current_week": 29,
-          "ytd": 3008,
+          "current_week": 33,
+          "ytd": 3012,
           "population": 2953202
         },
         {
@@ -725,30 +725,30 @@
         {
           "id": "16",
           "name": "Thuringia",
-          "current_week": 18,
-          "ytd": 2359,
+          "current_week": 22,
+          "ytd": 2363,
           "population": 2114870
         },
         {
           "id": "15",
           "name": "Saxony-Anhalt",
-          "current_week": 17,
-          "ytd": 2059,
+          "current_week": 19,
+          "ytd": 2061,
           "population": 2144570
+        },
+        {
+          "id": "13",
+          "name": "Mecklenburg-Western Pomerania",
+          "current_week": 15,
+          "ytd": 2067,
+          "population": 1578041
         },
         {
           "id": "02",
           "name": "Hamburg",
           "current_week": 13,
-          "ytd": 1653,
+          "ytd": 1652,
           "population": 1851596
-        },
-        {
-          "id": "13",
-          "name": "Mecklenburg-Western Pomerania",
-          "current_week": 11,
-          "ytd": 2063,
-          "population": 1578041
         },
         {
           "id": "10",
@@ -767,199 +767,9 @@
       ]
     },
     {
-      "disease": "(e) Keuchhusten (Meldepflicht gemäß IfSG)",
-      "total_current_week": 321,
-      "total_ytd": 28145,
-      "states_reporting": 16,
-      "national_series": [
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 605
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 617
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 708
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 860
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 845
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 1060
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "value": 1142
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "value": 1482
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "value": 1528
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "value": 1562
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "value": 1352
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "value": 321
-        }
-      ],
-      "national_trend": {
-        "latest_value": 321,
-        "previous_value": 1352,
-        "absolute_change": -1031,
-        "percent_change": -76.3,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "states": [
-        {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 83,
-          "ytd": 11349,
-          "population": 13176426
-        },
-        {
-          "id": "05",
-          "name": "North Rhine-Westphalia",
-          "current_week": 34,
-          "ytd": 2561,
-          "population": 18017520
-        },
-        {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 32,
-          "ytd": 2258,
-          "population": 4054689
-        },
-        {
-          "id": "15",
-          "name": "Saxony-Anhalt",
-          "current_week": 32,
-          "ytd": 1622,
-          "population": 2144570
-        },
-        {
-          "id": "08",
-          "name": "Baden-Württemberg",
-          "current_week": 26,
-          "ytd": 2391,
-          "population": 11230740
-        },
-        {
-          "id": "12",
-          "name": "Brandenburg",
-          "current_week": 20,
-          "ytd": 861,
-          "population": 2554464
-        },
-        {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 20,
-          "ytd": 1330,
-          "population": 2114870
-        },
-        {
-          "id": "03",
-          "name": "Lower Saxony",
-          "current_week": 19,
-          "ytd": 821,
-          "population": 8008135
-        },
-        {
-          "id": "06",
-          "name": "Hesse",
-          "current_week": 19,
-          "ytd": 1420,
-          "population": 6267546
-        },
-        {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 12,
-          "ytd": 1380,
-          "population": 4125163
-        },
-        {
-          "id": "13",
-          "name": "Mecklenburg-Western Pomerania",
-          "current_week": 10,
-          "ytd": 650,
-          "population": 1578041
-        },
-        {
-          "id": "11",
-          "name": "Berlin",
-          "current_week": 9,
-          "ytd": 522,
-          "population": 3662381
-        },
-        {
-          "id": "02",
-          "name": "Hamburg",
-          "current_week": 2,
-          "ytd": 462,
-          "population": 1851596
-        },
-        {
-          "id": "10",
-          "name": "Saarland",
-          "current_week": 1,
-          "ytd": 168,
-          "population": 1014047
-        },
-        {
-          "id": "01",
-          "name": "Schleswig-Holstein",
-          "current_week": 1,
-          "ytd": 317,
-          "population": 2953202
-        },
-        {
-          "id": "04",
-          "name": "Bremen",
-          "current_week": 1,
-          "ytd": 33,
-          "population": 702655
-        }
-      ]
-    },
-    {
       "disease": "(e) RSV (Meldepflicht gemäß IfSG)",
-      "total_current_week": 315,
-      "total_ytd": 68776,
+      "total_current_week": 370,
+      "total_ytd": 68832,
       "states_reporting": 16,
       "national_series": [
         {
@@ -1015,19 +825,19 @@
         {
           "year": 2026,
           "week": 51,
-          "value": 473
+          "value": 474
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 315
+          "value": 370
         }
       ],
       "national_trend": {
-        "latest_value": 315,
-        "previous_value": 473,
-        "absolute_change": -158,
-        "percent_change": -33.4,
+        "latest_value": 370,
+        "previous_value": 474,
+        "absolute_change": -104,
+        "percent_change": -21.9,
         "trend": "rising",
         "window_size": 4
       },
@@ -1035,50 +845,50 @@
         {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 77,
-          "ytd": 8674,
+          "current_week": 94,
+          "ytd": 8692,
           "population": 18017520
         },
         {
           "id": "09",
           "name": "Bavaria",
-          "current_week": 63,
-          "ytd": 13722,
+          "current_week": 75,
+          "ytd": 13734,
           "population": 13176426
         },
         {
           "id": "14",
           "name": "Saxony",
-          "current_week": 28,
-          "ytd": 8402,
+          "current_week": 38,
+          "ytd": 8412,
           "population": 4054689
         },
         {
           "id": "08",
           "name": "Baden-Württemberg",
-          "current_week": 26,
-          "ytd": 6239,
+          "current_week": 28,
+          "ytd": 6241,
           "population": 11230740
         },
         {
           "id": "03",
           "name": "Lower Saxony",
-          "current_week": 20,
-          "ytd": 4459,
+          "current_week": 26,
+          "ytd": 4465,
           "population": 8008135
         },
         {
           "id": "06",
           "name": "Hesse",
-          "current_week": 20,
-          "ytd": 3713,
+          "current_week": 23,
+          "ytd": 3716,
           "population": 6267546
         },
         {
           "id": "11",
           "name": "Berlin",
-          "current_week": 15,
-          "ytd": 2358,
+          "current_week": 16,
+          "ytd": 2359,
           "population": 3662381
         },
         {
@@ -1098,15 +908,15 @@
         {
           "id": "07",
           "name": "Rhineland-Palatinate",
-          "current_week": 10,
-          "ytd": 2448,
+          "current_week": 11,
+          "ytd": 2449,
           "population": 4125163
         },
         {
           "id": "16",
           "name": "Thuringia",
-          "current_week": 8,
-          "ytd": 3177,
+          "current_week": 9,
+          "ytd": 3178,
           "population": 2114870
         },
         {
@@ -1119,9 +929,16 @@
         {
           "id": "15",
           "name": "Saxony-Anhalt",
-          "current_week": 5,
-          "ytd": 5894,
+          "current_week": 6,
+          "ytd": 5895,
           "population": 2144570
+        },
+        {
+          "id": "13",
+          "name": "Mecklenburg-Western Pomerania",
+          "current_week": 3,
+          "ytd": 2389,
+          "population": 1578041
         },
         {
           "id": "04",
@@ -1136,20 +953,203 @@
           "current_week": 2,
           "ytd": 603,
           "population": 1014047
+        }
+      ]
+    },
+    {
+      "disease": "(e) Keuchhusten (Meldepflicht gemäß IfSG)",
+      "total_current_week": 365,
+      "total_ytd": 28200,
+      "states_reporting": 16,
+      "national_series": [
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 605
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 617
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 709
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 861
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 845
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 1060
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 1143
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "value": 1483
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "value": 1529
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "value": 1562
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "value": 1358
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "value": 365
+        }
+      ],
+      "national_trend": {
+        "latest_value": 365,
+        "previous_value": 1358,
+        "absolute_change": -993,
+        "percent_change": -73.1,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "states": [
+        {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 95,
+          "ytd": 11362,
+          "population": 13176426
+        },
+        {
+          "id": "05",
+          "name": "North Rhine-Westphalia",
+          "current_week": 43,
+          "ytd": 2571,
+          "population": 18017520
+        },
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 37,
+          "ytd": 2266,
+          "population": 4054689
+        },
+        {
+          "id": "15",
+          "name": "Saxony-Anhalt",
+          "current_week": 33,
+          "ytd": 1623,
+          "population": 2144570
+        },
+        {
+          "id": "08",
+          "name": "Baden-Württemberg",
+          "current_week": 32,
+          "ytd": 2403,
+          "population": 11230740
+        },
+        {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 25,
+          "ytd": 1335,
+          "population": 2114870
+        },
+        {
+          "id": "12",
+          "name": "Brandenburg",
+          "current_week": 20,
+          "ytd": 861,
+          "population": 2554464
+        },
+        {
+          "id": "03",
+          "name": "Lower Saxony",
+          "current_week": 19,
+          "ytd": 821,
+          "population": 8008135
+        },
+        {
+          "id": "06",
+          "name": "Hesse",
+          "current_week": 19,
+          "ytd": 1420,
+          "population": 6267546
+        },
+        {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 15,
+          "ytd": 1383,
+          "population": 4125163
         },
         {
           "id": "13",
           "name": "Mecklenburg-Western Pomerania",
-          "current_week": 2,
-          "ytd": 2388,
+          "current_week": 13,
+          "ytd": 653,
           "population": 1578041
+        },
+        {
+          "id": "11",
+          "name": "Berlin",
+          "current_week": 9,
+          "ytd": 522,
+          "population": 3662381
+        },
+        {
+          "id": "02",
+          "name": "Hamburg",
+          "current_week": 2,
+          "ytd": 462,
+          "population": 1851596
+        },
+        {
+          "id": "10",
+          "name": "Saarland",
+          "current_week": 1,
+          "ytd": 168,
+          "population": 1014047
+        },
+        {
+          "id": "01",
+          "name": "Schleswig-Holstein",
+          "current_week": 1,
+          "ytd": 317,
+          "population": 2953202
+        },
+        {
+          "id": "04",
+          "name": "Bremen",
+          "current_week": 1,
+          "ytd": 33,
+          "population": 702655
         }
       ]
     },
     {
       "disease": "Rotavirus gastroenteritis",
-      "total_current_week": 261,
-      "total_ytd": 34682,
+      "total_current_week": 305,
+      "total_ytd": 34727,
       "states_reporting": 16,
       "national_series": [
         {
@@ -1200,7 +1200,7 @@
         {
           "year": 2026,
           "week": 50,
-          "value": 523
+          "value": 524
         },
         {
           "year": 2026,
@@ -1210,66 +1210,80 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 261
+          "value": 305
         }
       ],
       "national_trend": {
-        "latest_value": 261,
+        "latest_value": 305,
         "previous_value": 514,
-        "absolute_change": -253,
-        "percent_change": -49.2,
+        "absolute_change": -209,
+        "percent_change": -40.7,
         "trend": "falling",
         "window_size": 4
       },
       "states": [
         {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 45,
-          "ytd": 4545,
-          "population": 13176426
-        },
-        {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 41,
-          "ytd": 5744,
+          "current_week": 52,
+          "ytd": 5755,
           "population": 18017520
+        },
+        {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 50,
+          "ytd": 4550,
+          "population": 13176426
         },
         {
           "id": "03",
           "name": "Lower Saxony",
-          "current_week": 34,
-          "ytd": 3288,
+          "current_week": 41,
+          "ytd": 3295,
           "population": 8008135
         },
         {
           "id": "08",
           "name": "Baden-Württemberg",
-          "current_week": 34,
-          "ytd": 2839,
+          "current_week": 41,
+          "ytd": 2846,
           "population": 11230740
         },
         {
           "id": "06",
           "name": "Hesse",
-          "current_week": 32,
-          "ytd": 2558,
+          "current_week": 33,
+          "ytd": 2559,
           "population": 6267546
         },
         {
           "id": "16",
           "name": "Thuringia",
-          "current_week": 16,
-          "ytd": 1722,
+          "current_week": 17,
+          "ytd": 1723,
           "population": 2114870
         },
         {
           "id": "15",
           "name": "Saxony-Anhalt",
-          "current_week": 11,
-          "ytd": 1335,
+          "current_week": 13,
+          "ytd": 1337,
           "population": 2144570
+        },
+        {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 12,
+          "ytd": 1352,
+          "population": 4125163
+        },
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 11,
+          "ytd": 3754,
+          "population": 4054689
         },
         {
           "id": "12",
@@ -1286,32 +1300,25 @@
           "population": 2953202
         },
         {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 9,
-          "ytd": 1349,
-          "population": 4125163
-        },
-        {
           "id": "13",
           "name": "Mecklenburg-Western Pomerania",
-          "current_week": 7,
-          "ytd": 1317,
+          "current_week": 8,
+          "ytd": 1318,
           "population": 1578041
-        },
-        {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 7,
-          "ytd": 3749,
-          "population": 4054689
         },
         {
           "id": "02",
           "name": "Hamburg",
-          "current_week": 2,
-          "ytd": 779,
+          "current_week": 3,
+          "ytd": 780,
           "population": 1851596
+        },
+        {
+          "id": "11",
+          "name": "Berlin",
+          "current_week": 2,
+          "ytd": 1579,
+          "population": 3662381
         },
         {
           "id": "04",
@@ -1326,20 +1333,13 @@
           "current_week": 1,
           "ytd": 212,
           "population": 1014047
-        },
-        {
-          "id": "11",
-          "name": "Berlin",
-          "current_week": 1,
-          "ytd": 1578,
-          "population": 3662381
         }
       ]
     },
     {
       "disease": "Chickenpox",
-      "total_current_week": 235,
-      "total_ytd": 19675,
+      "total_current_week": 277,
+      "total_ytd": 19725,
       "states_reporting": 16,
       "national_series": [
         {
@@ -1380,7 +1380,7 @@
         {
           "year": 2026,
           "week": 48,
-          "value": 465
+          "value": 466
         },
         {
           "year": 2026,
@@ -1395,19 +1395,19 @@
         {
           "year": 2026,
           "week": 51,
-          "value": 409
+          "value": 416
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 235
+          "value": 277
         }
       ],
       "national_trend": {
-        "latest_value": 235,
-        "previous_value": 409,
-        "absolute_change": -174,
-        "percent_change": -42.5,
+        "latest_value": 277,
+        "previous_value": 416,
+        "absolute_change": -139,
+        "percent_change": -33.4,
         "trend": "falling",
         "window_size": 4
       },
@@ -1415,44 +1415,51 @@
         {
           "id": "09",
           "name": "Bavaria",
-          "current_week": 53,
-          "ytd": 4606,
+          "current_week": 62,
+          "ytd": 4620,
           "population": 13176426
         },
         {
           "id": "08",
           "name": "Baden-Württemberg",
-          "current_week": 46,
-          "ytd": 2984,
+          "current_week": 55,
+          "ytd": 2994,
           "population": 11230740
         },
         {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 36,
-          "ytd": 3774,
+          "current_week": 42,
+          "ytd": 3779,
           "population": 18017520
         },
         {
           "id": "14",
           "name": "Saxony",
-          "current_week": 23,
-          "ytd": 1557,
+          "current_week": 28,
+          "ytd": 1562,
           "population": 4054689
         },
         {
           "id": "06",
           "name": "Hesse",
-          "current_week": 18,
-          "ytd": 984,
+          "current_week": 23,
+          "ytd": 989,
           "population": 6267546
         },
         {
           "id": "03",
           "name": "Lower Saxony",
-          "current_week": 16,
-          "ytd": 1484,
+          "current_week": 19,
+          "ytd": 1487,
           "population": 8008135
+        },
+        {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 9,
+          "ytd": 640,
+          "population": 4125163
         },
         {
           "id": "12",
@@ -1462,11 +1469,11 @@
           "population": 2554464
         },
         {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
+          "id": "01",
+          "name": "Schleswig-Holstein",
           "current_week": 7,
-          "ytd": 638,
-          "population": 4125163
+          "ytd": 597,
+          "population": 2953202
         },
         {
           "id": "16",
@@ -1479,14 +1486,14 @@
           "id": "02",
           "name": "Hamburg",
           "current_week": 6,
-          "ytd": 495,
+          "ytd": 496,
           "population": 1851596
         },
         {
           "id": "11",
           "name": "Berlin",
           "current_week": 5,
-          "ytd": 890,
+          "ytd": 891,
           "population": 3662381
         },
         {
@@ -1495,13 +1502,6 @@
           "current_week": 5,
           "ytd": 180,
           "population": 2144570
-        },
-        {
-          "id": "01",
-          "name": "Schleswig-Holstein",
-          "current_week": 4,
-          "ytd": 593,
-          "population": 2953202
         },
         {
           "id": "04",
@@ -1528,8 +1528,8 @@
     },
     {
       "disease": "Hepatitis E",
-      "total_current_week": 180,
-      "total_ytd": 14159,
+      "total_current_week": 212,
+      "total_ytd": 14196,
       "states_reporting": 16,
       "national_series": [
         {
@@ -1580,62 +1580,69 @@
         {
           "year": 2026,
           "week": 50,
-          "value": 291
+          "value": 293
         },
         {
           "year": 2026,
           "week": 51,
-          "value": 281
+          "value": 284
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 180
+          "value": 212
         }
       ],
       "national_trend": {
-        "latest_value": 180,
-        "previous_value": 281,
-        "absolute_change": -101,
-        "percent_change": -35.9,
-        "trend": "falling",
+        "latest_value": 212,
+        "previous_value": 284,
+        "absolute_change": -72,
+        "percent_change": -25.4,
+        "trend": "stable",
         "window_size": 4
       },
       "states": [
         {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 26,
-          "ytd": 1716,
-          "population": 13176426
-        },
-        {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 24,
-          "ytd": 2793,
+          "current_week": 34,
+          "ytd": 2804,
           "population": 18017520
+        },
+        {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 29,
+          "ytd": 1719,
+          "population": 13176426
         },
         {
           "id": "03",
           "name": "Lower Saxony",
-          "current_week": 22,
-          "ytd": 1632,
+          "current_week": 26,
+          "ytd": 1636,
           "population": 8008135
         },
         {
           "id": "14",
           "name": "Saxony",
-          "current_week": 19,
-          "ytd": 1055,
+          "current_week": 21,
+          "ytd": 1061,
           "population": 4054689
         },
         {
           "id": "06",
           "name": "Hesse",
-          "current_week": 15,
-          "ytd": 932,
+          "current_week": 17,
+          "ytd": 934,
           "population": 6267546
+        },
+        {
+          "id": "08",
+          "name": "Baden-Württemberg",
+          "current_week": 17,
+          "ytd": 1301,
+          "population": 11230740
         },
         {
           "id": "16",
@@ -1645,11 +1652,11 @@
           "population": 2114870
         },
         {
-          "id": "08",
-          "name": "Baden-Württemberg",
+          "id": "07",
+          "name": "Rhineland-Palatinate",
           "current_week": 11,
-          "ytd": 1295,
-          "population": 11230740
+          "ytd": 767,
+          "population": 4125163
         },
         {
           "id": "11",
@@ -1673,11 +1680,11 @@
           "population": 2554464
         },
         {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 8,
-          "ytd": 764,
-          "population": 4125163
+          "id": "01",
+          "name": "Schleswig-Holstein",
+          "current_week": 6,
+          "ytd": 564,
+          "population": 2953202
         },
         {
           "id": "15",
@@ -1687,17 +1694,10 @@
           "population": 2144570
         },
         {
-          "id": "01",
-          "name": "Schleswig-Holstein",
-          "current_week": 5,
-          "ytd": 563,
-          "population": 2953202
-        },
-        {
           "id": "02",
           "name": "Hamburg",
-          "current_week": 3,
-          "ytd": 212,
+          "current_week": 4,
+          "ytd": 213,
           "population": 1851596
         },
         {
@@ -1718,8 +1718,8 @@
     },
     {
       "disease": "(e) Pneumokokken (Meldepflicht gemäß IfSG)",
-      "total_current_week": 158,
-      "total_ytd": 9407,
+      "total_current_week": 186,
+      "total_ytd": 9437,
       "states_reporting": 16,
       "national_series": [
         {
@@ -1770,24 +1770,24 @@
         {
           "year": 2026,
           "week": 50,
-          "value": 237
+          "value": 238
         },
         {
           "year": 2026,
           "week": 51,
-          "value": 259
+          "value": 260
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 158
+          "value": 186
         }
       ],
       "national_trend": {
-        "latest_value": 158,
-        "previous_value": 259,
-        "absolute_change": -101,
-        "percent_change": -39,
+        "latest_value": 186,
+        "previous_value": 260,
+        "absolute_change": -74,
+        "percent_change": -28.5,
         "trend": "stable",
         "window_size": 4
       },
@@ -1795,29 +1795,29 @@
         {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 41,
-          "ytd": 2327,
+          "current_week": 52,
+          "ytd": 2338,
           "population": 18017520
         },
         {
           "id": "09",
           "name": "Bavaria",
-          "current_week": 24,
-          "ytd": 1329,
+          "current_week": 29,
+          "ytd": 1334,
           "population": 13176426
         },
         {
           "id": "08",
           "name": "Baden-Württemberg",
-          "current_week": 20,
-          "ytd": 1187,
+          "current_week": 25,
+          "ytd": 1192,
           "population": 11230740
         },
         {
           "id": "03",
           "name": "Lower Saxony",
-          "current_week": 15,
-          "ytd": 898,
+          "current_week": 17,
+          "ytd": 900,
           "population": 8008135
         },
         {
@@ -1828,6 +1828,13 @@
           "population": 6267546
         },
         {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 10,
+          "ytd": 431,
+          "population": 4125163
+        },
+        {
           "id": "11",
           "name": "Berlin",
           "current_week": 9,
@@ -1835,17 +1842,17 @@
           "population": 3662381
         },
         {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 7,
-          "ytd": 428,
-          "population": 4125163
+          "id": "12",
+          "name": "Brandenburg",
+          "current_week": 5,
+          "ytd": 242,
+          "population": 2554464
         },
         {
           "id": "14",
           "name": "Saxony",
           "current_week": 5,
-          "ytd": 465,
+          "ytd": 466,
           "population": 4054689
         },
         {
@@ -1856,6 +1863,13 @@
           "population": 2144570
         },
         {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 5,
+          "ytd": 181,
+          "population": 2114870
+        },
+        {
           "id": "01",
           "name": "Schleswig-Holstein",
           "current_week": 5,
@@ -1863,39 +1877,18 @@
           "population": 2953202
         },
         {
-          "id": "12",
-          "name": "Brandenburg",
-          "current_week": 4,
-          "ytd": 241,
-          "population": 2554464
-        },
-        {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 4,
-          "ytd": 180,
-          "population": 2114870
-        },
-        {
           "id": "02",
           "name": "Hamburg",
           "current_week": 4,
-          "ytd": 210,
+          "ytd": 211,
           "population": 1851596
         },
         {
           "id": "10",
           "name": "Saarland",
-          "current_week": 2,
-          "ytd": 149,
+          "current_week": 3,
+          "ytd": 150,
           "population": 1014047
-        },
-        {
-          "id": "04",
-          "name": "Bremen",
-          "current_week": 1,
-          "ytd": 77,
-          "population": 702655
         },
         {
           "id": "13",
@@ -1903,24 +1896,31 @@
           "current_week": 0,
           "ytd": 162,
           "population": 1578041
+        },
+        {
+          "id": "04",
+          "name": "Bremen",
+          "current_week": 0,
+          "ytd": 76,
+          "population": 702655
         }
       ]
     },
     {
       "disease": "Hepatitis B",
-      "total_current_week": 154,
-      "total_ytd": 16679,
+      "total_current_week": 171,
+      "total_ytd": 16704,
       "states_reporting": 16,
       "national_series": [
         {
           "year": 2026,
           "week": 41,
-          "value": 311
+          "value": 312
         },
         {
           "year": 2026,
           "week": 42,
-          "value": 306
+          "value": 305
         },
         {
           "year": 2026,
@@ -1965,49 +1965,49 @@
         {
           "year": 2026,
           "week": 51,
-          "value": 269
+          "value": 272
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 154
+          "value": 171
         }
       ],
       "national_trend": {
-        "latest_value": 154,
-        "previous_value": 269,
-        "absolute_change": -115,
-        "percent_change": -42.8,
+        "latest_value": 171,
+        "previous_value": 272,
+        "absolute_change": -101,
+        "percent_change": -37.1,
         "trend": "falling",
         "window_size": 4
       },
       "states": [
         {
-          "id": "08",
-          "name": "Baden-Württemberg",
-          "current_week": 32,
-          "ytd": 2173,
-          "population": 11230740
-        },
-        {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 29,
-          "ytd": 3847,
+          "current_week": 36,
+          "ytd": 3856,
           "population": 18017520
+        },
+        {
+          "id": "08",
+          "name": "Baden-Württemberg",
+          "current_week": 33,
+          "ytd": 2179,
+          "population": 11230740
         },
         {
           "id": "09",
           "name": "Bavaria",
-          "current_week": 27,
-          "ytd": 2877,
+          "current_week": 28,
+          "ytd": 2878,
           "population": 13176426
         },
         {
           "id": "03",
           "name": "Lower Saxony",
-          "current_week": 13,
-          "ytd": 1589,
+          "current_week": 15,
+          "ytd": 1591,
           "population": 8008135
         },
         {
@@ -2020,9 +2020,23 @@
         {
           "id": "06",
           "name": "Hesse",
-          "current_week": 9,
-          "ytd": 1175,
+          "current_week": 11,
+          "ytd": 1177,
           "population": 6267546
+        },
+        {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 8,
+          "ytd": 873,
+          "population": 4125163
+        },
+        {
+          "id": "11",
+          "name": "Berlin",
+          "current_week": 7,
+          "ytd": 1291,
+          "population": 3662381
         },
         {
           "id": "04",
@@ -2032,31 +2046,17 @@
           "population": 702655
         },
         {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 7,
-          "ytd": 872,
-          "population": 4125163
-        },
-        {
-          "id": "11",
-          "name": "Berlin",
-          "current_week": 5,
-          "ytd": 1289,
-          "population": 3662381
-        },
-        {
           "id": "01",
           "name": "Schleswig-Holstein",
-          "current_week": 4,
-          "ytd": 446,
+          "current_week": 5,
+          "ytd": 447,
           "population": 2953202
         },
         {
           "id": "12",
           "name": "Brandenburg",
           "current_week": 3,
-          "ytd": 290,
+          "ytd": 291,
           "population": 2554464
         },
         {
@@ -2098,8 +2098,8 @@
     },
     {
       "disease": "Salmonellosis",
-      "total_current_week": 113,
-      "total_ytd": 14064,
+      "total_current_week": 131,
+      "total_ytd": 14085,
       "states_reporting": 16,
       "national_series": [
         {
@@ -2150,68 +2150,68 @@
         {
           "year": 2026,
           "week": 50,
-          "value": 210
+          "value": 212
         },
         {
           "year": 2026,
           "week": 51,
-          "value": 141
+          "value": 142
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 113
+          "value": 131
         }
       ],
       "national_trend": {
-        "latest_value": 113,
-        "previous_value": 141,
-        "absolute_change": -28,
-        "percent_change": -19.9,
+        "latest_value": 131,
+        "previous_value": 142,
+        "absolute_change": -11,
+        "percent_change": -7.7,
         "trend": "falling",
         "window_size": 4
       },
       "states": [
         {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 20,
-          "ytd": 2534,
-          "population": 13176426
-        },
-        {
-          "id": "03",
-          "name": "Lower Saxony",
-          "current_week": 17,
-          "ytd": 1209,
-          "population": 8008135
-        },
-        {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 17,
-          "ytd": 2656,
+          "current_week": 22,
+          "ytd": 2661,
           "population": 18017520
+        },
+        {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 22,
+          "ytd": 2538,
+          "population": 13176426
         },
         {
           "id": "08",
           "name": "Baden-Württemberg",
-          "current_week": 15,
-          "ytd": 1956,
+          "current_week": 21,
+          "ytd": 1962,
           "population": 11230740
+        },
+        {
+          "id": "03",
+          "name": "Lower Saxony",
+          "current_week": 19,
+          "ytd": 1211,
+          "population": 8008135
         },
         {
           "id": "06",
           "name": "Hesse",
-          "current_week": 9,
-          "ytd": 1034,
+          "current_week": 10,
+          "ytd": 1035,
           "population": 6267546
         },
         {
           "id": "14",
           "name": "Saxony",
           "current_week": 7,
-          "ytd": 666,
+          "ytd": 667,
           "population": 4054689
         },
         {
@@ -2227,6 +2227,13 @@
           "current_week": 4,
           "ytd": 569,
           "population": 3662381
+        },
+        {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 4,
+          "ytd": 707,
+          "population": 2114870
         },
         {
           "id": "12",
@@ -2250,17 +2257,10 @@
           "population": 2144570
         },
         {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 3,
-          "ytd": 706,
-          "population": 2114870
-        },
-        {
           "id": "01",
           "name": "Schleswig-Holstein",
-          "current_week": 2,
-          "ytd": 354,
+          "current_week": 3,
+          "ytd": 355,
           "population": 2953202
         },
         {
@@ -2288,8 +2288,8 @@
     },
     {
       "disease": "(e) Enterobacteriaceae-Infektion oder –Kolonisation",
-      "total_current_week": 103,
-      "total_ytd": 9794,
+      "total_current_week": 120,
+      "total_ytd": 9813,
       "states_reporting": 16,
       "national_series": [
         {
@@ -2325,7 +2325,7 @@
         {
           "year": 2026,
           "week": 47,
-          "value": 185
+          "value": 186
         },
         {
           "year": 2026,
@@ -2345,19 +2345,19 @@
         {
           "year": 2026,
           "week": 51,
-          "value": 193
+          "value": 194
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 103
+          "value": 120
         }
       ],
       "national_trend": {
-        "latest_value": 103,
-        "previous_value": 193,
-        "absolute_change": -90,
-        "percent_change": -46.6,
+        "latest_value": 120,
+        "previous_value": 194,
+        "absolute_change": -74,
+        "percent_change": -38.1,
         "trend": "falling",
         "window_size": 4
       },
@@ -2365,8 +2365,8 @@
         {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 22,
-          "ytd": 2253,
+          "current_week": 29,
+          "ytd": 2261,
           "population": 18017520
         },
         {
@@ -2377,6 +2377,13 @@
           "population": 6267546
         },
         {
+          "id": "08",
+          "name": "Baden-Württemberg",
+          "current_week": 14,
+          "ytd": 1335,
+          "population": 11230740
+        },
+        {
           "id": "09",
           "name": "Bavaria",
           "current_week": 14,
@@ -2384,31 +2391,24 @@
           "population": 13176426
         },
         {
-          "id": "08",
-          "name": "Baden-Württemberg",
-          "current_week": 13,
-          "ytd": 1334,
-          "population": 11230740
-        },
-        {
           "id": "11",
           "name": "Berlin",
-          "current_week": 11,
-          "ytd": 664,
+          "current_week": 12,
+          "ytd": 665,
           "population": 3662381
         },
         {
           "id": "03",
           "name": "Lower Saxony",
-          "current_week": 8,
-          "ytd": 824,
+          "current_week": 10,
+          "ytd": 827,
           "population": 8008135
         },
         {
           "id": "07",
           "name": "Rhineland-Palatinate",
-          "current_week": 5,
-          "ytd": 370,
+          "current_week": 7,
+          "ytd": 372,
           "population": 4125163
         },
         {
@@ -2421,9 +2421,23 @@
         {
           "id": "02",
           "name": "Hamburg",
-          "current_week": 2,
-          "ytd": 409,
+          "current_week": 3,
+          "ytd": 410,
           "population": 1851596
+        },
+        {
+          "id": "13",
+          "name": "Mecklenburg-Western Pomerania",
+          "current_week": 2,
+          "ytd": 168,
+          "population": 1578041
+        },
+        {
+          "id": "15",
+          "name": "Saxony-Anhalt",
+          "current_week": 2,
+          "ytd": 262,
+          "population": 2144570
         },
         {
           "id": "14",
@@ -2431,13 +2445,6 @@
           "current_week": 1,
           "ytd": 327,
           "population": 4054689
-        },
-        {
-          "id": "15",
-          "name": "Saxony-Anhalt",
-          "current_week": 1,
-          "ytd": 261,
-          "population": 2144570
         },
         {
           "id": "01",
@@ -2461,13 +2468,6 @@
           "population": 1014047
         },
         {
-          "id": "13",
-          "name": "Mecklenburg-Western Pomerania",
-          "current_week": 0,
-          "ytd": 166,
-          "population": 1578041
-        },
-        {
           "id": "16",
           "name": "Thuringia",
           "current_week": 0,
@@ -2478,8 +2478,8 @@
     },
     {
       "disease": "Adenovirus (andere Form, Meldepflichtig gemäß Landesmeldeverordnung)",
-      "total_current_week": 79,
-      "total_ytd": 3813,
+      "total_current_week": 88,
+      "total_ytd": 3825,
       "states_reporting": 13,
       "national_series": [
         {
@@ -2525,29 +2525,29 @@
         {
           "year": 2026,
           "week": 49,
-          "value": 88
+          "value": 89
         },
         {
           "year": 2026,
           "week": 50,
-          "value": 116
+          "value": 117
         },
         {
           "year": 2026,
           "week": 51,
-          "value": 160
+          "value": 161
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 79
+          "value": 88
         }
       ],
       "national_trend": {
-        "latest_value": 79,
-        "previous_value": 160,
-        "absolute_change": -81,
-        "percent_change": -50.6,
+        "latest_value": 88,
+        "previous_value": 161,
+        "absolute_change": -73,
+        "percent_change": -45.3,
         "trend": "stable",
         "window_size": 4
       },
@@ -2555,8 +2555,8 @@
         {
           "id": "14",
           "name": "Saxony",
-          "current_week": 67,
-          "ytd": 3610,
+          "current_week": 76,
+          "ytd": 3622,
           "population": 4054689
         },
         {
@@ -2646,179 +2646,9 @@
       ]
     },
     {
-      "disease": "Mycoplasma",
-      "total_current_week": 76,
-      "total_ytd": 2986,
-      "states_reporting": 1,
-      "national_series": [
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 69
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 43
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 41
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 72
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 45
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 62
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "value": 52
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "value": 56
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "value": 54
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "value": 56
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "value": 55
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "value": 76
-        }
-      ],
-      "national_trend": {
-        "latest_value": 76,
-        "previous_value": 55,
-        "absolute_change": 21,
-        "percent_change": 38.2,
-        "trend": "rising",
-        "window_size": 4
-      },
-      "states": [
-        {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 76,
-          "ytd": 2986,
-          "population": 4054689
-        }
-      ]
-    },
-    {
-      "disease": "Parainfluenza",
-      "total_current_week": 72,
-      "total_ytd": 3804,
-      "states_reporting": 1,
-      "national_series": [
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 81
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 54
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 62
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 84
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 108
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 126
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "value": 149
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "value": 196
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "value": 167
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "value": 188
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "value": 200
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "value": 72
-        }
-      ],
-      "national_trend": {
-        "latest_value": 72,
-        "previous_value": 200,
-        "absolute_change": -128,
-        "percent_change": -64,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "states": [
-        {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 72,
-          "ytd": 3804,
-          "population": 4054689
-        }
-      ]
-    },
-    {
       "disease": "VTEC disease",
-      "total_current_week": 65,
-      "total_ytd": 9197,
+      "total_current_week": 83,
+      "total_ytd": 9215,
       "states_reporting": 16,
       "national_series": [
         {
@@ -2879,14 +2709,14 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 65
+          "value": 83
         }
       ],
       "national_trend": {
-        "latest_value": 65,
+        "latest_value": 83,
         "previous_value": 133,
-        "absolute_change": -68,
-        "percent_change": -51.1,
+        "absolute_change": -50,
+        "percent_change": -37.6,
         "trend": "falling",
         "window_size": 4
       },
@@ -2894,30 +2724,44 @@
         {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 12,
-          "ytd": 1814,
+          "current_week": 17,
+          "ytd": 1819,
           "population": 18017520
         },
         {
           "id": "06",
           "name": "Hesse",
-          "current_week": 9,
-          "ytd": 850,
+          "current_week": 11,
+          "ytd": 852,
           "population": 6267546
         },
         {
           "id": "03",
           "name": "Lower Saxony",
-          "current_week": 8,
-          "ytd": 1510,
+          "current_week": 9,
+          "ytd": 1511,
           "population": 8008135
+        },
+        {
+          "id": "01",
+          "name": "Schleswig-Holstein",
+          "current_week": 8,
+          "ytd": 477,
+          "population": 2953202
         },
         {
           "id": "09",
           "name": "Bavaria",
-          "current_week": 7,
-          "ytd": 950,
+          "current_week": 8,
+          "ytd": 951,
           "population": 13176426
+        },
+        {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 6,
+          "ytd": 306,
+          "population": 2114870
         },
         {
           "id": "02",
@@ -2927,31 +2771,17 @@
           "population": 1851596
         },
         {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 5,
-          "ytd": 305,
-          "population": 2114870
-        },
-        {
           "id": "14",
           "name": "Saxony",
-          "current_week": 4,
-          "ytd": 411,
+          "current_week": 5,
+          "ytd": 412,
           "population": 4054689
-        },
-        {
-          "id": "01",
-          "name": "Schleswig-Holstein",
-          "current_week": 3,
-          "ytd": 472,
-          "population": 2953202
         },
         {
           "id": "08",
           "name": "Baden-Württemberg",
-          "current_week": 3,
-          "ytd": 852,
+          "current_week": 4,
+          "ytd": 853,
           "population": 11230740
         },
         {
@@ -2976,18 +2806,18 @@
           "population": 2554464
         },
         {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 2,
+          "ytd": 492,
+          "population": 4125163
+        },
+        {
           "id": "15",
           "name": "Saxony-Anhalt",
           "current_week": 1,
           "ytd": 192,
           "population": 2144570
-        },
-        {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 1,
-          "ytd": 491,
-          "population": 4125163
         },
         {
           "id": "13",
@@ -3006,9 +2836,179 @@
       ]
     },
     {
+      "disease": "Parainfluenza",
+      "total_current_week": 81,
+      "total_ytd": 3818,
+      "states_reporting": 1,
+      "national_series": [
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 81
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 54
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 62
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 84
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 108
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 126
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 149
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "value": 196
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "value": 167
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "value": 193
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "value": 200
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "value": 81
+        }
+      ],
+      "national_trend": {
+        "latest_value": 81,
+        "previous_value": 200,
+        "absolute_change": -119,
+        "percent_change": -59.5,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "states": [
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 81,
+          "ytd": 3818,
+          "population": 4054689
+        }
+      ]
+    },
+    {
+      "disease": "Mycoplasma",
+      "total_current_week": 79,
+      "total_ytd": 2995,
+      "states_reporting": 1,
+      "national_series": [
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 69
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 43
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 41
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 72
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 45
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 62
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 52
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "value": 56
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "value": 54
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "value": 56
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "value": 61
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "value": 79
+        }
+      ],
+      "national_trend": {
+        "latest_value": 79,
+        "previous_value": 61,
+        "absolute_change": 18,
+        "percent_change": 29.5,
+        "trend": "rising",
+        "window_size": 4
+      },
+      "states": [
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 79,
+          "ytd": 2995,
+          "population": 4054689
+        }
+      ]
+    },
+    {
       "disease": "Hepatitis C",
-      "total_current_week": 55,
-      "total_ytd": 8000,
+      "total_current_week": 75,
+      "total_ytd": 8022,
       "states_reporting": 16,
       "national_series": [
         {
@@ -3039,7 +3039,7 @@
         {
           "year": 2026,
           "week": 46,
-          "value": 138
+          "value": 137
         },
         {
           "year": 2026,
@@ -3064,50 +3064,50 @@
         {
           "year": 2026,
           "week": 51,
-          "value": 150
+          "value": 151
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 55
+          "value": 75
         }
       ],
       "national_trend": {
-        "latest_value": 55,
-        "previous_value": 150,
-        "absolute_change": -95,
-        "percent_change": -63.3,
+        "latest_value": 75,
+        "previous_value": 151,
+        "absolute_change": -76,
+        "percent_change": -50.3,
         "trend": "falling",
         "window_size": 4
       },
       "states": [
         {
+          "id": "05",
+          "name": "North Rhine-Westphalia",
+          "current_week": 15,
+          "ytd": 1748,
+          "population": 18017520
+        },
+        {
           "id": "09",
           "name": "Bavaria",
-          "current_week": 12,
-          "ytd": 1420,
+          "current_week": 14,
+          "ytd": 1421,
           "population": 13176426
         },
         {
           "id": "08",
           "name": "Baden-Württemberg",
-          "current_week": 9,
-          "ytd": 1028,
+          "current_week": 12,
+          "ytd": 1032,
           "population": 11230740
         },
         {
           "id": "11",
           "name": "Berlin",
           "current_week": 7,
-          "ytd": 590,
+          "ytd": 592,
           "population": 3662381
-        },
-        {
-          "id": "05",
-          "name": "North Rhine-Westphalia",
-          "current_week": 7,
-          "ytd": 1740,
-          "population": 18017520
         },
         {
           "id": "06",
@@ -3119,16 +3119,23 @@
         {
           "id": "01",
           "name": "Schleswig-Holstein",
-          "current_week": 4,
-          "ytd": 288,
+          "current_week": 5,
+          "ytd": 289,
           "population": 2953202
         },
         {
           "id": "03",
           "name": "Lower Saxony",
-          "current_week": 3,
-          "ytd": 751,
+          "current_week": 5,
+          "ytd": 753,
           "population": 8008135
+        },
+        {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 3,
+          "ytd": 368,
+          "population": 4125163
         },
         {
           "id": "02",
@@ -3145,6 +3152,20 @@
           "population": 2554464
         },
         {
+          "id": "13",
+          "name": "Mecklenburg-Western Pomerania",
+          "current_week": 1,
+          "ytd": 86,
+          "population": 1578041
+        },
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 1,
+          "ytd": 240,
+          "population": 4054689
+        },
+        {
           "id": "15",
           "name": "Saxony-Anhalt",
           "current_week": 1,
@@ -3159,32 +3180,11 @@
           "population": 702655
         },
         {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 1,
-          "ytd": 366,
-          "population": 4125163
-        },
-        {
           "id": "10",
           "name": "Saarland",
           "current_week": 0,
           "ytd": 133,
           "population": 1014047
-        },
-        {
-          "id": "13",
-          "name": "Mecklenburg-Western Pomerania",
-          "current_week": 0,
-          "ytd": 85,
-          "population": 1578041
-        },
-        {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 0,
-          "ytd": 239,
-          "population": 4054689
         },
         {
           "id": "16",
@@ -3196,94 +3196,9 @@
       ]
     },
     {
-      "disease": "(e) Chlamydia-trachomatis-Infektion",
-      "total_current_week": 48,
-      "total_ytd": 2932,
-      "states_reporting": 1,
-      "national_series": [
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 63
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 60
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 57
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 55
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 59
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 77
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "value": 51
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "value": 38
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "value": 46
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "value": 48
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "value": 49
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "value": 48
-        }
-      ],
-      "national_trend": {
-        "latest_value": 48,
-        "previous_value": 49,
-        "absolute_change": -1,
-        "percent_change": -2,
-        "trend": "stable",
-        "window_size": 4
-      },
-      "states": [
-        {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 48,
-          "ytd": 2932,
-          "population": 4054689
-        }
-      ]
-    },
-    {
       "disease": "Yersiniosis",
-      "total_current_week": 45,
-      "total_ytd": 5283,
+      "total_current_week": 57,
+      "total_ytd": 5295,
       "states_reporting": 16,
       "national_series": [
         {
@@ -3344,31 +3259,38 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 45
+          "value": 57
         }
       ],
       "national_trend": {
-        "latest_value": 45,
+        "latest_value": 57,
         "previous_value": 84,
-        "absolute_change": -39,
-        "percent_change": -46.4,
-        "trend": "falling",
+        "absolute_change": -27,
+        "percent_change": -32.1,
+        "trend": "stable",
         "window_size": 4
       },
       "states": [
         {
+          "id": "03",
+          "name": "Lower Saxony",
+          "current_week": 11,
+          "ytd": 598,
+          "population": 8008135
+        },
+        {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 9,
-          "ytd": 1088,
+          "current_week": 11,
+          "ytd": 1090,
           "population": 18017520
         },
         {
-          "id": "03",
-          "name": "Lower Saxony",
+          "id": "09",
+          "name": "Bavaria",
           "current_week": 8,
-          "ytd": 595,
-          "population": 8008135
+          "ytd": 758,
+          "population": 13176426
         },
         {
           "id": "06",
@@ -3378,18 +3300,32 @@
           "population": 6267546
         },
         {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 6,
-          "ytd": 756,
-          "population": 13176426
-        },
-        {
           "id": "11",
           "name": "Berlin",
           "current_week": 4,
           "ytd": 202,
           "population": 3662381
+        },
+        {
+          "id": "08",
+          "name": "Baden-Württemberg",
+          "current_week": 4,
+          "ytd": 419,
+          "population": 11230740
+        },
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 3,
+          "ytd": 443,
+          "population": 4054689
+        },
+        {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 3,
+          "ytd": 244,
+          "population": 2114870
         },
         {
           "id": "01",
@@ -3399,25 +3335,11 @@
           "population": 2953202
         },
         {
-          "id": "14",
-          "name": "Saxony",
+          "id": "13",
+          "name": "Mecklenburg-Western Pomerania",
           "current_week": 2,
-          "ytd": 442,
-          "population": 4054689
-        },
-        {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 2,
-          "ytd": 243,
-          "population": 2114870
-        },
-        {
-          "id": "08",
-          "name": "Baden-Württemberg",
-          "current_week": 2,
-          "ytd": 417,
-          "population": 11230740
+          "ytd": 172,
+          "population": 1578041
         },
         {
           "id": "12",
@@ -3425,13 +3347,6 @@
           "current_week": 1,
           "ytd": 180,
           "population": 2554464
-        },
-        {
-          "id": "13",
-          "name": "Mecklenburg-Western Pomerania",
-          "current_week": 1,
-          "ytd": 171,
-          "population": 1578041
         },
         {
           "id": "02",
@@ -3471,250 +3386,60 @@
       ]
     },
     {
-      "disease": "Shigellosis",
-      "total_current_week": 39,
-      "total_ytd": 4620,
-      "states_reporting": 16,
+      "disease": "(e) Chlamydia-trachomatis-Infektion",
+      "total_current_week": 51,
+      "total_ytd": 2935,
+      "states_reporting": 1,
       "national_series": [
         {
           "year": 2026,
           "week": 41,
-          "value": 119
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 131
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 148
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 157
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 149
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 148
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "value": 145
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "value": 124
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "value": 125
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "value": 114
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "value": 98
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "value": 39
-        }
-      ],
-      "national_trend": {
-        "latest_value": 39,
-        "previous_value": 98,
-        "absolute_change": -59,
-        "percent_change": -60.2,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "states": [
-        {
-          "id": "03",
-          "name": "Lower Saxony",
-          "current_week": 6,
-          "ytd": 413,
-          "population": 8008135
-        },
-        {
-          "id": "02",
-          "name": "Hamburg",
-          "current_week": 5,
-          "ytd": 233,
-          "population": 1851596
-        },
-        {
-          "id": "05",
-          "name": "North Rhine-Westphalia",
-          "current_week": 5,
-          "ytd": 1020,
-          "population": 18017520
-        },
-        {
-          "id": "06",
-          "name": "Hesse",
-          "current_week": 5,
-          "ytd": 386,
-          "population": 6267546
-        },
-        {
-          "id": "11",
-          "name": "Berlin",
-          "current_week": 4,
-          "ytd": 329,
-          "population": 3662381
-        },
-        {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 4,
-          "ytd": 217,
-          "population": 4054689
-        },
-        {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 4,
-          "ytd": 767,
-          "population": 13176426
-        },
-        {
-          "id": "08",
-          "name": "Baden-Württemberg",
-          "current_week": 3,
-          "ytd": 534,
-          "population": 11230740
-        },
-        {
-          "id": "12",
-          "name": "Brandenburg",
-          "current_week": 1,
-          "ytd": 69,
-          "population": 2554464
-        },
-        {
-          "id": "15",
-          "name": "Saxony-Anhalt",
-          "current_week": 1,
-          "ytd": 75,
-          "population": 2144570
-        },
-        {
-          "id": "01",
-          "name": "Schleswig-Holstein",
-          "current_week": 1,
-          "ytd": 184,
-          "population": 2953202
-        },
-        {
-          "id": "10",
-          "name": "Saarland",
-          "current_week": 0,
-          "ytd": 22,
-          "population": 1014047
-        },
-        {
-          "id": "13",
-          "name": "Mecklenburg-Western Pomerania",
-          "current_week": 0,
-          "ytd": 33,
-          "population": 1578041
-        },
-        {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 0,
-          "ytd": 118,
-          "population": 2114870
-        },
-        {
-          "id": "04",
-          "name": "Bremen",
-          "current_week": 0,
-          "ytd": 47,
-          "population": 702655
-        },
-        {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 0,
-          "ytd": 173,
-          "population": 4125163
-        }
-      ]
-    },
-    {
-      "disease": "Legionnaires' disease",
-      "total_current_week": 37,
-      "total_ytd": 2822,
-      "states_reporting": 16,
-      "national_series": [
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 74
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 82
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 81
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 65
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 52
-        },
-        {
-          "year": 2026,
-          "week": 46,
           "value": 63
         },
         {
           "year": 2026,
-          "week": 47,
-          "value": 50
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "value": 63
-        },
-        {
-          "year": 2026,
-          "week": 49,
+          "week": 42,
           "value": 60
         },
         {
           "year": 2026,
+          "week": 43,
+          "value": 57
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 55
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 59
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 77
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 51
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "value": 38
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "value": 46
+        },
+        {
+          "year": 2026,
           "week": 50,
-          "value": 50
+          "value": 48
         },
         {
           "year": 2026,
@@ -3724,136 +3449,31 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 37
+          "value": 51
         }
       ],
       "national_trend": {
-        "latest_value": 37,
+        "latest_value": 51,
         "previous_value": 49,
-        "absolute_change": -12,
-        "percent_change": -24.5,
-        "trend": "falling",
+        "absolute_change": 2,
+        "percent_change": 4.1,
+        "trend": "stable",
         "window_size": 4
       },
       "states": [
         {
-          "id": "05",
-          "name": "North Rhine-Westphalia",
-          "current_week": 10,
-          "ytd": 713,
-          "population": 18017520
-        },
-        {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 10,
-          "ytd": 476,
-          "population": 13176426
-        },
-        {
-          "id": "03",
-          "name": "Lower Saxony",
-          "current_week": 5,
-          "ytd": 201,
-          "population": 8008135
-        },
-        {
-          "id": "08",
-          "name": "Baden-Württemberg",
-          "current_week": 4,
-          "ytd": 438,
-          "population": 11230740
-        },
-        {
-          "id": "11",
-          "name": "Berlin",
-          "current_week": 2,
-          "ytd": 163,
-          "population": 3662381
-        },
-        {
-          "id": "12",
-          "name": "Brandenburg",
-          "current_week": 2,
-          "ytd": 53,
-          "population": 2554464
-        },
-        {
           "id": "14",
           "name": "Saxony",
-          "current_week": 2,
-          "ytd": 152,
+          "current_week": 51,
+          "ytd": 2935,
           "population": 4054689
-        },
-        {
-          "id": "10",
-          "name": "Saarland",
-          "current_week": 1,
-          "ytd": 26,
-          "population": 1014047
-        },
-        {
-          "id": "06",
-          "name": "Hesse",
-          "current_week": 1,
-          "ytd": 173,
-          "population": 6267546
-        },
-        {
-          "id": "13",
-          "name": "Mecklenburg-Western Pomerania",
-          "current_week": 0,
-          "ytd": 15,
-          "population": 1578041
-        },
-        {
-          "id": "15",
-          "name": "Saxony-Anhalt",
-          "current_week": 0,
-          "ytd": 56,
-          "population": 2144570
-        },
-        {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 0,
-          "ytd": 63,
-          "population": 2114870
-        },
-        {
-          "id": "01",
-          "name": "Schleswig-Holstein",
-          "current_week": 0,
-          "ytd": 85,
-          "population": 2953202
-        },
-        {
-          "id": "02",
-          "name": "Hamburg",
-          "current_week": 0,
-          "ytd": 68,
-          "population": 1851596
-        },
-        {
-          "id": "04",
-          "name": "Bremen",
-          "current_week": 0,
-          "ytd": 24,
-          "population": 702655
-        },
-        {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 0,
-          "ytd": 116,
-          "population": 4125163
         }
       ]
     },
     {
       "disease": "Lyme disease",
-      "total_current_week": 34,
-      "total_ytd": 12098,
+      "total_current_week": 50,
+      "total_ytd": 12115,
       "states_reporting": 9,
       "national_series": [
         {
@@ -3909,19 +3529,19 @@
         {
           "year": 2026,
           "week": 51,
-          "value": 82
+          "value": 83
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 34
+          "value": 50
         }
       ],
       "national_trend": {
-        "latest_value": 34,
-        "previous_value": 82,
-        "absolute_change": -48,
-        "percent_change": -58.5,
+        "latest_value": 50,
+        "previous_value": 83,
+        "absolute_change": -33,
+        "percent_change": -39.8,
         "trend": "falling",
         "window_size": 4
       },
@@ -3929,8 +3549,8 @@
         {
           "id": "09",
           "name": "Bavaria",
-          "current_week": 15,
-          "ytd": 4312,
+          "current_week": 29,
+          "ytd": 4326,
           "population": 13176426
         },
         {
@@ -3943,8 +3563,8 @@
         {
           "id": "11",
           "name": "Berlin",
-          "current_week": 3,
-          "ytd": 973,
+          "current_week": 4,
+          "ytd": 974,
           "population": 3662381
         },
         {
@@ -3964,8 +3584,8 @@
         {
           "id": "14",
           "name": "Saxony",
-          "current_week": 1,
-          "ytd": 1938,
+          "current_week": 2,
+          "ytd": 1940,
           "population": 4054689
         },
         {
@@ -3992,9 +3612,579 @@
       ]
     },
     {
+      "disease": "Shigellosis",
+      "total_current_week": 50,
+      "total_ytd": 4632,
+      "states_reporting": 16,
+      "national_series": [
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 119
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 131
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 148
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 157
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 149
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 148
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 145
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "value": 124
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "value": 125
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "value": 114
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "value": 99
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "value": 50
+        }
+      ],
+      "national_trend": {
+        "latest_value": 50,
+        "previous_value": 99,
+        "absolute_change": -49,
+        "percent_change": -49.5,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "states": [
+        {
+          "id": "03",
+          "name": "Lower Saxony",
+          "current_week": 7,
+          "ytd": 414,
+          "population": 8008135
+        },
+        {
+          "id": "05",
+          "name": "North Rhine-Westphalia",
+          "current_week": 7,
+          "ytd": 1022,
+          "population": 18017520
+        },
+        {
+          "id": "06",
+          "name": "Hesse",
+          "current_week": 7,
+          "ytd": 388,
+          "population": 6267546
+        },
+        {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 6,
+          "ytd": 769,
+          "population": 13176426
+        },
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 5,
+          "ytd": 218,
+          "population": 4054689
+        },
+        {
+          "id": "02",
+          "name": "Hamburg",
+          "current_week": 5,
+          "ytd": 233,
+          "population": 1851596
+        },
+        {
+          "id": "08",
+          "name": "Baden-Württemberg",
+          "current_week": 5,
+          "ytd": 536,
+          "population": 11230740
+        },
+        {
+          "id": "11",
+          "name": "Berlin",
+          "current_week": 4,
+          "ytd": 329,
+          "population": 3662381
+        },
+        {
+          "id": "12",
+          "name": "Brandenburg",
+          "current_week": 1,
+          "ytd": 69,
+          "population": 2554464
+        },
+        {
+          "id": "15",
+          "name": "Saxony-Anhalt",
+          "current_week": 1,
+          "ytd": 75,
+          "population": 2144570
+        },
+        {
+          "id": "01",
+          "name": "Schleswig-Holstein",
+          "current_week": 1,
+          "ytd": 184,
+          "population": 2953202
+        },
+        {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 1,
+          "ytd": 174,
+          "population": 4125163
+        },
+        {
+          "id": "10",
+          "name": "Saarland",
+          "current_week": 0,
+          "ytd": 22,
+          "population": 1014047
+        },
+        {
+          "id": "13",
+          "name": "Mecklenburg-Western Pomerania",
+          "current_week": 0,
+          "ytd": 33,
+          "population": 1578041
+        },
+        {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 0,
+          "ytd": 119,
+          "population": 2114870
+        },
+        {
+          "id": "04",
+          "name": "Bremen",
+          "current_week": 0,
+          "ytd": 47,
+          "population": 702655
+        }
+      ]
+    },
+    {
+      "disease": "Legionnaires' disease",
+      "total_current_week": 47,
+      "total_ytd": 2833,
+      "states_reporting": 16,
+      "national_series": [
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 74
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 82
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 81
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 65
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 52
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 63
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 50
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "value": 63
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "value": 60
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "value": 51
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "value": 49
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "value": 47
+        }
+      ],
+      "national_trend": {
+        "latest_value": 47,
+        "previous_value": 49,
+        "absolute_change": -2,
+        "percent_change": -4.1,
+        "trend": "stable",
+        "window_size": 4
+      },
+      "states": [
+        {
+          "id": "05",
+          "name": "North Rhine-Westphalia",
+          "current_week": 13,
+          "ytd": 716,
+          "population": 18017520
+        },
+        {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 13,
+          "ytd": 479,
+          "population": 13176426
+        },
+        {
+          "id": "03",
+          "name": "Lower Saxony",
+          "current_week": 8,
+          "ytd": 205,
+          "population": 8008135
+        },
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 3,
+          "ytd": 153,
+          "population": 4054689
+        },
+        {
+          "id": "08",
+          "name": "Baden-Württemberg",
+          "current_week": 3,
+          "ytd": 437,
+          "population": 11230740
+        },
+        {
+          "id": "11",
+          "name": "Berlin",
+          "current_week": 2,
+          "ytd": 163,
+          "population": 3662381
+        },
+        {
+          "id": "12",
+          "name": "Brandenburg",
+          "current_week": 2,
+          "ytd": 53,
+          "population": 2554464
+        },
+        {
+          "id": "10",
+          "name": "Saarland",
+          "current_week": 1,
+          "ytd": 26,
+          "population": 1014047
+        },
+        {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 1,
+          "ytd": 64,
+          "population": 2114870
+        },
+        {
+          "id": "06",
+          "name": "Hesse",
+          "current_week": 1,
+          "ytd": 173,
+          "population": 6267546
+        },
+        {
+          "id": "13",
+          "name": "Mecklenburg-Western Pomerania",
+          "current_week": 0,
+          "ytd": 15,
+          "population": 1578041
+        },
+        {
+          "id": "15",
+          "name": "Saxony-Anhalt",
+          "current_week": 0,
+          "ytd": 56,
+          "population": 2144570
+        },
+        {
+          "id": "01",
+          "name": "Schleswig-Holstein",
+          "current_week": 0,
+          "ytd": 85,
+          "population": 2953202
+        },
+        {
+          "id": "02",
+          "name": "Hamburg",
+          "current_week": 0,
+          "ytd": 68,
+          "population": 1851596
+        },
+        {
+          "id": "04",
+          "name": "Bremen",
+          "current_week": 0,
+          "ytd": 24,
+          "population": 702655
+        },
+        {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 0,
+          "ytd": 116,
+          "population": 4125163
+        }
+      ]
+    },
+    {
+      "disease": "Tuberculosis",
+      "total_current_week": 41,
+      "total_ytd": 4101,
+      "states_reporting": 16,
+      "national_series": [
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 65
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 74
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 74
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 85
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 69
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 90
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 74
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "value": 58
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "value": 76
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "value": 77
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "value": 68
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "value": 41
+        }
+      ],
+      "national_trend": {
+        "latest_value": 41,
+        "previous_value": 68,
+        "absolute_change": -27,
+        "percent_change": -39.7,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "states": [
+        {
+          "id": "08",
+          "name": "Baden-Württemberg",
+          "current_week": 7,
+          "ytd": 495,
+          "population": 11230740
+        },
+        {
+          "id": "05",
+          "name": "North Rhine-Westphalia",
+          "current_week": 6,
+          "ytd": 891,
+          "population": 18017520
+        },
+        {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 6,
+          "ytd": 551,
+          "population": 13176426
+        },
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 5,
+          "ytd": 134,
+          "population": 4054689
+        },
+        {
+          "id": "06",
+          "name": "Hesse",
+          "current_week": 4,
+          "ytd": 409,
+          "population": 6267546
+        },
+        {
+          "id": "15",
+          "name": "Saxony-Anhalt",
+          "current_week": 3,
+          "ytd": 86,
+          "population": 2144570
+        },
+        {
+          "id": "01",
+          "name": "Schleswig-Holstein",
+          "current_week": 3,
+          "ytd": 111,
+          "population": 2953202
+        },
+        {
+          "id": "03",
+          "name": "Lower Saxony",
+          "current_week": 3,
+          "ytd": 355,
+          "population": 8008135
+        },
+        {
+          "id": "11",
+          "name": "Berlin",
+          "current_week": 2,
+          "ytd": 321,
+          "population": 3662381
+        },
+        {
+          "id": "12",
+          "name": "Brandenburg",
+          "current_week": 1,
+          "ytd": 128,
+          "population": 2554464
+        },
+        {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 1,
+          "ytd": 87,
+          "population": 2114870
+        },
+        {
+          "id": "10",
+          "name": "Saarland",
+          "current_week": 0,
+          "ytd": 34,
+          "population": 1014047
+        },
+        {
+          "id": "13",
+          "name": "Mecklenburg-Western Pomerania",
+          "current_week": 0,
+          "ytd": 61,
+          "population": 1578041
+        },
+        {
+          "id": "02",
+          "name": "Hamburg",
+          "current_week": 0,
+          "ytd": 189,
+          "population": 1851596
+        },
+        {
+          "id": "04",
+          "name": "Bremen",
+          "current_week": 0,
+          "ytd": 65,
+          "population": 702655
+        },
+        {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 0,
+          "ytd": 184,
+          "population": 4125163
+        }
+      ]
+    },
+    {
       "disease": "Giardiasis",
-      "total_current_week": 32,
-      "total_ytd": 3686,
+      "total_current_week": 39,
+      "total_ytd": 3693,
       "states_reporting": 16,
       "national_series": [
         {
@@ -4055,38 +4245,45 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 32
+          "value": 39
         }
       ],
       "national_trend": {
-        "latest_value": 32,
+        "latest_value": 39,
         "previous_value": 91,
-        "absolute_change": -59,
-        "percent_change": -64.8,
-        "trend": "falling",
+        "absolute_change": -52,
+        "percent_change": -57.1,
+        "trend": "stable",
         "window_size": 4
       },
       "states": [
         {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 8,
-          "ytd": 721,
-          "population": 18017520
-        },
-        {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 5,
+          "current_week": 10,
           "ytd": 723,
-          "population": 13176426
+          "population": 18017520
         },
         {
           "id": "08",
           "name": "Baden-Württemberg",
-          "current_week": 4,
-          "ytd": 406,
+          "current_week": 6,
+          "ytd": 408,
           "population": 11230740
+        },
+        {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 6,
+          "ytd": 724,
+          "population": 13176426
+        },
+        {
+          "id": "03",
+          "name": "Lower Saxony",
+          "current_week": 4,
+          "ytd": 231,
+          "population": 8008135
         },
         {
           "id": "11",
@@ -4094,13 +4291,6 @@
           "current_week": 3,
           "ytd": 468,
           "population": 3662381
-        },
-        {
-          "id": "03",
-          "name": "Lower Saxony",
-          "current_week": 3,
-          "ytd": 230,
-          "population": 8008135
         },
         {
           "id": "06",
@@ -4145,6 +4335,13 @@
           "population": 1851596
         },
         {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 1,
+          "ytd": 167,
+          "population": 4125163
+        },
+        {
           "id": "12",
           "name": "Brandenburg",
           "current_week": 0,
@@ -4171,210 +4368,13 @@
           "current_week": 0,
           "ytd": 22,
           "population": 702655
-        },
-        {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 0,
-          "ytd": 166,
-          "population": 4125163
-        }
-      ]
-    },
-    {
-      "disease": "Tuberculosis",
-      "total_current_week": 32,
-      "total_ytd": 4091,
-      "states_reporting": 16,
-      "national_series": [
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 65
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 74
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 74
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 85
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 69
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 90
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "value": 75
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "value": 58
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "value": 75
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "value": 77
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "value": 67
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "value": 32
-        }
-      ],
-      "national_trend": {
-        "latest_value": 32,
-        "previous_value": 67,
-        "absolute_change": -35,
-        "percent_change": -52.2,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "states": [
-        {
-          "id": "05",
-          "name": "North Rhine-Westphalia",
-          "current_week": 6,
-          "ytd": 890,
-          "population": 18017520
-        },
-        {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 5,
-          "ytd": 134,
-          "population": 4054689
-        },
-        {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 5,
-          "ytd": 550,
-          "population": 13176426
-        },
-        {
-          "id": "15",
-          "name": "Saxony-Anhalt",
-          "current_week": 3,
-          "ytd": 86,
-          "population": 2144570
-        },
-        {
-          "id": "03",
-          "name": "Lower Saxony",
-          "current_week": 3,
-          "ytd": 355,
-          "population": 8008135
-        },
-        {
-          "id": "08",
-          "name": "Baden-Württemberg",
-          "current_week": 3,
-          "ytd": 491,
-          "population": 11230740
-        },
-        {
-          "id": "11",
-          "name": "Berlin",
-          "current_week": 2,
-          "ytd": 321,
-          "population": 3662381
-        },
-        {
-          "id": "01",
-          "name": "Schleswig-Holstein",
-          "current_week": 2,
-          "ytd": 109,
-          "population": 2953202
-        },
-        {
-          "id": "06",
-          "name": "Hesse",
-          "current_week": 2,
-          "ytd": 408,
-          "population": 6267546
-        },
-        {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 1,
-          "ytd": 87,
-          "population": 2114870
-        },
-        {
-          "id": "10",
-          "name": "Saarland",
-          "current_week": 0,
-          "ytd": 34,
-          "population": 1014047
-        },
-        {
-          "id": "12",
-          "name": "Brandenburg",
-          "current_week": 0,
-          "ytd": 127,
-          "population": 2554464
-        },
-        {
-          "id": "13",
-          "name": "Mecklenburg-Western Pomerania",
-          "current_week": 0,
-          "ytd": 61,
-          "population": 1578041
-        },
-        {
-          "id": "02",
-          "name": "Hamburg",
-          "current_week": 0,
-          "ytd": 189,
-          "population": 1851596
-        },
-        {
-          "id": "04",
-          "name": "Bremen",
-          "current_week": 0,
-          "ytd": 65,
-          "population": 702655
-        },
-        {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 0,
-          "ytd": 184,
-          "population": 4125163
         }
       ]
     },
     {
       "disease": "(e) Gruppe-B-Streptokokken",
-      "total_current_week": 27,
-      "total_ytd": 1599,
+      "total_current_week": 35,
+      "total_ytd": 1607,
       "states_reporting": 1,
       "national_series": [
         {
@@ -4435,14 +4435,14 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 27
+          "value": 35
         }
       ],
       "national_trend": {
-        "latest_value": 27,
+        "latest_value": 35,
         "previous_value": 33,
-        "absolute_change": -6,
-        "percent_change": -18.2,
+        "absolute_change": 2,
+        "percent_change": 6.1,
         "trend": "stable",
         "window_size": 4
       },
@@ -4450,16 +4450,16 @@
         {
           "id": "14",
           "name": "Saxony",
-          "current_week": 27,
-          "ytd": 1599,
+          "current_week": 35,
+          "ytd": 1607,
           "population": 4054689
         }
       ]
     },
     {
       "disease": "(e) Clostridium difficile, nicht schwerer Verlauf",
-      "total_current_week": 23,
-      "total_ytd": 2105,
+      "total_current_week": 27,
+      "total_ytd": 2108,
       "states_reporting": 15,
       "national_series": [
         {
@@ -4505,7 +4505,7 @@
         {
           "year": 2026,
           "week": 49,
-          "value": 34
+          "value": 33
         },
         {
           "year": 2026,
@@ -4520,14 +4520,14 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 23
+          "value": 27
         }
       ],
       "national_trend": {
-        "latest_value": 23,
+        "latest_value": 27,
         "previous_value": 24,
-        "absolute_change": -1,
-        "percent_change": -4.2,
+        "absolute_change": 3,
+        "percent_change": 12.5,
         "trend": "falling",
         "window_size": 4
       },
@@ -4535,8 +4535,8 @@
         {
           "id": "14",
           "name": "Saxony",
-          "current_week": 22,
-          "ytd": 1976,
+          "current_week": 26,
+          "ytd": 1979,
           "population": 4054689
         },
         {
@@ -4640,9 +4640,199 @@
       ]
     },
     {
+      "disease": "Haemophilus influenzae disease, invasive",
+      "total_current_week": 25,
+      "total_ytd": 1326,
+      "states_reporting": 16,
+      "national_series": [
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 29
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 22
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 26
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 30
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 19
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 30
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 25
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "value": 38
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "value": 26
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "value": 28
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "value": 43
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "value": 25
+        }
+      ],
+      "national_trend": {
+        "latest_value": 25,
+        "previous_value": 43,
+        "absolute_change": -18,
+        "percent_change": -41.9,
+        "trend": "stable",
+        "window_size": 4
+      },
+      "states": [
+        {
+          "id": "05",
+          "name": "North Rhine-Westphalia",
+          "current_week": 8,
+          "ytd": 360,
+          "population": 18017520
+        },
+        {
+          "id": "01",
+          "name": "Schleswig-Holstein",
+          "current_week": 4,
+          "ytd": 57,
+          "population": 2953202
+        },
+        {
+          "id": "03",
+          "name": "Lower Saxony",
+          "current_week": 4,
+          "ytd": 121,
+          "population": 8008135
+        },
+        {
+          "id": "08",
+          "name": "Baden-Württemberg",
+          "current_week": 3,
+          "ytd": 157,
+          "population": 11230740
+        },
+        {
+          "id": "06",
+          "name": "Hesse",
+          "current_week": 2,
+          "ytd": 93,
+          "population": 6267546
+        },
+        {
+          "id": "11",
+          "name": "Berlin",
+          "current_week": 1,
+          "ytd": 63,
+          "population": 3662381
+        },
+        {
+          "id": "13",
+          "name": "Mecklenburg-Western Pomerania",
+          "current_week": 1,
+          "ytd": 25,
+          "population": 1578041
+        },
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 1,
+          "ytd": 72,
+          "population": 4054689
+        },
+        {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 1,
+          "ytd": 161,
+          "population": 13176426
+        },
+        {
+          "id": "10",
+          "name": "Saarland",
+          "current_week": 0,
+          "ytd": 8,
+          "population": 1014047
+        },
+        {
+          "id": "12",
+          "name": "Brandenburg",
+          "current_week": 0,
+          "ytd": 39,
+          "population": 2554464
+        },
+        {
+          "id": "15",
+          "name": "Saxony-Anhalt",
+          "current_week": 0,
+          "ytd": 23,
+          "population": 2144570
+        },
+        {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 0,
+          "ytd": 31,
+          "population": 2114870
+        },
+        {
+          "id": "02",
+          "name": "Hamburg",
+          "current_week": 0,
+          "ytd": 34,
+          "population": 1851596
+        },
+        {
+          "id": "04",
+          "name": "Bremen",
+          "current_week": 0,
+          "ytd": 12,
+          "population": 702655
+        },
+        {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 0,
+          "ytd": 70,
+          "population": 4125163
+        }
+      ]
+    },
+    {
       "disease": "Hepatitis A",
-      "total_current_week": 21,
-      "total_ytd": 1714,
+      "total_current_week": 24,
+      "total_ytd": 1716,
       "states_reporting": 16,
       "national_series": [
         {
@@ -4688,7 +4878,7 @@
         {
           "year": 2026,
           "week": 49,
-          "value": 46
+          "value": 45
         },
         {
           "year": 2026,
@@ -4703,14 +4893,14 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 21
+          "value": 24
         }
       ],
       "national_trend": {
-        "latest_value": 21,
+        "latest_value": 24,
         "previous_value": 26,
-        "absolute_change": -5,
-        "percent_change": -19.2,
+        "absolute_change": -2,
+        "percent_change": -7.7,
         "trend": "falling",
         "window_size": 4
       },
@@ -4730,6 +4920,13 @@
           "population": 2953202
         },
         {
+          "id": "06",
+          "name": "Hesse",
+          "current_week": 3,
+          "ytd": 122,
+          "population": 6267546
+        },
+        {
           "id": "08",
           "name": "Baden-Württemberg",
           "current_week": 3,
@@ -4742,6 +4939,13 @@
           "current_week": 2,
           "ytd": 47,
           "population": 2554464
+        },
+        {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 2,
+          "ytd": 217,
+          "population": 13176426
         },
         {
           "id": "13",
@@ -4770,20 +4974,6 @@
           "current_week": 1,
           "ytd": 170,
           "population": 8008135
-        },
-        {
-          "id": "06",
-          "name": "Hesse",
-          "current_week": 1,
-          "ytd": 120,
-          "population": 6267546
-        },
-        {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 1,
-          "ytd": 217,
-          "population": 13176426
         },
         {
           "id": "10",
@@ -4830,9 +5020,108 @@
       ]
     },
     {
+      "disease": "Enterovirus",
+      "total_current_week": 23,
+      "total_ytd": 2311,
+      "states_reporting": 3,
+      "national_series": [
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 90
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 57
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 50
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 55
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 57
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 64
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 42
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "value": 50
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "value": 50
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "value": 56
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "value": 53
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "value": 23
+        }
+      ],
+      "national_trend": {
+        "latest_value": 23,
+        "previous_value": 53,
+        "absolute_change": -30,
+        "percent_change": -56.6,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "states": [
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 21,
+          "ytd": 2104,
+          "population": 4054689
+        },
+        {
+          "id": "15",
+          "name": "Saxony-Anhalt",
+          "current_week": 1,
+          "ytd": 166,
+          "population": 2144570
+        },
+        {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 1,
+          "ytd": 41,
+          "population": 2114870
+        }
+      ]
+    },
+    {
       "disease": "(e) Clostridium difficile, schwerer Verlauf",
-      "total_current_week": 20,
-      "total_ytd": 1965,
+      "total_current_week": 22,
+      "total_ytd": 1970,
       "states_reporting": 16,
       "national_series": [
         {
@@ -4873,12 +5162,12 @@
         {
           "year": 2026,
           "week": 48,
-          "value": 48
+          "value": 49
         },
         {
           "year": 2026,
           "week": 49,
-          "value": 37
+          "value": 38
         },
         {
           "year": 2026,
@@ -4888,19 +5177,19 @@
         {
           "year": 2026,
           "week": 51,
-          "value": 39
+          "value": 40
         },
         {
           "year": 2026,
           "week": 52,
-          "value": 20
+          "value": 22
         }
       ],
       "national_trend": {
-        "latest_value": 20,
-        "previous_value": 39,
-        "absolute_change": -19,
-        "percent_change": -48.7,
+        "latest_value": 22,
+        "previous_value": 40,
+        "absolute_change": -18,
+        "percent_change": -45,
         "trend": "falling",
         "window_size": 4
       },
@@ -4927,18 +5216,25 @@
           "population": 4125163
         },
         {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 3,
+          "ytd": 269,
+          "population": 13176426
+        },
+        {
           "id": "14",
           "name": "Saxony",
           "current_week": 2,
-          "ytd": 256,
+          "ytd": 258,
           "population": 4054689
         },
         {
-          "id": "09",
-          "name": "Bavaria",
+          "id": "08",
+          "name": "Baden-Württemberg",
           "current_week": 2,
-          "ytd": 267,
-          "population": 13176426
+          "ytd": 111,
+          "population": 11230740
         },
         {
           "id": "12",
@@ -4967,13 +5263,6 @@
           "current_week": 1,
           "ytd": 133,
           "population": 6267546
-        },
-        {
-          "id": "08",
-          "name": "Baden-Württemberg",
-          "current_week": 1,
-          "ytd": 110,
-          "population": 11230740
         },
         {
           "id": "10",
@@ -5020,108 +5309,9 @@
       ]
     },
     {
-      "disease": "Enterovirus",
-      "total_current_week": 20,
-      "total_ytd": 2305,
-      "states_reporting": 3,
-      "national_series": [
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 90
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 57
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 50
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 55
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 57
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 64
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "value": 42
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "value": 49
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "value": 50
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "value": 55
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "value": 52
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "value": 20
-        }
-      ],
-      "national_trend": {
-        "latest_value": 20,
-        "previous_value": 52,
-        "absolute_change": -32,
-        "percent_change": -61.5,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "states": [
-        {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 18,
-          "ytd": 2098,
-          "population": 4054689
-        },
-        {
-          "id": "15",
-          "name": "Saxony-Anhalt",
-          "current_week": 1,
-          "ytd": 166,
-          "population": 2144570
-        },
-        {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 1,
-          "ytd": 41,
-          "population": 2114870
-        }
-      ]
-    },
-    {
       "disease": "Scarlet fever",
-      "total_current_week": 20,
-      "total_ytd": 809,
+      "total_current_week": 21,
+      "total_ytd": 810,
       "states_reporting": 3,
       "national_series": [
         {
@@ -5182,14 +5372,14 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 20
+          "value": 21
         }
       ],
       "national_trend": {
-        "latest_value": 20,
+        "latest_value": 21,
         "previous_value": 27,
-        "absolute_change": -7,
-        "percent_change": -25.9,
+        "absolute_change": -6,
+        "percent_change": -22.2,
         "trend": "stable",
         "window_size": 4
       },
@@ -5211,206 +5401,16 @@
         {
           "id": "14",
           "name": "Saxony",
-          "current_week": 1,
-          "ytd": 108,
-          "population": 4054689
-        }
-      ]
-    },
-    {
-      "disease": "Haemophilus influenzae disease, invasive",
-      "total_current_week": 19,
-      "total_ytd": 1319,
-      "states_reporting": 16,
-      "national_series": [
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 29
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 22
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 26
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 30
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 19
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 30
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "value": 25
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "value": 38
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "value": 26
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "value": 28
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "value": 42
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "value": 19
-        }
-      ],
-      "national_trend": {
-        "latest_value": 19,
-        "previous_value": 42,
-        "absolute_change": -23,
-        "percent_change": -54.8,
-        "trend": "stable",
-        "window_size": 4
-      },
-      "states": [
-        {
-          "id": "05",
-          "name": "North Rhine-Westphalia",
-          "current_week": 5,
-          "ytd": 357,
-          "population": 18017520
-        },
-        {
-          "id": "01",
-          "name": "Schleswig-Holstein",
-          "current_week": 4,
-          "ytd": 57,
-          "population": 2953202
-        },
-        {
-          "id": "03",
-          "name": "Lower Saxony",
-          "current_week": 3,
-          "ytd": 120,
-          "population": 8008135
-        },
-        {
-          "id": "08",
-          "name": "Baden-Württemberg",
-          "current_week": 3,
-          "ytd": 156,
-          "population": 11230740
-        },
-        {
-          "id": "06",
-          "name": "Hesse",
           "current_week": 2,
-          "ytd": 93,
-          "population": 6267546
-        },
-        {
-          "id": "11",
-          "name": "Berlin",
-          "current_week": 1,
-          "ytd": 63,
-          "population": 3662381
-        },
-        {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 1,
-          "ytd": 72,
+          "ytd": 109,
           "population": 4054689
-        },
-        {
-          "id": "10",
-          "name": "Saarland",
-          "current_week": 0,
-          "ytd": 8,
-          "population": 1014047
-        },
-        {
-          "id": "12",
-          "name": "Brandenburg",
-          "current_week": 0,
-          "ytd": 39,
-          "population": 2554464
-        },
-        {
-          "id": "13",
-          "name": "Mecklenburg-Western Pomerania",
-          "current_week": 0,
-          "ytd": 24,
-          "population": 1578041
-        },
-        {
-          "id": "15",
-          "name": "Saxony-Anhalt",
-          "current_week": 0,
-          "ytd": 23,
-          "population": 2144570
-        },
-        {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 0,
-          "ytd": 31,
-          "population": 2114870
-        },
-        {
-          "id": "02",
-          "name": "Hamburg",
-          "current_week": 0,
-          "ytd": 34,
-          "population": 1851596
-        },
-        {
-          "id": "04",
-          "name": "Bremen",
-          "current_week": 0,
-          "ytd": 12,
-          "population": 702655
-        },
-        {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 0,
-          "ytd": 70,
-          "population": 4125163
-        },
-        {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 0,
-          "ytd": 160,
-          "population": 13176426
         }
       ]
     },
     {
       "disease": "(e) Cytomegalie",
-      "total_current_week": 12,
-      "total_ytd": 767,
+      "total_current_week": 15,
+      "total_ytd": 770,
       "states_reporting": 1,
       "national_series": [
         {
@@ -5471,14 +5471,14 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 12
+          "value": 15
         }
       ],
       "national_trend": {
-        "latest_value": 12,
+        "latest_value": 15,
         "previous_value": 22,
-        "absolute_change": -10,
-        "percent_change": -45.5,
+        "absolute_change": -7,
+        "percent_change": -31.8,
         "trend": "stable",
         "window_size": 4
       },
@@ -5486,206 +5486,16 @@
         {
           "id": "14",
           "name": "Saxony",
-          "current_week": 12,
-          "ytd": 767,
+          "current_week": 15,
+          "ytd": 770,
           "population": 4054689
-        }
-      ]
-    },
-    {
-      "disease": "(e) Mpox",
-      "total_current_week": 12,
-      "total_ytd": 883,
-      "states_reporting": 16,
-      "national_series": [
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 30
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 24
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 34
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 40
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 36
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 35
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "value": 27
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "value": 41
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "value": 29
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "value": 22
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "value": 28
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "value": 12
-        }
-      ],
-      "national_trend": {
-        "latest_value": 12,
-        "previous_value": 28,
-        "absolute_change": -16,
-        "percent_change": -57.1,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "states": [
-        {
-          "id": "05",
-          "name": "North Rhine-Westphalia",
-          "current_week": 10,
-          "ytd": 209,
-          "population": 18017520
-        },
-        {
-          "id": "11",
-          "name": "Berlin",
-          "current_week": 1,
-          "ytd": 301,
-          "population": 3662381
-        },
-        {
-          "id": "08",
-          "name": "Baden-Württemberg",
-          "current_week": 1,
-          "ytd": 52,
-          "population": 11230740
-        },
-        {
-          "id": "10",
-          "name": "Saarland",
-          "current_week": 0,
-          "ytd": 2,
-          "population": 1014047
-        },
-        {
-          "id": "12",
-          "name": "Brandenburg",
-          "current_week": 0,
-          "ytd": 9,
-          "population": 2554464
-        },
-        {
-          "id": "13",
-          "name": "Mecklenburg-Western Pomerania",
-          "current_week": 0,
-          "ytd": 4,
-          "population": 1578041
-        },
-        {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 0,
-          "ytd": 35,
-          "population": 4054689
-        },
-        {
-          "id": "15",
-          "name": "Saxony-Anhalt",
-          "current_week": 0,
-          "ytd": 5,
-          "population": 2144570
-        },
-        {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 0,
-          "ytd": 1,
-          "population": 2114870
-        },
-        {
-          "id": "01",
-          "name": "Schleswig-Holstein",
-          "current_week": 0,
-          "ytd": 8,
-          "population": 2953202
-        },
-        {
-          "id": "02",
-          "name": "Hamburg",
-          "current_week": 0,
-          "ytd": 51,
-          "population": 1851596
-        },
-        {
-          "id": "03",
-          "name": "Lower Saxony",
-          "current_week": 0,
-          "ytd": 15,
-          "population": 8008135
-        },
-        {
-          "id": "04",
-          "name": "Bremen",
-          "current_week": 0,
-          "ytd": 1,
-          "population": 702655
-        },
-        {
-          "id": "06",
-          "name": "Hesse",
-          "current_week": 0,
-          "ytd": 82,
-          "population": 6267546
-        },
-        {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 0,
-          "ytd": 15,
-          "population": 4125163
-        },
-        {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 0,
-          "ytd": 93,
-          "population": 13176426
         }
       ]
     },
     {
       "disease": "Cryptosporidiosis",
-      "total_current_week": 11,
-      "total_ytd": 3015,
+      "total_current_week": 15,
+      "total_ytd": 3019,
       "states_reporting": 16,
       "national_series": [
         {
@@ -5746,14 +5556,14 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 11
+          "value": 15
         }
       ],
       "national_trend": {
-        "latest_value": 11,
+        "latest_value": 15,
         "previous_value": 32,
-        "absolute_change": -21,
-        "percent_change": -65.6,
+        "absolute_change": -17,
+        "percent_change": -53.1,
         "trend": "falling",
         "window_size": 4
       },
@@ -5761,9 +5571,16 @@
         {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 3,
-          "ytd": 531,
+          "current_week": 4,
+          "ytd": 532,
           "population": 18017520
+        },
+        {
+          "id": "08",
+          "name": "Baden-Württemberg",
+          "current_week": 3,
+          "ytd": 217,
+          "population": 11230740
         },
         {
           "id": "06",
@@ -5773,18 +5590,18 @@
           "population": 6267546
         },
         {
-          "id": "08",
-          "name": "Baden-Württemberg",
-          "current_week": 2,
-          "ytd": 216,
-          "population": 11230740
-        },
-        {
           "id": "11",
           "name": "Berlin",
           "current_week": 1,
           "ytd": 151,
           "population": 3662381
+        },
+        {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 1,
+          "ytd": 117,
+          "population": 2114870
         },
         {
           "id": "01",
@@ -5806,6 +5623,13 @@
           "current_week": 1,
           "ytd": 183,
           "population": 8008135
+        },
+        {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 1,
+          "ytd": 803,
+          "population": 13176426
         },
         {
           "id": "10",
@@ -5843,13 +5667,6 @@
           "population": 2144570
         },
         {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 0,
-          "ytd": 116,
-          "population": 2114870
-        },
-        {
           "id": "04",
           "name": "Bremen",
           "current_week": 0,
@@ -5862,20 +5679,203 @@
           "current_week": 0,
           "ytd": 81,
           "population": 4125163
+        }
+      ]
+    },
+    {
+      "disease": "(e) Mpox",
+      "total_current_week": 14,
+      "total_ytd": 886,
+      "states_reporting": 16,
+      "national_series": [
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 30
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 24
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 34
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 40
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 36
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 35
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 27
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "value": 41
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "value": 29
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "value": 22
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "value": 29
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "value": 14
+        }
+      ],
+      "national_trend": {
+        "latest_value": 14,
+        "previous_value": 29,
+        "absolute_change": -15,
+        "percent_change": -51.7,
+        "trend": "falling",
+        "window_size": 4
+      },
+      "states": [
+        {
+          "id": "05",
+          "name": "North Rhine-Westphalia",
+          "current_week": 10,
+          "ytd": 209,
+          "population": 18017520
+        },
+        {
+          "id": "08",
+          "name": "Baden-Württemberg",
+          "current_week": 2,
+          "ytd": 53,
+          "population": 11230740
+        },
+        {
+          "id": "04",
+          "name": "Bremen",
+          "current_week": 1,
+          "ytd": 2,
+          "population": 702655
         },
         {
           "id": "09",
           "name": "Bavaria",
-          "current_week": 0,
-          "ytd": 802,
+          "current_week": 1,
+          "ytd": 94,
           "population": 13176426
+        },
+        {
+          "id": "10",
+          "name": "Saarland",
+          "current_week": 0,
+          "ytd": 2,
+          "population": 1014047
+        },
+        {
+          "id": "11",
+          "name": "Berlin",
+          "current_week": 0,
+          "ytd": 301,
+          "population": 3662381
+        },
+        {
+          "id": "12",
+          "name": "Brandenburg",
+          "current_week": 0,
+          "ytd": 9,
+          "population": 2554464
+        },
+        {
+          "id": "13",
+          "name": "Mecklenburg-Western Pomerania",
+          "current_week": 0,
+          "ytd": 4,
+          "population": 1578041
+        },
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 0,
+          "ytd": 35,
+          "population": 4054689
+        },
+        {
+          "id": "15",
+          "name": "Saxony-Anhalt",
+          "current_week": 0,
+          "ytd": 5,
+          "population": 2144570
+        },
+        {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 0,
+          "ytd": 1,
+          "population": 2114870
+        },
+        {
+          "id": "01",
+          "name": "Schleswig-Holstein",
+          "current_week": 0,
+          "ytd": 8,
+          "population": 2953202
+        },
+        {
+          "id": "02",
+          "name": "Hamburg",
+          "current_week": 0,
+          "ytd": 51,
+          "population": 1851596
+        },
+        {
+          "id": "03",
+          "name": "Lower Saxony",
+          "current_week": 0,
+          "ytd": 15,
+          "population": 8008135
+        },
+        {
+          "id": "06",
+          "name": "Hesse",
+          "current_week": 0,
+          "ytd": 82,
+          "population": 6267546
+        },
+        {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 0,
+          "ytd": 15,
+          "population": 4125163
         }
       ]
     },
     {
       "disease": "Methicillin-resistant Staphylococcus aureus (MRSA), invasive Infection",
-      "total_current_week": 9,
-      "total_ytd": 1229,
+      "total_current_week": 10,
+      "total_ytd": 1230,
       "states_reporting": 16,
       "national_series": [
         {
@@ -5936,14 +5936,14 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 9
+          "value": 10
         }
       ],
       "national_trend": {
-        "latest_value": 9,
+        "latest_value": 10,
         "previous_value": 17,
-        "absolute_change": -8,
-        "percent_change": -47.1,
+        "absolute_change": -7,
+        "percent_change": -41.2,
         "trend": "falling",
         "window_size": 4
       },
@@ -5982,6 +5982,13 @@
           "current_week": 1,
           "ytd": 48,
           "population": 2144570
+        },
+        {
+          "id": "05",
+          "name": "North Rhine-Westphalia",
+          "current_week": 1,
+          "ytd": 334,
+          "population": 18017520
         },
         {
           "id": "08",
@@ -6047,13 +6054,6 @@
           "population": 702655
         },
         {
-          "id": "05",
-          "name": "North Rhine-Westphalia",
-          "current_week": 0,
-          "ytd": 333,
-          "population": 18017520
-        },
-        {
           "id": "07",
           "name": "Rhineland-Palatinate",
           "current_week": 0,
@@ -6063,199 +6063,9 @@
       ]
     },
     {
-      "disease": "(e) Mumps (Meldepflicht gemäß IfSG)",
-      "total_current_week": 8,
-      "total_ytd": 490,
-      "states_reporting": 16,
-      "national_series": [
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 5
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 6
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 10
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 5
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 9
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 8
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "value": 11
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "value": 7
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "value": 16
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "value": 10
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "value": 18
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "value": 8
-        }
-      ],
-      "national_trend": {
-        "latest_value": 8,
-        "previous_value": 18,
-        "absolute_change": -10,
-        "percent_change": -55.6,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "states": [
-        {
-          "id": "05",
-          "name": "North Rhine-Westphalia",
-          "current_week": 2,
-          "ytd": 132,
-          "population": 18017520
-        },
-        {
-          "id": "11",
-          "name": "Berlin",
-          "current_week": 1,
-          "ytd": 33,
-          "population": 3662381
-        },
-        {
-          "id": "12",
-          "name": "Brandenburg",
-          "current_week": 1,
-          "ytd": 14,
-          "population": 2554464
-        },
-        {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 1,
-          "ytd": 24,
-          "population": 4054689
-        },
-        {
-          "id": "06",
-          "name": "Hesse",
-          "current_week": 1,
-          "ytd": 52,
-          "population": 6267546
-        },
-        {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 1,
-          "ytd": 32,
-          "population": 4125163
-        },
-        {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 1,
-          "ytd": 66,
-          "population": 13176426
-        },
-        {
-          "id": "10",
-          "name": "Saarland",
-          "current_week": 0,
-          "ytd": 9,
-          "population": 1014047
-        },
-        {
-          "id": "13",
-          "name": "Mecklenburg-Western Pomerania",
-          "current_week": 0,
-          "ytd": 1,
-          "population": 1578041
-        },
-        {
-          "id": "15",
-          "name": "Saxony-Anhalt",
-          "current_week": 0,
-          "ytd": 5,
-          "population": 2144570
-        },
-        {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 0,
-          "ytd": 3,
-          "population": 2114870
-        },
-        {
-          "id": "01",
-          "name": "Schleswig-Holstein",
-          "current_week": 0,
-          "ytd": 25,
-          "population": 2953202
-        },
-        {
-          "id": "02",
-          "name": "Hamburg",
-          "current_week": 0,
-          "ytd": 10,
-          "population": 1851596
-        },
-        {
-          "id": "03",
-          "name": "Lower Saxony",
-          "current_week": 0,
-          "ytd": 55,
-          "population": 8008135
-        },
-        {
-          "id": "04",
-          "name": "Bremen",
-          "current_week": 0,
-          "ytd": 2,
-          "population": 702655
-        },
-        {
-          "id": "08",
-          "name": "Baden-Württemberg",
-          "current_week": 0,
-          "ytd": 27,
-          "population": 11230740
-        }
-      ]
-    },
-    {
       "disease": "(e) Acinetobacter-Infektion oder –Kolonisation",
-      "total_current_week": 7,
-      "total_ytd": 866,
+      "total_current_week": 9,
+      "total_ytd": 868,
       "states_reporting": 16,
       "national_series": [
         {
@@ -6316,14 +6126,14 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 7
+          "value": 9
         }
       ],
       "national_trend": {
-        "latest_value": 7,
+        "latest_value": 9,
         "previous_value": 13,
-        "absolute_change": -6,
-        "percent_change": -46.2,
+        "absolute_change": -4,
+        "percent_change": -30.8,
         "trend": "falling",
         "window_size": 4
       },
@@ -6334,6 +6144,20 @@
           "current_week": 3,
           "ytd": 78,
           "population": 3662381
+        },
+        {
+          "id": "03",
+          "name": "Lower Saxony",
+          "current_week": 2,
+          "ytd": 53,
+          "population": 8008135
+        },
+        {
+          "id": "05",
+          "name": "North Rhine-Westphalia",
+          "current_week": 2,
+          "ytd": 214,
+          "population": 18017520
         },
         {
           "id": "12",
@@ -6348,20 +6172,6 @@
           "current_week": 1,
           "ytd": 28,
           "population": 1851596
-        },
-        {
-          "id": "03",
-          "name": "Lower Saxony",
-          "current_week": 1,
-          "ytd": 52,
-          "population": 8008135
-        },
-        {
-          "id": "05",
-          "name": "North Rhine-Westphalia",
-          "current_week": 1,
-          "ytd": 213,
-          "population": 18017520
         },
         {
           "id": "10",
@@ -6439,6 +6249,196 @@
           "current_week": 0,
           "ytd": 123,
           "population": 13176426
+        }
+      ]
+    },
+    {
+      "disease": "(e) Mumps (Meldepflicht gemäß IfSG)",
+      "total_current_week": 9,
+      "total_ytd": 490,
+      "states_reporting": 16,
+      "national_series": [
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 5
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 6
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 10
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 5
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 9
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 8
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 11
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "value": 7
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "value": 15
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "value": 10
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "value": 18
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "value": 9
+        }
+      ],
+      "national_trend": {
+        "latest_value": 9,
+        "previous_value": 18,
+        "absolute_change": -9,
+        "percent_change": -50,
+        "trend": "stable",
+        "window_size": 4
+      },
+      "states": [
+        {
+          "id": "05",
+          "name": "North Rhine-Westphalia",
+          "current_week": 2,
+          "ytd": 132,
+          "population": 18017520
+        },
+        {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 2,
+          "ytd": 33,
+          "population": 4125163
+        },
+        {
+          "id": "11",
+          "name": "Berlin",
+          "current_week": 1,
+          "ytd": 33,
+          "population": 3662381
+        },
+        {
+          "id": "12",
+          "name": "Brandenburg",
+          "current_week": 1,
+          "ytd": 14,
+          "population": 2554464
+        },
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 1,
+          "ytd": 24,
+          "population": 4054689
+        },
+        {
+          "id": "06",
+          "name": "Hesse",
+          "current_week": 1,
+          "ytd": 52,
+          "population": 6267546
+        },
+        {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 1,
+          "ytd": 65,
+          "population": 13176426
+        },
+        {
+          "id": "10",
+          "name": "Saarland",
+          "current_week": 0,
+          "ytd": 9,
+          "population": 1014047
+        },
+        {
+          "id": "13",
+          "name": "Mecklenburg-Western Pomerania",
+          "current_week": 0,
+          "ytd": 1,
+          "population": 1578041
+        },
+        {
+          "id": "15",
+          "name": "Saxony-Anhalt",
+          "current_week": 0,
+          "ytd": 5,
+          "population": 2144570
+        },
+        {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 0,
+          "ytd": 3,
+          "population": 2114870
+        },
+        {
+          "id": "01",
+          "name": "Schleswig-Holstein",
+          "current_week": 0,
+          "ytd": 25,
+          "population": 2953202
+        },
+        {
+          "id": "02",
+          "name": "Hamburg",
+          "current_week": 0,
+          "ytd": 10,
+          "population": 1851596
+        },
+        {
+          "id": "03",
+          "name": "Lower Saxony",
+          "current_week": 0,
+          "ytd": 55,
+          "population": 8008135
+        },
+        {
+          "id": "04",
+          "name": "Bremen",
+          "current_week": 0,
+          "ytd": 2,
+          "population": 702655
+        },
+        {
+          "id": "08",
+          "name": "Baden-Württemberg",
+          "current_week": 0,
+          "ytd": 27,
+          "population": 11230740
         }
       ]
     },
@@ -6634,8 +6634,8 @@
     },
     {
       "disease": "(e) Astrovirus-Infektion",
-      "total_current_week": 3,
-      "total_ytd": 877,
+      "total_current_week": 4,
+      "total_ytd": 878,
       "states_reporting": 1,
       "national_series": [
         {
@@ -6696,14 +6696,14 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 3
+          "value": 4
         }
       ],
       "national_trend": {
-        "latest_value": 3,
+        "latest_value": 4,
         "previous_value": 8,
-        "absolute_change": -5,
-        "percent_change": -62.5,
+        "absolute_change": -4,
+        "percent_change": -50,
         "trend": "falling",
         "window_size": 4
       },
@@ -6711,16 +6711,16 @@
         {
           "id": "14",
           "name": "Saxony",
-          "current_week": 3,
-          "ytd": 877,
+          "current_week": 4,
+          "ytd": 878,
           "population": 4054689
         }
       ]
     },
     {
       "disease": "Listeriosis",
-      "total_current_week": 3,
-      "total_ytd": 581,
+      "total_current_week": 4,
+      "total_ytd": 582,
       "states_reporting": 16,
       "national_series": [
         {
@@ -6781,14 +6781,14 @@
         {
           "year": 2026,
           "week": 52,
-          "value": 3
+          "value": 4
         }
       ],
       "national_trend": {
-        "latest_value": 3,
+        "latest_value": 4,
         "previous_value": 11,
-        "absolute_change": -8,
-        "percent_change": -72.7,
+        "absolute_change": -7,
+        "percent_change": -63.6,
         "trend": "falling",
         "window_size": 4
       },
@@ -6796,8 +6796,8 @@
         {
           "id": "05",
           "name": "North Rhine-Westphalia",
-          "current_week": 2,
-          "ytd": 113,
+          "current_week": 3,
+          "ytd": 114,
           "population": 18017520
         },
         {
@@ -7164,7 +7164,7 @@
     {
       "disease": "Hantavirus disease",
       "total_current_week": 1,
-      "total_ytd": 307,
+      "total_ytd": 308,
       "states_reporting": 12,
       "national_series": [
         {
@@ -7215,7 +7215,7 @@
         {
           "year": 2026,
           "week": 50,
-          "value": 3
+          "value": 4
         },
         {
           "year": 2026,
@@ -7318,7 +7318,7 @@
           "id": "09",
           "name": "Bavaria",
           "current_week": 0,
-          "ytd": 44,
+          "ytd": 45,
           "population": 13176426
         }
       ]
@@ -7496,6 +7496,239 @@
           "current_week": 0,
           "ytd": 21,
           "population": 13176426
+        }
+      ]
+    },
+    {
+      "disease": "Paratyphoid",
+      "total_current_week": 1,
+      "total_ytd": 57,
+      "states_reporting": 10,
+      "national_series": [
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 3
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 2
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 3
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 1
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 0
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 0
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 0
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "value": 4
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "value": 1
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "value": 0
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "value": 0
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "value": 1
+        }
+      ],
+      "national_trend": {
+        "latest_value": 1,
+        "previous_value": 0,
+        "absolute_change": 1,
+        "percent_change": null,
+        "trend": "stable",
+        "window_size": 4
+      },
+      "states": [
+        {
+          "id": "08",
+          "name": "Baden-Württemberg",
+          "current_week": 1,
+          "ytd": 15,
+          "population": 11230740
+        },
+        {
+          "id": "11",
+          "name": "Berlin",
+          "current_week": 0,
+          "ytd": 7,
+          "population": 3662381
+        },
+        {
+          "id": "16",
+          "name": "Thuringia",
+          "current_week": 0,
+          "ytd": 2,
+          "population": 2114870
+        },
+        {
+          "id": "01",
+          "name": "Schleswig-Holstein",
+          "current_week": 0,
+          "ytd": 2,
+          "population": 2953202
+        },
+        {
+          "id": "02",
+          "name": "Hamburg",
+          "current_week": 0,
+          "ytd": 1,
+          "population": 1851596
+        },
+        {
+          "id": "03",
+          "name": "Lower Saxony",
+          "current_week": 0,
+          "ytd": 2,
+          "population": 8008135
+        },
+        {
+          "id": "05",
+          "name": "North Rhine-Westphalia",
+          "current_week": 0,
+          "ytd": 8,
+          "population": 18017520
+        },
+        {
+          "id": "06",
+          "name": "Hesse",
+          "current_week": 0,
+          "ytd": 5,
+          "population": 6267546
+        },
+        {
+          "id": "07",
+          "name": "Rhineland-Palatinate",
+          "current_week": 0,
+          "ytd": 3,
+          "population": 4125163
+        },
+        {
+          "id": "09",
+          "name": "Bavaria",
+          "current_week": 0,
+          "ytd": 12,
+          "population": 13176426
+        }
+      ]
+    },
+    {
+      "disease": "(e) Ringelröteln",
+      "total_current_week": 1,
+      "total_ytd": 60,
+      "states_reporting": 1,
+      "national_series": [
+        {
+          "year": 2026,
+          "week": 41,
+          "value": 1
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "value": 0
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "value": 1
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "value": 2
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "value": 1
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "value": 0
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "value": 0
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "value": 2
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "value": 0
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "value": 2
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "value": 0
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "value": 1
+        }
+      ],
+      "national_trend": {
+        "latest_value": 1,
+        "previous_value": 0,
+        "absolute_change": 1,
+        "percent_change": null,
+        "trend": "rising",
+        "window_size": 4
+      },
+      "states": [
+        {
+          "id": "14",
+          "name": "Saxony",
+          "current_week": 1,
+          "ytd": 60,
+          "population": 4054689
         }
       ]
     },
@@ -10132,7 +10365,7 @@
     {
       "disease": "Malaria",
       "total_current_week": 0,
-      "total_ytd": 952,
+      "total_ytd": 953,
       "states_reporting": 16,
       "national_series": [
         {
@@ -10300,7 +10533,7 @@
           "id": "07",
           "name": "Rhineland-Palatinate",
           "current_week": 0,
-          "ytd": 35,
+          "ytd": 36,
           "population": 4125163
         },
         {
@@ -10835,154 +11068,6 @@
       ]
     },
     {
-      "disease": "Paratyphoid",
-      "total_current_week": 0,
-      "total_ytd": 56,
-      "states_reporting": 10,
-      "national_series": [
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 3
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 2
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 3
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 1
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 0
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 0
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "value": 0
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "value": 4
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "value": 1
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "value": 0
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "value": 0
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "value": 0
-        }
-      ],
-      "national_trend": {
-        "latest_value": 0,
-        "previous_value": 0,
-        "absolute_change": 0,
-        "percent_change": null,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "states": [
-        {
-          "id": "11",
-          "name": "Berlin",
-          "current_week": 0,
-          "ytd": 7,
-          "population": 3662381
-        },
-        {
-          "id": "16",
-          "name": "Thuringia",
-          "current_week": 0,
-          "ytd": 2,
-          "population": 2114870
-        },
-        {
-          "id": "01",
-          "name": "Schleswig-Holstein",
-          "current_week": 0,
-          "ytd": 2,
-          "population": 2953202
-        },
-        {
-          "id": "02",
-          "name": "Hamburg",
-          "current_week": 0,
-          "ytd": 1,
-          "population": 1851596
-        },
-        {
-          "id": "03",
-          "name": "Lower Saxony",
-          "current_week": 0,
-          "ytd": 2,
-          "population": 8008135
-        },
-        {
-          "id": "05",
-          "name": "North Rhine-Westphalia",
-          "current_week": 0,
-          "ytd": 8,
-          "population": 18017520
-        },
-        {
-          "id": "06",
-          "name": "Hesse",
-          "current_week": 0,
-          "ytd": 5,
-          "population": 6267546
-        },
-        {
-          "id": "07",
-          "name": "Rhineland-Palatinate",
-          "current_week": 0,
-          "ytd": 3,
-          "population": 4125163
-        },
-        {
-          "id": "08",
-          "name": "Baden-Württemberg",
-          "current_week": 0,
-          "ytd": 14,
-          "population": 11230740
-        },
-        {
-          "id": "09",
-          "name": "Bavaria",
-          "current_week": 0,
-          "ytd": 12,
-          "population": 13176426
-        }
-      ]
-    },
-    {
       "disease": "Q Fever",
       "total_current_week": 0,
       "total_ytd": 165,
@@ -11148,91 +11233,6 @@
           "current_week": 0,
           "ytd": 29,
           "population": 13176426
-        }
-      ]
-    },
-    {
-      "disease": "(e) Ringelröteln",
-      "total_current_week": 0,
-      "total_ytd": 59,
-      "states_reporting": 1,
-      "national_series": [
-        {
-          "year": 2026,
-          "week": 41,
-          "value": 1
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "value": 0
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "value": 1
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "value": 2
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "value": 1
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "value": 0
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "value": 0
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "value": 2
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "value": 0
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "value": 2
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "value": 0
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "value": 0
-        }
-      ],
-      "national_trend": {
-        "latest_value": 0,
-        "previous_value": 0,
-        "absolute_change": 0,
-        "percent_change": null,
-        "trend": "falling",
-        "window_size": 4
-      },
-      "states": [
-        {
-          "id": "14",
-          "name": "Saxony",
-          "current_week": 0,
-          "ytd": 59,
-          "population": 4054689
         }
       ]
     },
