@@ -1,10 +1,1067 @@
 {
-  "generated_at": "2026-12-29T15:02:37.727Z",
+  "generated_at": "2026-12-30T14:21:58.351Z",
   "source": "Chile DEIS/MINSAL — all-cause mortality (not disease-specific)",
   "metric": "Weekly all-cause deaths by region",
-  "epidemiological_week": null,
-  "epidemiological_year": 0,
-  "baseline_week_count": 0,
+  "epidemiological_week": 51,
+  "epidemiological_year": 2026,
+  "baseline_week_count": 11,
   "history_weeks": 12,
-  "regions": []
+  "regions": [
+    {
+      "id": "de_aisen_del_gral_c_ibanez_del_campo",
+      "name": "De Aisén del Gral. C. Ibáñez del Campo",
+      "population": 108920,
+      "latest_deaths": 15,
+      "baseline_avg_deaths": 12.181818181818182,
+      "pct_vs_baseline": 23.134328358208958,
+      "series": [
+        {
+          "week": 40,
+          "value": 11
+        },
+        {
+          "week": 41,
+          "value": 14
+        },
+        {
+          "week": 42,
+          "value": 16
+        },
+        {
+          "week": 43,
+          "value": 9
+        },
+        {
+          "week": 44,
+          "value": 12
+        },
+        {
+          "week": 45,
+          "value": 12
+        },
+        {
+          "week": 46,
+          "value": 18
+        },
+        {
+          "week": 47,
+          "value": 10
+        },
+        {
+          "week": 48,
+          "value": 13
+        },
+        {
+          "week": 49,
+          "value": 10
+        },
+        {
+          "week": 50,
+          "value": 9
+        },
+        {
+          "week": 51,
+          "value": 15
+        }
+      ],
+      "trend": {
+        "latest_value": 15,
+        "previous_value": 9,
+        "absolute_change": 6,
+        "percent_change": 66.7,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "de_arica_y_parinacota",
+      "name": "De Arica y Parinacota",
+      "population": 265533,
+      "latest_deaths": 38,
+      "baseline_avg_deaths": 32.36363636363637,
+      "pct_vs_baseline": 17.41573033707864,
+      "series": [
+        {
+          "week": 40,
+          "value": 26
+        },
+        {
+          "week": 41,
+          "value": 27
+        },
+        {
+          "week": 42,
+          "value": 26
+        },
+        {
+          "week": 43,
+          "value": 38
+        },
+        {
+          "week": 44,
+          "value": 44
+        },
+        {
+          "week": 45,
+          "value": 33
+        },
+        {
+          "week": 46,
+          "value": 44
+        },
+        {
+          "week": 47,
+          "value": 28
+        },
+        {
+          "week": 48,
+          "value": 33
+        },
+        {
+          "week": 49,
+          "value": 30
+        },
+        {
+          "week": 50,
+          "value": 27
+        },
+        {
+          "week": 51,
+          "value": 38
+        }
+      ],
+      "trend": {
+        "latest_value": 38,
+        "previous_value": 27,
+        "absolute_change": 11,
+        "percent_change": 40.7,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "de_tarapaca",
+      "name": "De Tarapacá",
+      "population": 415447,
+      "latest_deaths": 44,
+      "baseline_avg_deaths": 38.45454545454545,
+      "pct_vs_baseline": 14.420803782505914,
+      "series": [
+        {
+          "week": 40,
+          "value": 47
+        },
+        {
+          "week": 41,
+          "value": 24
+        },
+        {
+          "week": 42,
+          "value": 33
+        },
+        {
+          "week": 43,
+          "value": 34
+        },
+        {
+          "week": 44,
+          "value": 43
+        },
+        {
+          "week": 45,
+          "value": 44
+        },
+        {
+          "week": 46,
+          "value": 40
+        },
+        {
+          "week": 47,
+          "value": 48
+        },
+        {
+          "week": 48,
+          "value": 40
+        },
+        {
+          "week": 49,
+          "value": 40
+        },
+        {
+          "week": 50,
+          "value": 30
+        },
+        {
+          "week": 51,
+          "value": 44
+        }
+      ],
+      "trend": {
+        "latest_value": 44,
+        "previous_value": 30,
+        "absolute_change": 14,
+        "percent_change": 46.7,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "de_valparaiso",
+      "name": "De Valparaíso",
+      "population": 2054246,
+      "latest_deaths": 287,
+      "baseline_avg_deaths": 275.72727272727275,
+      "pct_vs_baseline": 4.088361358391024,
+      "series": [
+        {
+          "week": 40,
+          "value": 261
+        },
+        {
+          "week": 41,
+          "value": 289
+        },
+        {
+          "week": 42,
+          "value": 300
+        },
+        {
+          "week": 43,
+          "value": 278
+        },
+        {
+          "week": 44,
+          "value": 252
+        },
+        {
+          "week": 45,
+          "value": 253
+        },
+        {
+          "week": 46,
+          "value": 279
+        },
+        {
+          "week": 47,
+          "value": 270
+        },
+        {
+          "week": 48,
+          "value": 279
+        },
+        {
+          "week": 49,
+          "value": 288
+        },
+        {
+          "week": 50,
+          "value": 284
+        },
+        {
+          "week": 51,
+          "value": 287
+        }
+      ],
+      "trend": {
+        "latest_value": 287,
+        "previous_value": 284,
+        "absolute_change": 3,
+        "percent_change": 1.1,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "de_los_lagos",
+      "name": "De Los Lagos",
+      "population": 921079,
+      "latest_deaths": 120,
+      "baseline_avg_deaths": 117.45454545454545,
+      "pct_vs_baseline": 2.1671826625387007,
+      "series": [
+        {
+          "week": 40,
+          "value": 124
+        },
+        {
+          "week": 41,
+          "value": 116
+        },
+        {
+          "week": 42,
+          "value": 114
+        },
+        {
+          "week": 43,
+          "value": 116
+        },
+        {
+          "week": 44,
+          "value": 125
+        },
+        {
+          "week": 45,
+          "value": 120
+        },
+        {
+          "week": 46,
+          "value": 101
+        },
+        {
+          "week": 47,
+          "value": 116
+        },
+        {
+          "week": 48,
+          "value": 123
+        },
+        {
+          "week": 49,
+          "value": 116
+        },
+        {
+          "week": 50,
+          "value": 121
+        },
+        {
+          "week": 51,
+          "value": 120
+        }
+      ],
+      "trend": {
+        "latest_value": 120,
+        "previous_value": 121,
+        "absolute_change": -1,
+        "percent_change": -0.8,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "de_atacama",
+      "name": "De Atacama",
+      "population": 321644,
+      "latest_deaths": 36,
+      "baseline_avg_deaths": 36.54545454545455,
+      "pct_vs_baseline": -1.4925373134328392,
+      "series": [
+        {
+          "week": 40,
+          "value": 36
+        },
+        {
+          "week": 41,
+          "value": 39
+        },
+        {
+          "week": 42,
+          "value": 37
+        },
+        {
+          "week": 43,
+          "value": 43
+        },
+        {
+          "week": 44,
+          "value": 39
+        },
+        {
+          "week": 45,
+          "value": 37
+        },
+        {
+          "week": 46,
+          "value": 23
+        },
+        {
+          "week": 47,
+          "value": 46
+        },
+        {
+          "week": 48,
+          "value": 42
+        },
+        {
+          "week": 49,
+          "value": 32
+        },
+        {
+          "week": 50,
+          "value": 28
+        },
+        {
+          "week": 51,
+          "value": 36
+        }
+      ],
+      "trend": {
+        "latest_value": 36,
+        "previous_value": 28,
+        "absolute_change": 8,
+        "percent_change": 28.6,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "metropolitana_de_santiago",
+      "name": "Metropolitana de Santiago",
+      "population": 8519527,
+      "latest_deaths": 845,
+      "baseline_avg_deaths": 860.7272727272727,
+      "pct_vs_baseline": -1.827207435572457,
+      "series": [
+        {
+          "week": 40,
+          "value": 891
+        },
+        {
+          "week": 41,
+          "value": 891
+        },
+        {
+          "week": 42,
+          "value": 782
+        },
+        {
+          "week": 43,
+          "value": 814
+        },
+        {
+          "week": 44,
+          "value": 889
+        },
+        {
+          "week": 45,
+          "value": 898
+        },
+        {
+          "week": 46,
+          "value": 771
+        },
+        {
+          "week": 47,
+          "value": 866
+        },
+        {
+          "week": 48,
+          "value": 879
+        },
+        {
+          "week": 49,
+          "value": 866
+        },
+        {
+          "week": 50,
+          "value": 921
+        },
+        {
+          "week": 51,
+          "value": 845
+        }
+      ],
+      "trend": {
+        "latest_value": 845,
+        "previous_value": 921,
+        "absolute_change": -76,
+        "percent_change": -8.3,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "de_coquimbo",
+      "name": "De Coquimbo",
+      "population": 899128,
+      "latest_deaths": 101,
+      "baseline_avg_deaths": 105.0909090909091,
+      "pct_vs_baseline": -3.892733564013843,
+      "series": [
+        {
+          "week": 40,
+          "value": 107
+        },
+        {
+          "week": 41,
+          "value": 105
+        },
+        {
+          "week": 42,
+          "value": 101
+        },
+        {
+          "week": 43,
+          "value": 86
+        },
+        {
+          "week": 44,
+          "value": 101
+        },
+        {
+          "week": 45,
+          "value": 91
+        },
+        {
+          "week": 46,
+          "value": 103
+        },
+        {
+          "week": 47,
+          "value": 116
+        },
+        {
+          "week": 48,
+          "value": 92
+        },
+        {
+          "week": 49,
+          "value": 121
+        },
+        {
+          "week": 50,
+          "value": 133
+        },
+        {
+          "week": 51,
+          "value": 101
+        }
+      ],
+      "trend": {
+        "latest_value": 101,
+        "previous_value": 133,
+        "absolute_change": -32,
+        "percent_change": -24.1,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "del_libertador_b_o_higgins",
+      "name": "Del Libertador B. O'Higgins",
+      "population": 1040655,
+      "latest_deaths": 114,
+      "baseline_avg_deaths": 127.0909090909091,
+      "pct_vs_baseline": -10.300429184549358,
+      "series": [
+        {
+          "week": 40,
+          "value": 127
+        },
+        {
+          "week": 41,
+          "value": 120
+        },
+        {
+          "week": 42,
+          "value": 105
+        },
+        {
+          "week": 43,
+          "value": 140
+        },
+        {
+          "week": 44,
+          "value": 118
+        },
+        {
+          "week": 45,
+          "value": 135
+        },
+        {
+          "week": 46,
+          "value": 129
+        },
+        {
+          "week": 47,
+          "value": 134
+        },
+        {
+          "week": 48,
+          "value": 131
+        },
+        {
+          "week": 49,
+          "value": 122
+        },
+        {
+          "week": 50,
+          "value": 137
+        },
+        {
+          "week": 51,
+          "value": 114
+        }
+      ],
+      "trend": {
+        "latest_value": 114,
+        "previous_value": 137,
+        "absolute_change": -23,
+        "percent_change": -16.8,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "del_biobio",
+      "name": "Del Bíobío",
+      "population": 1694602,
+      "latest_deaths": 202,
+      "baseline_avg_deaths": 227.9090909090909,
+      "pct_vs_baseline": -11.36816912644595,
+      "series": [
+        {
+          "week": 40,
+          "value": 246
+        },
+        {
+          "week": 41,
+          "value": 232
+        },
+        {
+          "week": 42,
+          "value": 224
+        },
+        {
+          "week": 43,
+          "value": 223
+        },
+        {
+          "week": 44,
+          "value": 222
+        },
+        {
+          "week": 45,
+          "value": 202
+        },
+        {
+          "week": 46,
+          "value": 200
+        },
+        {
+          "week": 47,
+          "value": 234
+        },
+        {
+          "week": 48,
+          "value": 245
+        },
+        {
+          "week": 49,
+          "value": 226
+        },
+        {
+          "week": 50,
+          "value": 253
+        },
+        {
+          "week": 51,
+          "value": 202
+        }
+      ],
+      "trend": {
+        "latest_value": 202,
+        "previous_value": 253,
+        "absolute_change": -51,
+        "percent_change": -20.2,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "de_los_rios",
+      "name": "De Los Ríos",
+      "population": 415720,
+      "latest_deaths": 49,
+      "baseline_avg_deaths": 57,
+      "pct_vs_baseline": -14.035087719298245,
+      "series": [
+        {
+          "week": 40,
+          "value": 59
+        },
+        {
+          "week": 41,
+          "value": 56
+        },
+        {
+          "week": 42,
+          "value": 72
+        },
+        {
+          "week": 43,
+          "value": 64
+        },
+        {
+          "week": 44,
+          "value": 46
+        },
+        {
+          "week": 45,
+          "value": 59
+        },
+        {
+          "week": 46,
+          "value": 60
+        },
+        {
+          "week": 47,
+          "value": 55
+        },
+        {
+          "week": 48,
+          "value": 47
+        },
+        {
+          "week": 49,
+          "value": 50
+        },
+        {
+          "week": 50,
+          "value": 59
+        },
+        {
+          "week": 51,
+          "value": 49
+        }
+      ],
+      "trend": {
+        "latest_value": 49,
+        "previous_value": 59,
+        "absolute_change": -10,
+        "percent_change": -16.9,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "del_maule",
+      "name": "Del Maule",
+      "population": 1189907,
+      "latest_deaths": 133,
+      "baseline_avg_deaths": 157.63636363636363,
+      "pct_vs_baseline": -15.628604382929637,
+      "series": [
+        {
+          "week": 40,
+          "value": 151
+        },
+        {
+          "week": 41,
+          "value": 178
+        },
+        {
+          "week": 42,
+          "value": 156
+        },
+        {
+          "week": 43,
+          "value": 156
+        },
+        {
+          "week": 44,
+          "value": 136
+        },
+        {
+          "week": 45,
+          "value": 164
+        },
+        {
+          "week": 46,
+          "value": 153
+        },
+        {
+          "week": 47,
+          "value": 149
+        },
+        {
+          "week": 48,
+          "value": 157
+        },
+        {
+          "week": 49,
+          "value": 172
+        },
+        {
+          "week": 50,
+          "value": 162
+        },
+        {
+          "week": 51,
+          "value": 133
+        }
+      ],
+      "trend": {
+        "latest_value": 133,
+        "previous_value": 162,
+        "absolute_change": -29,
+        "percent_change": -17.9,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "de_magallanes_y_de_la_antartica_chilena",
+      "name": "De Magallanes y de La Antártica Chilena",
+      "population": 185163,
+      "latest_deaths": 20,
+      "baseline_avg_deaths": 24,
+      "pct_vs_baseline": -16.666666666666664,
+      "series": [
+        {
+          "week": 40,
+          "value": 32
+        },
+        {
+          "week": 41,
+          "value": 21
+        },
+        {
+          "week": 42,
+          "value": 24
+        },
+        {
+          "week": 43,
+          "value": 20
+        },
+        {
+          "week": 44,
+          "value": 20
+        },
+        {
+          "week": 45,
+          "value": 31
+        },
+        {
+          "week": 46,
+          "value": 24
+        },
+        {
+          "week": 47,
+          "value": 23
+        },
+        {
+          "week": 48,
+          "value": 21
+        },
+        {
+          "week": 49,
+          "value": 14
+        },
+        {
+          "week": 50,
+          "value": 34
+        },
+        {
+          "week": 51,
+          "value": 20
+        }
+      ],
+      "trend": {
+        "latest_value": 20,
+        "previous_value": 34,
+        "absolute_change": -14,
+        "percent_change": -41.2,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "de_la_araucania",
+      "name": "De La Araucanía",
+      "population": 1039468,
+      "latest_deaths": 117,
+      "baseline_avg_deaths": 143.1818181818182,
+      "pct_vs_baseline": -18.28571428571429,
+      "series": [
+        {
+          "week": 40,
+          "value": 147
+        },
+        {
+          "week": 41,
+          "value": 140
+        },
+        {
+          "week": 42,
+          "value": 150
+        },
+        {
+          "week": 43,
+          "value": 129
+        },
+        {
+          "week": 44,
+          "value": 136
+        },
+        {
+          "week": 45,
+          "value": 131
+        },
+        {
+          "week": 46,
+          "value": 149
+        },
+        {
+          "week": 47,
+          "value": 163
+        },
+        {
+          "week": 48,
+          "value": 150
+        },
+        {
+          "week": 49,
+          "value": 135
+        },
+        {
+          "week": 50,
+          "value": 145
+        },
+        {
+          "week": 51,
+          "value": 117
+        }
+      ],
+      "trend": {
+        "latest_value": 117,
+        "previous_value": 145,
+        "absolute_change": -28,
+        "percent_change": -19.3,
+        "trend": "stable",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "de_antofagasta",
+      "name": "De Antofagasta",
+      "population": 725843,
+      "latest_deaths": 55,
+      "baseline_avg_deaths": 73.45454545454545,
+      "pct_vs_baseline": -25.123762376237625,
+      "series": [
+        {
+          "week": 40,
+          "value": 72
+        },
+        {
+          "week": 41,
+          "value": 56
+        },
+        {
+          "week": 42,
+          "value": 72
+        },
+        {
+          "week": 43,
+          "value": 63
+        },
+        {
+          "week": 44,
+          "value": 80
+        },
+        {
+          "week": 45,
+          "value": 77
+        },
+        {
+          "week": 46,
+          "value": 86
+        },
+        {
+          "week": 47,
+          "value": 56
+        },
+        {
+          "week": 48,
+          "value": 98
+        },
+        {
+          "week": 49,
+          "value": 61
+        },
+        {
+          "week": 50,
+          "value": 87
+        },
+        {
+          "week": 51,
+          "value": 55
+        }
+      ],
+      "trend": {
+        "latest_value": 55,
+        "previous_value": 87,
+        "absolute_change": -32,
+        "percent_change": -36.8,
+        "trend": "falling",
+        "window_size": 4
+      }
+    },
+    {
+      "id": "de_nuble",
+      "name": "De Ñuble",
+      "population": 525925,
+      "latest_deaths": 58,
+      "baseline_avg_deaths": 82.54545454545455,
+      "pct_vs_baseline": -29.735682819383264,
+      "series": [
+        {
+          "week": 40,
+          "value": 97
+        },
+        {
+          "week": 41,
+          "value": 78
+        },
+        {
+          "week": 42,
+          "value": 65
+        },
+        {
+          "week": 43,
+          "value": 84
+        },
+        {
+          "week": 44,
+          "value": 82
+        },
+        {
+          "week": 45,
+          "value": 68
+        },
+        {
+          "week": 46,
+          "value": 76
+        },
+        {
+          "week": 47,
+          "value": 95
+        },
+        {
+          "week": 48,
+          "value": 78
+        },
+        {
+          "week": 49,
+          "value": 91
+        },
+        {
+          "week": 50,
+          "value": 94
+        },
+        {
+          "week": 51,
+          "value": 58
+        }
+      ],
+      "trend": {
+        "latest_value": 58,
+        "previous_value": 94,
+        "absolute_change": -36,
+        "percent_change": -38.3,
+        "trend": "stable",
+        "window_size": 4
+      }
+    }
+  ]
 }
