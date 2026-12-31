@@ -6,8 +6,16 @@
     <atom:link href="https://hiyata.github.io/outbreak-watch/feed.xml" rel="self" type="application/rss+xml" />
     <description>New and updated WHO Disease Outbreak News reports, aggregated by Outbreak Watch. Updated daily.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:24:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:35:47 GMT</lastBuildDate>
     <generator>outbreak-watch scripts/build-rss.mjs</generator>
+    <item>
+      <title>Middle East respiratory syndrome (MERS) - China</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639</link>
+      <guid isPermaLink="false">edd47d59-b1f2-44c4-871a-fc32463369b2</guid>
+      <pubDate>Thu, 31 Dec 2026 03:55:35 GMT</pubDate>
+      <category>Middle East respiratory syndrome coronavirus</category>
+      <description>China — Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and exposure information on the three laboratory-confirmed cases of Middle East respiratory…</description>
+    </item>
     <item>
       <title>Middle East respiratory syndrome (MERS) - China</title>
       <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638</link>
@@ -479,14 +487,6 @@
       <pubDate>Fri, 29 Aug 2025 09:00:18 GMT</pubDate>
       <category>Cholera – Multi-country with a focus on countries experiencing current surges</category>
       <description>Multi-country / global — The global cholera situation continues to deteriorate, driven by conflict and poverty, posing a significant public health challenge across multiple WHO regions. Between 1 January and 17 August 2025, a total of 409 222 cholera/Acute Watery Diarrhoea (AWD) cases and 4738 deaths were reported globally, from 31 countries,…</description>
-    </item>
-    <item>
-      <title>Circulating vaccine-derived poliovirus type 1- Israel</title>
-      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON578</link>
-      <guid isPermaLink="false">c5801d5f-89ef-4a9e-ae02-10076f2ca6a6</guid>
-      <pubDate>Wed, 20 Aug 2025 16:36:57 GMT</pubDate>
-      <category>Circulating vaccine-derived poliovirus type 1</category>
-      <description>Israel — On 4 August 2025, Israel notified WHO of a circulating vaccine-derived poliovirus type 1 (cVDPV1) outbreak. Between February and July 2025, nine genetically linked virus isolates were found in environmental samples from seven sites, mainly in Jerusalem and the Central Region. No human cases of paralytic polio have…</description>
     </item>
   </channel>
 </rss>

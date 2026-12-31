@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:21:52.559Z",
+  "generated_at": "2026-12-31T14:34:39.889Z",
   "sources": [
     "WHO"
   ],
@@ -10,8 +10,8 @@
       "id": "2026-E000483",
       "disease": "Middle East respiratory syndrome coronavirus",
       "first_seen": "2026-12-19T16:24:00Z",
-      "latest_update": "2026-12-20T16:32:44Z",
-      "update_count": 1,
+      "latest_update": "2026-12-31T03:55:35Z",
+      "update_count": 2,
       "countries": [
         {
           "id": "156",
@@ -22,6 +22,14 @@
       "latest_counts": null,
       "trend": null,
       "updates": [
+        {
+          "id": "edd47d59-b1f2-44c4-871a-fc32463369b2",
+          "title": "Middle East respiratory syndrome (MERS) - China",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639",
+          "date": "2026-12-31T03:55:35Z",
+          "summary": "Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and exposure information on the three laboratory-confirmed cases of Middle East respiratory…",
+          "counts": null
+        },
         {
           "id": "ca01e5f1-d398-4d6a-b72f-980920df36b4",
           "title": "Middle East respiratory syndrome (MERS) - China",
@@ -8284,15 +8292,11 @@
       "disease": "Measles",
       "first_seen": "2019-01-01T19:00:00Z",
       "latest_update": "2021-04-30T11:18:28Z",
-      "update_count": 4,
+      "update_count": 3,
       "countries": [
         {
           "id": "788",
           "name": "Tunisia"
-        },
-        {
-          "id": "450",
-          "name": "Madagascar"
         }
       ],
       "is_global": false,
@@ -8329,14 +8333,6 @@
           "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON140",
           "date": "2019-05-06T00:00:00Z",
           "summary": "In the first two months of 2019, 34 300 measles cases have been reported in 42 countries of the WHO European Region, including 13 measles-related deaths in three countries (Albania, Romania and Ukraine).",
-          "counts": null
-        },
-        {
-          "id": "d0d5a590-8eb6-461f-9ed6-672d0dab277e",
-          "title": "Measles – Madagascar",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/17-january-2019-measles-madagascar-en",
-          "date": "2019-01-17T00:00:00Z",
-          "summary": "WHO is supporting the Ministry of Public Health of Madagascar to respond to an unusually large measles outbreak. Madagascar last experienced measles outbreaks in 2003 and 2004, with reported number of cases at 62 233 and 35 558, respectively. Since then, the number of reported cases had sharply declined until the…",
           "counts": null
         }
       ]
