@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:35:06.425Z",
+  "generated_at": "2027-01-01T15:02:59.384Z",
   "source": "UKHSA data dashboard (England regions)",
   "recency_window_days": 90,
   "history_points": 12,
@@ -8,69 +8,69 @@
     {
       "topic": "COVID-19",
       "metric": "COVID-19_cases_casesByDay",
-      "latest_date": "2026-12-22",
+      "latest_date": "2026-12-30",
       "regions": [
         {
           "id": "east_midlands",
           "name": "East Midlands",
-          "latest_value": 7,
-          "latest_date": "2026-12-22",
+          "latest_value": 4,
+          "latest_date": "2026-12-30",
           "value_4_weeks_ago": null,
           "series": [
-            {
-              "date": "2026-12-11",
-              "value": 35
-            },
-            {
-              "date": "2026-12-12",
-              "value": 22
-            },
-            {
-              "date": "2026-12-13",
-              "value": 25
-            },
-            {
-              "date": "2026-12-14",
-              "value": 31
-            },
-            {
-              "date": "2026-12-15",
-              "value": 33
-            },
-            {
-              "date": "2026-12-16",
-              "value": 37
-            },
-            {
-              "date": "2026-12-17",
-              "value": 40
-            },
-            {
-              "date": "2026-12-18",
-              "value": 30
-            },
             {
               "date": "2026-12-19",
               "value": 27
             },
             {
               "date": "2026-12-20",
-              "value": 22
+              "value": 24
             },
             {
               "date": "2026-12-21",
-              "value": 20
+              "value": 33
             },
             {
               "date": "2026-12-22",
-              "value": 7
+              "value": 30
+            },
+            {
+              "date": "2026-12-23",
+              "value": 32
+            },
+            {
+              "date": "2026-12-24",
+              "value": 24
+            },
+            {
+              "date": "2026-12-25",
+              "value": 33
+            },
+            {
+              "date": "2026-12-26",
+              "value": 30
+            },
+            {
+              "date": "2026-12-27",
+              "value": 25
+            },
+            {
+              "date": "2026-12-28",
+              "value": 33
+            },
+            {
+              "date": "2026-12-29",
+              "value": 14
+            },
+            {
+              "date": "2026-12-30",
+              "value": 4
             }
           ],
           "trend": {
-            "latest_value": 7,
-            "previous_value": 20,
-            "absolute_change": -13,
-            "percent_change": -65,
+            "latest_value": 4,
+            "previous_value": 14,
+            "absolute_change": -10,
+            "percent_change": -71.4,
             "trend": "falling",
             "window_size": 4
           }
@@ -79,62 +79,62 @@
           "id": "east_of_england",
           "name": "East of England",
           "latest_value": 0,
-          "latest_date": "2026-12-22",
+          "latest_date": "2026-12-30",
           "value_4_weeks_ago": null,
           "series": [
             {
-              "date": "2026-12-11",
-              "value": 45
-            },
-            {
-              "date": "2026-12-12",
-              "value": 28
-            },
-            {
-              "date": "2026-12-13",
-              "value": 24
-            },
-            {
-              "date": "2026-12-14",
-              "value": 31
-            },
-            {
-              "date": "2026-12-15",
-              "value": 44
-            },
-            {
-              "date": "2026-12-16",
-              "value": 41
-            },
-            {
-              "date": "2026-12-17",
-              "value": 36
-            },
-            {
-              "date": "2026-12-18",
-              "value": 25
-            },
-            {
               "date": "2026-12-19",
-              "value": 27
+              "value": 30
             },
             {
               "date": "2026-12-20",
-              "value": 24
+              "value": 26
             },
             {
               "date": "2026-12-21",
-              "value": 12
+              "value": 28
             },
             {
               "date": "2026-12-22",
+              "value": 35
+            },
+            {
+              "date": "2026-12-23",
+              "value": 37
+            },
+            {
+              "date": "2026-12-24",
+              "value": 29
+            },
+            {
+              "date": "2026-12-25",
+              "value": 18
+            },
+            {
+              "date": "2026-12-26",
+              "value": 29
+            },
+            {
+              "date": "2026-12-27",
+              "value": 25
+            },
+            {
+              "date": "2026-12-28",
+              "value": 39
+            },
+            {
+              "date": "2026-12-29",
+              "value": 21
+            },
+            {
+              "date": "2026-12-30",
               "value": 0
             }
           ],
           "trend": {
             "latest_value": 0,
-            "previous_value": 12,
-            "absolute_change": -12,
+            "previous_value": 21,
+            "absolute_change": -21,
             "percent_change": -100,
             "trend": "falling",
             "window_size": 4
@@ -143,64 +143,64 @@
         {
           "id": "london",
           "name": "London",
-          "latest_value": 0,
-          "latest_date": "2026-12-22",
+          "latest_value": 2,
+          "latest_date": "2026-12-30",
           "value_4_weeks_ago": null,
           "series": [
-            {
-              "date": "2026-12-11",
-              "value": 22
-            },
-            {
-              "date": "2026-12-12",
-              "value": 16
-            },
-            {
-              "date": "2026-12-13",
-              "value": 21
-            },
-            {
-              "date": "2026-12-14",
-              "value": 31
-            },
-            {
-              "date": "2026-12-15",
-              "value": 24
-            },
-            {
-              "date": "2026-12-16",
-              "value": 33
-            },
-            {
-              "date": "2026-12-17",
-              "value": 27
-            },
-            {
-              "date": "2026-12-18",
-              "value": 27
-            },
             {
               "date": "2026-12-19",
               "value": 9
             },
             {
               "date": "2026-12-20",
-              "value": 21
+              "value": 24
             },
             {
               "date": "2026-12-21",
-              "value": 16
+              "value": 30
             },
             {
               "date": "2026-12-22",
-              "value": 0
+              "value": 29
+            },
+            {
+              "date": "2026-12-23",
+              "value": 26
+            },
+            {
+              "date": "2026-12-24",
+              "value": 22
+            },
+            {
+              "date": "2026-12-25",
+              "value": 12
+            },
+            {
+              "date": "2026-12-26",
+              "value": 22
+            },
+            {
+              "date": "2026-12-27",
+              "value": 25
+            },
+            {
+              "date": "2026-12-28",
+              "value": 13
+            },
+            {
+              "date": "2026-12-29",
+              "value": 9
+            },
+            {
+              "date": "2026-12-30",
+              "value": 2
             }
           ],
           "trend": {
-            "latest_value": 0,
-            "previous_value": 16,
-            "absolute_change": -16,
-            "percent_change": -100,
+            "latest_value": 2,
+            "previous_value": 9,
+            "absolute_change": -7,
+            "percent_change": -77.8,
             "trend": "falling",
             "window_size": 4
           }
@@ -208,64 +208,64 @@
         {
           "id": "north_east",
           "name": "North East",
-          "latest_value": 2,
-          "latest_date": "2026-12-22",
+          "latest_value": 3,
+          "latest_date": "2026-12-30",
           "value_4_weeks_ago": null,
           "series": [
             {
-              "date": "2026-12-11",
-              "value": 34
-            },
-            {
-              "date": "2026-12-12",
-              "value": 26
-            },
-            {
-              "date": "2026-12-13",
-              "value": 22
-            },
-            {
-              "date": "2026-12-14",
-              "value": 25
-            },
-            {
-              "date": "2026-12-15",
-              "value": 37
-            },
-            {
-              "date": "2026-12-16",
-              "value": 30
-            },
-            {
-              "date": "2026-12-17",
-              "value": 25
-            },
-            {
-              "date": "2026-12-18",
-              "value": 19
-            },
-            {
               "date": "2026-12-19",
-              "value": 22
+              "value": 25
             },
             {
               "date": "2026-12-20",
-              "value": 23
+              "value": 26
             },
             {
               "date": "2026-12-21",
-              "value": 15
+              "value": 32
             },
             {
               "date": "2026-12-22",
-              "value": 2
+              "value": 23
+            },
+            {
+              "date": "2026-12-23",
+              "value": 18
+            },
+            {
+              "date": "2026-12-24",
+              "value": 24
+            },
+            {
+              "date": "2026-12-25",
+              "value": 13
+            },
+            {
+              "date": "2026-12-26",
+              "value": 21
+            },
+            {
+              "date": "2026-12-27",
+              "value": 24
+            },
+            {
+              "date": "2026-12-28",
+              "value": 26
+            },
+            {
+              "date": "2026-12-29",
+              "value": 20
+            },
+            {
+              "date": "2026-12-30",
+              "value": 3
             }
           ],
           "trend": {
-            "latest_value": 2,
-            "previous_value": 15,
-            "absolute_change": -13,
-            "percent_change": -86.7,
+            "latest_value": 3,
+            "previous_value": 20,
+            "absolute_change": -17,
+            "percent_change": -85,
             "trend": "falling",
             "window_size": 4
           }
@@ -273,64 +273,64 @@
         {
           "id": "north_west",
           "name": "North West",
-          "latest_value": 10,
-          "latest_date": "2026-12-22",
+          "latest_value": 16,
+          "latest_date": "2026-12-30",
           "value_4_weeks_ago": null,
           "series": [
             {
-              "date": "2026-12-11",
-              "value": 59
-            },
-            {
-              "date": "2026-12-12",
-              "value": 43
-            },
-            {
-              "date": "2026-12-13",
+              "date": "2026-12-19",
               "value": 50
             },
             {
-              "date": "2026-12-14",
-              "value": 84
-            },
-            {
-              "date": "2026-12-15",
-              "value": 72
-            },
-            {
-              "date": "2026-12-16",
-              "value": 68
-            },
-            {
-              "date": "2026-12-17",
-              "value": 81
-            },
-            {
-              "date": "2026-12-18",
-              "value": 61
-            },
-            {
-              "date": "2026-12-19",
-              "value": 49
-            },
-            {
               "date": "2026-12-20",
-              "value": 43
+              "value": 45
             },
             {
               "date": "2026-12-21",
-              "value": 56
+              "value": 75
             },
             {
               "date": "2026-12-22",
-              "value": 10
+              "value": 68
+            },
+            {
+              "date": "2026-12-23",
+              "value": 41
+            },
+            {
+              "date": "2026-12-24",
+              "value": 57
+            },
+            {
+              "date": "2026-12-25",
+              "value": 50
+            },
+            {
+              "date": "2026-12-26",
+              "value": 48
+            },
+            {
+              "date": "2026-12-27",
+              "value": 44
+            },
+            {
+              "date": "2026-12-28",
+              "value": 51
+            },
+            {
+              "date": "2026-12-29",
+              "value": 46
+            },
+            {
+              "date": "2026-12-30",
+              "value": 16
             }
           ],
           "trend": {
-            "latest_value": 10,
-            "previous_value": 56,
-            "absolute_change": -46,
-            "percent_change": -82.1,
+            "latest_value": 16,
+            "previous_value": 46,
+            "absolute_change": -30,
+            "percent_change": -65.2,
             "trend": "falling",
             "window_size": 4
           }
@@ -338,64 +338,64 @@
         {
           "id": "south_east",
           "name": "South East",
-          "latest_value": 5,
-          "latest_date": "2026-12-22",
+          "latest_value": 3,
+          "latest_date": "2026-12-30",
           "value_4_weeks_ago": null,
           "series": [
-            {
-              "date": "2026-12-11",
-              "value": 34
-            },
-            {
-              "date": "2026-12-12",
-              "value": 30
-            },
-            {
-              "date": "2026-12-13",
-              "value": 35
-            },
-            {
-              "date": "2026-12-14",
-              "value": 38
-            },
-            {
-              "date": "2026-12-15",
-              "value": 35
-            },
-            {
-              "date": "2026-12-16",
-              "value": 42
-            },
-            {
-              "date": "2026-12-17",
-              "value": 36
-            },
-            {
-              "date": "2026-12-18",
-              "value": 37
-            },
             {
               "date": "2026-12-19",
               "value": 32
             },
             {
               "date": "2026-12-20",
-              "value": 24
+              "value": 25
             },
             {
               "date": "2026-12-21",
-              "value": 31
+              "value": 40
             },
             {
               "date": "2026-12-22",
-              "value": 5
+              "value": 37
+            },
+            {
+              "date": "2026-12-23",
+              "value": 38
+            },
+            {
+              "date": "2026-12-24",
+              "value": 37
+            },
+            {
+              "date": "2026-12-25",
+              "value": 33
+            },
+            {
+              "date": "2026-12-26",
+              "value": 30
+            },
+            {
+              "date": "2026-12-27",
+              "value": 38
+            },
+            {
+              "date": "2026-12-28",
+              "value": 35
+            },
+            {
+              "date": "2026-12-29",
+              "value": 38
+            },
+            {
+              "date": "2026-12-30",
+              "value": 3
             }
           ],
           "trend": {
-            "latest_value": 5,
-            "previous_value": 31,
-            "absolute_change": -26,
-            "percent_change": -83.9,
+            "latest_value": 3,
+            "previous_value": 38,
+            "absolute_change": -35,
+            "percent_change": -92.1,
             "trend": "falling",
             "window_size": 4
           }
@@ -403,64 +403,64 @@
         {
           "id": "south_west",
           "name": "South West",
-          "latest_value": 9,
-          "latest_date": "2026-12-22",
+          "latest_value": 8,
+          "latest_date": "2026-12-30",
           "value_4_weeks_ago": null,
           "series": [
             {
-              "date": "2026-12-11",
-              "value": 51
-            },
-            {
-              "date": "2026-12-12",
-              "value": 35
-            },
-            {
-              "date": "2026-12-13",
-              "value": 50
-            },
-            {
-              "date": "2026-12-14",
-              "value": 66
-            },
-            {
-              "date": "2026-12-15",
-              "value": 39
-            },
-            {
-              "date": "2026-12-16",
-              "value": 68
-            },
-            {
-              "date": "2026-12-17",
-              "value": 47
-            },
-            {
-              "date": "2026-12-18",
-              "value": 45
-            },
-            {
               "date": "2026-12-19",
-              "value": 32
+              "value": 33
             },
             {
               "date": "2026-12-20",
-              "value": 34
+              "value": 35
             },
             {
               "date": "2026-12-21",
-              "value": 25
+              "value": 37
             },
             {
               "date": "2026-12-22",
-              "value": 9
+              "value": 51
+            },
+            {
+              "date": "2026-12-23",
+              "value": 43
+            },
+            {
+              "date": "2026-12-24",
+              "value": 36
+            },
+            {
+              "date": "2026-12-25",
+              "value": 20
+            },
+            {
+              "date": "2026-12-26",
+              "value": 31
+            },
+            {
+              "date": "2026-12-27",
+              "value": 36
+            },
+            {
+              "date": "2026-12-28",
+              "value": 32
+            },
+            {
+              "date": "2026-12-29",
+              "value": 46
+            },
+            {
+              "date": "2026-12-30",
+              "value": 8
             }
           ],
           "trend": {
-            "latest_value": 9,
-            "previous_value": 25,
-            "absolute_change": -16,
-            "percent_change": -64,
+            "latest_value": 8,
+            "previous_value": 46,
+            "absolute_change": -38,
+            "percent_change": -82.6,
             "trend": "falling",
             "window_size": 4
           }
@@ -469,63 +469,63 @@
           "id": "west_midlands",
           "name": "West Midlands",
           "latest_value": 11,
-          "latest_date": "2026-12-22",
+          "latest_date": "2026-12-30",
           "value_4_weeks_ago": null,
           "series": [
-            {
-              "date": "2026-12-11",
-              "value": 56
-            },
-            {
-              "date": "2026-12-12",
-              "value": 30
-            },
-            {
-              "date": "2026-12-13",
-              "value": 34
-            },
-            {
-              "date": "2026-12-14",
-              "value": 51
-            },
-            {
-              "date": "2026-12-15",
-              "value": 40
-            },
-            {
-              "date": "2026-12-16",
-              "value": 41
-            },
-            {
-              "date": "2026-12-17",
-              "value": 45
-            },
-            {
-              "date": "2026-12-18",
-              "value": 36
-            },
             {
               "date": "2026-12-19",
               "value": 26
             },
             {
               "date": "2026-12-20",
-              "value": 23
+              "value": 24
             },
             {
               "date": "2026-12-21",
-              "value": 26
+              "value": 37
             },
             {
               "date": "2026-12-22",
+              "value": 45
+            },
+            {
+              "date": "2026-12-23",
+              "value": 31
+            },
+            {
+              "date": "2026-12-24",
+              "value": 39
+            },
+            {
+              "date": "2026-12-25",
+              "value": 27
+            },
+            {
+              "date": "2026-12-26",
+              "value": 33
+            },
+            {
+              "date": "2026-12-27",
+              "value": 31
+            },
+            {
+              "date": "2026-12-28",
+              "value": 39
+            },
+            {
+              "date": "2026-12-29",
+              "value": 43
+            },
+            {
+              "date": "2026-12-30",
               "value": 11
             }
           ],
           "trend": {
             "latest_value": 11,
-            "previous_value": 26,
-            "absolute_change": -15,
-            "percent_change": -57.7,
+            "previous_value": 43,
+            "absolute_change": -32,
+            "percent_change": -74.4,
             "trend": "falling",
             "window_size": 4
           }
@@ -534,44 +534,12 @@
           "id": "yorkshire_and_humber",
           "name": "Yorkshire and Humber",
           "latest_value": 5,
-          "latest_date": "2026-12-22",
+          "latest_date": "2026-12-30",
           "value_4_weeks_ago": null,
           "series": [
             {
-              "date": "2026-12-11",
-              "value": 38
-            },
-            {
-              "date": "2026-12-12",
-              "value": 37
-            },
-            {
-              "date": "2026-12-13",
-              "value": 29
-            },
-            {
-              "date": "2026-12-14",
-              "value": 36
-            },
-            {
-              "date": "2026-12-15",
-              "value": 48
-            },
-            {
-              "date": "2026-12-16",
-              "value": 45
-            },
-            {
-              "date": "2026-12-17",
-              "value": 35
-            },
-            {
-              "date": "2026-12-18",
-              "value": 40
-            },
-            {
               "date": "2026-12-19",
-              "value": 30
+              "value": 31
             },
             {
               "date": "2026-12-20",
@@ -579,18 +547,50 @@
             },
             {
               "date": "2026-12-21",
-              "value": 20
+              "value": 29
             },
             {
               "date": "2026-12-22",
+              "value": 37
+            },
+            {
+              "date": "2026-12-23",
+              "value": 27
+            },
+            {
+              "date": "2026-12-24",
+              "value": 32
+            },
+            {
+              "date": "2026-12-25",
+              "value": 18
+            },
+            {
+              "date": "2026-12-26",
+              "value": 27
+            },
+            {
+              "date": "2026-12-27",
+              "value": 31
+            },
+            {
+              "date": "2026-12-28",
+              "value": 21
+            },
+            {
+              "date": "2026-12-29",
+              "value": 33
+            },
+            {
+              "date": "2026-12-30",
               "value": 5
             }
           ],
           "trend": {
             "latest_value": 5,
-            "previous_value": 20,
-            "absolute_change": -15,
-            "percent_change": -75,
+            "previous_value": 33,
+            "absolute_change": -28,
+            "percent_change": -84.8,
             "trend": "falling",
             "window_size": 4
           }
@@ -4744,43 +4744,15 @@
     {
       "topic": "Scarlet-fever",
       "metric": "scarlet-fever_syndromic_GPInHours_baselineRateByDay",
-      "latest_date": "2026-12-21",
+      "latest_date": "2026-12-28",
       "regions": [
         {
           "id": "east_midlands",
           "name": "East Midlands",
-          "latest_value": 0.23,
-          "latest_date": "2026-12-21",
+          "latest_value": 0.21,
+          "latest_date": "2026-12-28",
           "value_4_weeks_ago": null,
           "series": [
-            {
-              "date": "2026-12-10",
-              "value": 0.22
-            },
-            {
-              "date": "2026-12-11",
-              "value": 0.22
-            },
-            {
-              "date": "2026-12-12",
-              "value": 0.22
-            },
-            {
-              "date": "2026-12-13",
-              "value": 0.22
-            },
-            {
-              "date": "2026-12-14",
-              "value": 0.23
-            },
-            {
-              "date": "2026-12-15",
-              "value": 0.23
-            },
-            {
-              "date": "2026-12-16",
-              "value": 0.23
-            },
             {
               "date": "2026-12-17",
               "value": 0.23
@@ -4800,13 +4772,41 @@
             {
               "date": "2026-12-21",
               "value": 0.23
+            },
+            {
+              "date": "2026-12-22",
+              "value": 0.24
+            },
+            {
+              "date": "2026-12-23",
+              "value": 0.24
+            },
+            {
+              "date": "2026-12-24",
+              "value": 0.24
+            },
+            {
+              "date": "2026-12-25",
+              "value": 0.24
+            },
+            {
+              "date": "2026-12-26",
+              "value": 0.23
+            },
+            {
+              "date": "2026-12-27",
+              "value": 0.23
+            },
+            {
+              "date": "2026-12-28",
+              "value": 0.21
             }
           ],
           "trend": {
-            "latest_value": 0.23,
+            "latest_value": 0.21,
             "previous_value": 0.23,
-            "absolute_change": 0,
-            "percent_change": 0,
+            "absolute_change": -0.02,
+            "percent_change": -8.7,
             "trend": "stable",
             "window_size": 4
           }
@@ -4814,38 +4814,10 @@
         {
           "id": "east_of_england",
           "name": "East of England",
-          "latest_value": 0.24,
-          "latest_date": "2026-12-21",
+          "latest_value": 0.22,
+          "latest_date": "2026-12-28",
           "value_4_weeks_ago": null,
           "series": [
-            {
-              "date": "2026-12-10",
-              "value": 0.23
-            },
-            {
-              "date": "2026-12-11",
-              "value": 0.23
-            },
-            {
-              "date": "2026-12-12",
-              "value": 0.23
-            },
-            {
-              "date": "2026-12-13",
-              "value": 0.24
-            },
-            {
-              "date": "2026-12-14",
-              "value": 0.24
-            },
-            {
-              "date": "2026-12-15",
-              "value": 0.24
-            },
-            {
-              "date": "2026-12-16",
-              "value": 0.24
-            },
             {
               "date": "2026-12-17",
               "value": 0.24
@@ -4865,13 +4837,41 @@
             {
               "date": "2026-12-21",
               "value": 0.24
+            },
+            {
+              "date": "2026-12-22",
+              "value": 0.25
+            },
+            {
+              "date": "2026-12-23",
+              "value": 0.25
+            },
+            {
+              "date": "2026-12-24",
+              "value": 0.25
+            },
+            {
+              "date": "2026-12-25",
+              "value": 0.25
+            },
+            {
+              "date": "2026-12-26",
+              "value": 0.24
+            },
+            {
+              "date": "2026-12-27",
+              "value": 0.24
+            },
+            {
+              "date": "2026-12-28",
+              "value": 0.22
             }
           ],
           "trend": {
-            "latest_value": 0.24,
+            "latest_value": 0.22,
             "previous_value": 0.24,
-            "absolute_change": 0,
-            "percent_change": 0,
+            "absolute_change": -0.02,
+            "percent_change": -8.3,
             "trend": "stable",
             "window_size": 4
           }
@@ -4879,38 +4879,10 @@
         {
           "id": "london",
           "name": "London",
-          "latest_value": 0.29,
-          "latest_date": "2026-12-21",
+          "latest_value": 0.27,
+          "latest_date": "2026-12-28",
           "value_4_weeks_ago": null,
           "series": [
-            {
-              "date": "2026-12-10",
-              "value": 0.26
-            },
-            {
-              "date": "2026-12-11",
-              "value": 0.27
-            },
-            {
-              "date": "2026-12-12",
-              "value": 0.27
-            },
-            {
-              "date": "2026-12-13",
-              "value": 0.27
-            },
-            {
-              "date": "2026-12-14",
-              "value": 0.27
-            },
-            {
-              "date": "2026-12-15",
-              "value": 0.28
-            },
-            {
-              "date": "2026-12-16",
-              "value": 0.28
-            },
             {
               "date": "2026-12-17",
               "value": 0.28
@@ -4929,14 +4901,42 @@
             },
             {
               "date": "2026-12-21",
+              "value": 0.28
+            },
+            {
+              "date": "2026-12-22",
               "value": 0.29
+            },
+            {
+              "date": "2026-12-23",
+              "value": 0.29
+            },
+            {
+              "date": "2026-12-24",
+              "value": 0.29
+            },
+            {
+              "date": "2026-12-25",
+              "value": 0.29
+            },
+            {
+              "date": "2026-12-26",
+              "value": 0.28
+            },
+            {
+              "date": "2026-12-27",
+              "value": 0.28
+            },
+            {
+              "date": "2026-12-28",
+              "value": 0.27
             }
           ],
           "trend": {
-            "latest_value": 0.29,
+            "latest_value": 0.27,
             "previous_value": 0.28,
-            "absolute_change": 0.01,
-            "percent_change": 3.6,
+            "absolute_change": -0.01,
+            "percent_change": -3.6,
             "trend": "stable",
             "window_size": 4
           }
@@ -4944,64 +4944,64 @@
         {
           "id": "north_east",
           "name": "North East",
-          "latest_value": 0.32,
-          "latest_date": "2026-12-21",
+          "latest_value": 0.3,
+          "latest_date": "2026-12-28",
           "value_4_weeks_ago": null,
           "series": [
-            {
-              "date": "2026-12-10",
-              "value": 0.27
-            },
-            {
-              "date": "2026-12-11",
-              "value": 0.27
-            },
-            {
-              "date": "2026-12-12",
-              "value": 0.28
-            },
-            {
-              "date": "2026-12-13",
-              "value": 0.28
-            },
-            {
-              "date": "2026-12-14",
-              "value": 0.28
-            },
-            {
-              "date": "2026-12-15",
-              "value": 0.28
-            },
-            {
-              "date": "2026-12-16",
-              "value": 0.28
-            },
             {
               "date": "2026-12-17",
               "value": 0.28
             },
             {
               "date": "2026-12-18",
-              "value": 0.29
+              "value": 0.28
             },
             {
               "date": "2026-12-19",
-              "value": 0.3
+              "value": 0.28
             },
             {
               "date": "2026-12-20",
-              "value": 0.31
+              "value": 0.28
             },
             {
               "date": "2026-12-21",
-              "value": 0.32
+              "value": 0.29
+            },
+            {
+              "date": "2026-12-22",
+              "value": 0.29
+            },
+            {
+              "date": "2026-12-23",
+              "value": 0.29
+            },
+            {
+              "date": "2026-12-24",
+              "value": 0.29
+            },
+            {
+              "date": "2026-12-25",
+              "value": 0.29
+            },
+            {
+              "date": "2026-12-26",
+              "value": 0.29
+            },
+            {
+              "date": "2026-12-27",
+              "value": 0.31
+            },
+            {
+              "date": "2026-12-28",
+              "value": 0.3
             }
           ],
           "trend": {
-            "latest_value": 0.32,
+            "latest_value": 0.3,
             "previous_value": 0.31,
-            "absolute_change": 0.01,
-            "percent_change": 3.2,
+            "absolute_change": -0.01,
+            "percent_change": -3.2,
             "trend": "stable",
             "window_size": 4
           }
@@ -5009,38 +5009,10 @@
         {
           "id": "north_west",
           "name": "North West",
-          "latest_value": 0.45,
-          "latest_date": "2026-12-21",
+          "latest_value": 0.43,
+          "latest_date": "2026-12-28",
           "value_4_weeks_ago": null,
           "series": [
-            {
-              "date": "2026-12-10",
-              "value": 0.42
-            },
-            {
-              "date": "2026-12-11",
-              "value": 0.43
-            },
-            {
-              "date": "2026-12-12",
-              "value": 0.43
-            },
-            {
-              "date": "2026-12-13",
-              "value": 0.43
-            },
-            {
-              "date": "2026-12-14",
-              "value": 0.44
-            },
-            {
-              "date": "2026-12-15",
-              "value": 0.44
-            },
-            {
-              "date": "2026-12-16",
-              "value": 0.44
-            },
             {
               "date": "2026-12-17",
               "value": 0.44
@@ -5051,7 +5023,7 @@
             },
             {
               "date": "2026-12-19",
-              "value": 0.45
+              "value": 0.44
             },
             {
               "date": "2026-12-20",
@@ -5060,13 +5032,41 @@
             {
               "date": "2026-12-21",
               "value": 0.45
+            },
+            {
+              "date": "2026-12-22",
+              "value": 0.46
+            },
+            {
+              "date": "2026-12-23",
+              "value": 0.46
+            },
+            {
+              "date": "2026-12-24",
+              "value": 0.46
+            },
+            {
+              "date": "2026-12-25",
+              "value": 0.46
+            },
+            {
+              "date": "2026-12-26",
+              "value": 0.44
+            },
+            {
+              "date": "2026-12-27",
+              "value": 0.44
+            },
+            {
+              "date": "2026-12-28",
+              "value": 0.43
             }
           ],
           "trend": {
-            "latest_value": 0.45,
-            "previous_value": 0.45,
-            "absolute_change": 0,
-            "percent_change": 0,
+            "latest_value": 0.43,
+            "previous_value": 0.44,
+            "absolute_change": -0.01,
+            "percent_change": -2.3,
             "trend": "stable",
             "window_size": 4
           }
@@ -5074,38 +5074,10 @@
         {
           "id": "south_east",
           "name": "South East",
-          "latest_value": 0.4,
-          "latest_date": "2026-12-21",
+          "latest_value": 0.38,
+          "latest_date": "2026-12-28",
           "value_4_weeks_ago": null,
           "series": [
-            {
-              "date": "2026-12-10",
-              "value": 0.37
-            },
-            {
-              "date": "2026-12-11",
-              "value": 0.38
-            },
-            {
-              "date": "2026-12-12",
-              "value": 0.38
-            },
-            {
-              "date": "2026-12-13",
-              "value": 0.38
-            },
-            {
-              "date": "2026-12-14",
-              "value": 0.39
-            },
-            {
-              "date": "2026-12-15",
-              "value": 0.39
-            },
-            {
-              "date": "2026-12-16",
-              "value": 0.39
-            },
             {
               "date": "2026-12-17",
               "value": 0.39
@@ -5125,13 +5097,41 @@
             {
               "date": "2026-12-21",
               "value": 0.4
+            },
+            {
+              "date": "2026-12-22",
+              "value": 0.41
+            },
+            {
+              "date": "2026-12-23",
+              "value": 0.41
+            },
+            {
+              "date": "2026-12-24",
+              "value": 0.41
+            },
+            {
+              "date": "2026-12-25",
+              "value": 0.41
+            },
+            {
+              "date": "2026-12-26",
+              "value": 0.39
+            },
+            {
+              "date": "2026-12-27",
+              "value": 0.39
+            },
+            {
+              "date": "2026-12-28",
+              "value": 0.38
             }
           ],
           "trend": {
-            "latest_value": 0.4,
+            "latest_value": 0.38,
             "previous_value": 0.39,
-            "absolute_change": 0.01,
-            "percent_change": 2.6,
+            "absolute_change": -0.01,
+            "percent_change": -2.6,
             "trend": "stable",
             "window_size": 4
           }
@@ -5139,38 +5139,10 @@
         {
           "id": "south_west",
           "name": "South West",
-          "latest_value": 0.34,
-          "latest_date": "2026-12-21",
+          "latest_value": 0.32,
+          "latest_date": "2026-12-28",
           "value_4_weeks_ago": null,
           "series": [
-            {
-              "date": "2026-12-10",
-              "value": 0.31
-            },
-            {
-              "date": "2026-12-11",
-              "value": 0.32
-            },
-            {
-              "date": "2026-12-12",
-              "value": 0.32
-            },
-            {
-              "date": "2026-12-13",
-              "value": 0.32
-            },
-            {
-              "date": "2026-12-14",
-              "value": 0.33
-            },
-            {
-              "date": "2026-12-15",
-              "value": 0.33
-            },
-            {
-              "date": "2026-12-16",
-              "value": 0.33
-            },
             {
               "date": "2026-12-17",
               "value": 0.33
@@ -5190,13 +5162,41 @@
             {
               "date": "2026-12-21",
               "value": 0.34
+            },
+            {
+              "date": "2026-12-22",
+              "value": 0.34
+            },
+            {
+              "date": "2026-12-23",
+              "value": 0.34
+            },
+            {
+              "date": "2026-12-24",
+              "value": 0.34
+            },
+            {
+              "date": "2026-12-25",
+              "value": 0.34
+            },
+            {
+              "date": "2026-12-26",
+              "value": 0.33
+            },
+            {
+              "date": "2026-12-27",
+              "value": 0.33
+            },
+            {
+              "date": "2026-12-28",
+              "value": 0.32
             }
           ],
           "trend": {
-            "latest_value": 0.34,
+            "latest_value": 0.32,
             "previous_value": 0.33,
-            "absolute_change": 0.01,
-            "percent_change": 3,
+            "absolute_change": -0.01,
+            "percent_change": -3,
             "trend": "stable",
             "window_size": 4
           }
@@ -5204,38 +5204,10 @@
         {
           "id": "west_midlands",
           "name": "West Midlands",
-          "latest_value": 0.33,
-          "latest_date": "2026-12-21",
+          "latest_value": 0.31,
+          "latest_date": "2026-12-28",
           "value_4_weeks_ago": null,
           "series": [
-            {
-              "date": "2026-12-10",
-              "value": 0.31
-            },
-            {
-              "date": "2026-12-11",
-              "value": 0.32
-            },
-            {
-              "date": "2026-12-12",
-              "value": 0.32
-            },
-            {
-              "date": "2026-12-13",
-              "value": 0.32
-            },
-            {
-              "date": "2026-12-14",
-              "value": 0.32
-            },
-            {
-              "date": "2026-12-15",
-              "value": 0.33
-            },
-            {
-              "date": "2026-12-16",
-              "value": 0.33
-            },
             {
               "date": "2026-12-17",
               "value": 0.33
@@ -5255,13 +5227,41 @@
             {
               "date": "2026-12-21",
               "value": 0.33
+            },
+            {
+              "date": "2026-12-22",
+              "value": 0.34
+            },
+            {
+              "date": "2026-12-23",
+              "value": 0.34
+            },
+            {
+              "date": "2026-12-24",
+              "value": 0.34
+            },
+            {
+              "date": "2026-12-25",
+              "value": 0.34
+            },
+            {
+              "date": "2026-12-26",
+              "value": 0.33
+            },
+            {
+              "date": "2026-12-27",
+              "value": 0.33
+            },
+            {
+              "date": "2026-12-28",
+              "value": 0.31
             }
           ],
           "trend": {
-            "latest_value": 0.33,
+            "latest_value": 0.31,
             "previous_value": 0.33,
-            "absolute_change": 0,
-            "percent_change": 0,
+            "absolute_change": -0.02,
+            "percent_change": -6.1,
             "trend": "stable",
             "window_size": 4
           }
@@ -5269,38 +5269,10 @@
         {
           "id": "yorkshire_and_humber",
           "name": "Yorkshire and Humber",
-          "latest_value": 0.24,
-          "latest_date": "2026-12-21",
+          "latest_value": 0.22,
+          "latest_date": "2026-12-28",
           "value_4_weeks_ago": null,
           "series": [
-            {
-              "date": "2026-12-10",
-              "value": 0.23
-            },
-            {
-              "date": "2026-12-11",
-              "value": 0.23
-            },
-            {
-              "date": "2026-12-12",
-              "value": 0.23
-            },
-            {
-              "date": "2026-12-13",
-              "value": 0.23
-            },
-            {
-              "date": "2026-12-14",
-              "value": 0.23
-            },
-            {
-              "date": "2026-12-15",
-              "value": 0.24
-            },
-            {
-              "date": "2026-12-16",
-              "value": 0.24
-            },
             {
               "date": "2026-12-17",
               "value": 0.24
@@ -5320,13 +5292,41 @@
             {
               "date": "2026-12-21",
               "value": 0.24
+            },
+            {
+              "date": "2026-12-22",
+              "value": 0.25
+            },
+            {
+              "date": "2026-12-23",
+              "value": 0.25
+            },
+            {
+              "date": "2026-12-24",
+              "value": 0.25
+            },
+            {
+              "date": "2026-12-25",
+              "value": 0.25
+            },
+            {
+              "date": "2026-12-26",
+              "value": 0.24
+            },
+            {
+              "date": "2026-12-27",
+              "value": 0.24
+            },
+            {
+              "date": "2026-12-28",
+              "value": 0.22
             }
           ],
           "trend": {
-            "latest_value": 0.24,
+            "latest_value": 0.22,
             "previous_value": 0.24,
-            "absolute_change": 0,
-            "percent_change": 0,
+            "absolute_change": -0.02,
+            "percent_change": -8.3,
             "trend": "stable",
             "window_size": 4
           }
